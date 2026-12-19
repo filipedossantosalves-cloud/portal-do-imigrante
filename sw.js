@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "portal-imigrante-";
-const CACHE = CACHE_PREFIX + "v35";
+const CACHE = CACHE_PREFIX + "v37";
 const CORE = [
   "./",
   "index.html",
@@ -49,8 +49,12 @@ async function networkFirst(request, key, fallbackKey) {
   try {
     const response = await fetch(request);
     if (CORE_URLS.has(key) && canCache(response)) {
-      const cache = await caches.open(CACHE);
-      await cache.put(key, response.clone());
+      try {
+        const cache = await caches.open(CACHE);
+        await cache.put(key, response.clone());
+      } catch (cacheError) {
+        // A full or unavailable cache must not discard a valid network response.
+      }
     }
     return response;
   } catch (error) {

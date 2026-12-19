@@ -29,6 +29,7 @@
   var storedFavorites = readJsonStorage("pi_favorites", []);
   var storedChecklist = readJsonStorage("pi_checklist", {});
   var data = [];
+  var loadFailed = false;
   var meta = {};
   var page = 1;
   var pageSize = 18;
@@ -44,151 +45,152 @@
   var i18n = {
     pt: {
       htmlLang: "pt-BR",
-      metaDescription: "Orientacao gratuita e segura para migrantes e refugiados encontrarem servicos essenciais no Brasil.",
-      title: "Portal do Imigrante | Orientacao segura e gratuita",
-      skip: "Pular para o conteudo",
-      brandSub: "Informacao para recomecar com seguranca",
+      metaDescription: "Orientação gratuita e segura para migrantes e refugiados encontrarem serviços essenciais no Brasil.",
+      title: "Portal do Imigrante | Orientação segura e gratuita",
+      skip: "Pular para o conteúdo",
+      brandSub: "Informação para recomeçar com segurança",
       headerAria: "Acessibilidade e idioma",
       languageAria: "Idioma da interface",
       font: "A+",
       fontAria: "Aumentar tamanho do texto",
       contrast: "Alto contraste",
       contrastAria: "Alternar alto contraste",
-      emergencyAria: "Canais nacionais de emergencia",
+      emergencyAria: "Canais nacionais de emergência",
       emergencyTitle: "Precisa de ajuda agora?",
-      police: "Policia",
+      police: "Polícia",
       ambulance: "SAMU",
       firefighters: "Bombeiros",
-      women: "Violencia contra a mulher",
+      women: "Violência contra a mulher",
       humanRights: "Direitos Humanos",
-      free: "Gratuito - sem cadastro - sem intermediarios",
-      heroTitle: "Encontre orientacao para seus primeiros passos no Brasil",
-      heroText: "Regularizacao, CPF, saude, assistencia, acolhimento, trabalho e educacao em uma jornada simples.",
-      findService: "Encontrar um servico",
+      free: "Gratuito - sem cadastro - sem intermediários",
+      heroTitle: "Encontre orientação para seus primeiros passos no Brasil",
+      heroText: "Regularização, CPF, saúde, assistência, acolhimento, trabalho e educação em uma jornada simples.",
+      findService: "Encontrar um serviço",
       seeSteps: "Ver os 6 passos",
       rightsGuide: "Guia de direitos e documentos",
-      safetyTitle: "Sua seguranca vem primeiro",
-      safetyText: "O portal nao cobra, nao pede documentos e nao substitui orgaos publicos. Nunca pague a terceiros por uma orientacao daqui.",
-      trustPrivacyTitle: "Privacidade por padrao",
-      trustPrivacyText: "Nenhum nome, CPF ou localizacao e solicitado.",
-      trustDataTitle: "Transparencia dos dados",
-      trustDataText: "Informacoes nao validadas aparecem com aviso claro.",
+      safetyTitle: "Sua segurança vem primeiro",
+      safetyText: "O portal não cobra, não pede documentos e não substitui órgãos públicos. Nunca pague a terceiros por uma orientação daqui.",
+      trustPrivacyTitle: "Privacidade por padrão",
+      trustPrivacyText: "Não pedimos nome, CPF ou localização.",
+      trustDataTitle: "Transparência dos dados",
+      trustDataText: "Informações não validadas aparecem com aviso claro.",
       trustSourcesTitle: "Fontes oficiais primeiro",
-      trustSourcesText: "Os links nacionais levam diretamente a paginas do governo.",
+      trustSourcesText: "Os links nacionais levam diretamente a páginas do governo.",
       trustAria: "Compromissos do portal",
       stepsKicker: "Jornada essencial",
       stepsTitle: "Seus 6 primeiros passos",
+      progress: "{count} de {total} concluídos",
       resetSteps: "Reiniciar checklist",
       supportKicker: "Rede de apoio",
-      searchTitle: "Encontre servicos perto de voce",
-      searchNote: "A base esta em validacao. Confirme telefone, endereco e horario antes de sair.",
-      mappedServices: "servicos mapeados",
+      searchTitle: "Encontre serviços perto de você",
+      searchNote: "A base está em validação. Confirme telefone, endereço e horário antes de sair.",
+      mappedServices: "serviços mapeados",
       officialSource: "com fonte oficial",
       reviewedUnits: "unidades revisadas",
-      baseStatusAria: "Situacao da base",
-      queryLabel: "O que voce procura?",
+      baseStatusAria: "Situação da base",
+      queryLabel: "O que você procura?",
       queryPlaceholder: "Ex.: hospital, CRAS, emprego",
-      regionLabel: "Regiao",
+      regionLabel: "Região",
       stateLabel: "Estado",
       cityLabel: "Cidade",
       categoryLabel: "Necessidade",
       all: "Todas",
       allMasc: "Todos",
       searchButton: "Buscar",
-      loadingServices: "Carregando servicos...",
+      loadingServices: "Carregando serviços...",
       clearFilters: "Limpar filtros",
       officialKicker: "Comece por aqui",
       officialTitle: "Canais oficiais nacionais",
-      officialNote: "Conteudo verificado em 28 de junho de 2026.",
-      migration: "Regularizacao migratoria",
-      migrationText: "Servicos de imigracao da Policia Federal",
+      officialNote: "Conteúdo verificado em 28 de junho de 2026.",
+      migration: "Regularização migratória",
+      migrationText: "Serviços de imigração da Polícia Federal",
       cpf: "CPF",
-      cpfText: "Orientacoes da Receita Federal",
-      sus: "Saude no SUS",
-      susText: "Acesso de migrantes, refugiados e apatridas",
-      protection: "Protecao e denuncias",
+      cpfText: "Orientações da Receita Federal",
+      sus: "Saúde no SUS",
+      susText: "Acesso de migrantes, refugiados e apátridas",
+      protection: "Proteção e denúncias",
       protectionText: "Disque 100 e Ligue 180",
-      openGov: "Abrir gov.br ->",
+      openGov: "Abrir gov.br →",
       privacyKicker: "Privacidade",
-      privacyTitle: "Voce nao precisa se identificar",
-      privacyText: "Favoritos e checklist ficam somente neste aparelho. O portal nao envia esses dados para um servidor. Ao abrir mapas ou sites oficiais, passam a valer as politicas desses servicos externos.",
-      footerNote: "Projeto independente de orientacao humanitaria. Nao e um orgao do governo.",
-      footerHome: "Inicio",
+      privacyTitle: "Você não precisa se identificar",
+      privacyText: "Favoritos e checklist ficam somente neste aparelho. O portal não envia esses dados para um servidor. Ao abrir mapas ou sites oficiais, passam a valer as políticas desses serviços externos.",
+      footerNote: "Projeto independente de orientação humanitária. Não é um órgão do governo.",
+      footerHome: "Início",
       footerSteps: "6 passos",
       footerSources: "Fontes oficiais",
       categories: {
         todos: "TODAS",
-        saude: "Saude",
-        assistencia: "Assistencia social",
+        saude: "Saúde",
+        assistencia: "Assistência social",
         acolhimento: "Acolhimento",
         trabalho: "Trabalho",
-        alimentacao: "Alimentacao",
+        alimentacao: "Alimentação",
         outros: "Outros",
       },
       steps: {
-        regularizacao: { title: "Regularizacao migratoria", text: "Consulte a Policia Federal ou apoio juridico gratuito.", purpose: "Ajuda a identificar qual documento ou procedimento comprova sua situacao migratoria no Brasil.", action: "Consulte os servicos oficiais da Policia Federal e, se tiver duvidas, procure orientacao juridica gratuita antes de iniciar o pedido.", attention: "Observe prazos e validade dos documentos. Nao entregue originais nem pague intermediarios sem confirmar o canal oficial." },
-        cpf: { title: "CPF", text: "Veja como solicitar ou regularizar seu CPF.", purpose: "O CPF e usado para acessar diversos servicos, como conta bancaria, matricula, trabalho e programas publicos.", action: "Solicite ou consulte o CPF pelos canais oficiais da Receita Federal e guarde o comprovante de inscricao.", attention: "CPF nao substitui documento migratorio. Evite sites e pessoas que cobram para fazer um servico disponivel nos canais oficiais." },
-        acolhimento: { title: "Emergencia e acolhimento", text: "Procure protecao, abrigo e alimentacao segura.", purpose: "Oferece uma resposta imediata quando falta moradia segura, alimentacao ou protecao contra violencia.", action: "Em risco imediato, use os numeros de emergencia. Para acolhimento, confirme vagas, criterios de entrada, horario e documentos aceitos antes de se deslocar.", attention: "Nao compartilhe sua localizacao ou documentos com contatos desconhecidos. Em perigo, priorize um canal publico ou uma organizacao verificada." },
-        saude: { title: "Saude e Cartao SUS", text: "Encontre atendimento de saude. Em urgencia, ligue 192.", purpose: "O SUS oferece atendimento de urgencia, consultas, vacinacao e acompanhamento de saude.", action: "Em urgencia, ligue 192 ou procure uma unidade de pronto atendimento. Para cuidados regulares, busque a UBS mais proxima e leve os documentos que possuir.", attention: "A falta de um documento especifico nao deve impedir o acolhimento inicial. Nunca adie uma emergencia por causa de documentacao." },
-        assistencia: { title: "Assistencia social", text: "Localize CRAS, CREAS, Centro POP e orientacao social.", purpose: "A rede de assistencia orienta sobre Cadastro Unico, beneficios, protecao de direitos e apoio para pessoas sem moradia.", action: "Procure o CRAS para protecao social e Cadastro Unico, o CREAS em situacoes de violacao de direitos e o Centro POP para atendimento a pessoas em situacao de rua.", attention: "Cada programa possui regras proprias. Fazer cadastro nao garante beneficio e o atendimento publico nao exige pagamento a intermediarios." },
-        integracao: { title: "Trabalho, escola e integracao", text: "Busque emprego, qualificacao e caminhos para estudar.", purpose: "Reune caminhos para estudar, procurar trabalho, reconhecer habilidades e construir autonomia no Brasil.", action: "Consulte escola ou secretaria de educacao para matricula, use canais oficiais de emprego e verifique como emitir a Carteira de Trabalho Digital.", attention: "Desconfie de vagas que cobram taxas, retem documentos ou prometem contratacao imediata. Confirme cursos e empregadores antes de fornecer dados." },
+        regularizacao: { title: "Regularização migratória", text: "Consulte a Polícia Federal ou apoio jurídico gratuito.", purpose: "Ajuda a identificar qual documento ou procedimento comprova sua situação migratória no Brasil.", action: "Consulte os serviços oficiais da Polícia Federal e, se tiver dúvidas, procure orientação jurídica gratuita antes de iniciar o pedido.", attention: "Observe prazos e validade dos documentos. Não entregue originais nem pague intermediários sem confirmar o canal oficial." },
+        cpf: { title: "CPF", text: "Veja como solicitar ou regularizar seu CPF.", purpose: "O CPF é usado para acessar diversos serviços, como conta bancária, matrícula, trabalho e programas públicos.", action: "Solicite ou consulte o CPF pelos canais oficiais da Receita Federal e guarde o comprovante de inscrição.", attention: "CPF não substitui documento migratório. Evite sites e pessoas que cobram para fazer um serviço disponível nos canais oficiais." },
+        acolhimento: { title: "Emergência e acolhimento", text: "Procure proteção, abrigo e alimentação segura.", purpose: "Oferece uma resposta imediata quando falta moradia segura, alimentação ou proteção contra violência.", action: "Em risco imediato, use os números de emergência. Para acolhimento, confirme vagas, critérios de entrada, horário e documentos aceitos antes de se deslocar.", attention: "Não compartilhe sua localização ou documentos com contatos desconhecidos. Em perigo, priorize um canal público ou uma organização verificada." },
+        saude: { title: "Saúde e Cartão SUS", text: "Encontre atendimento de saúde. Em urgência, ligue 192.", purpose: "O SUS oferece atendimento de urgência, consultas, vacinação e acompanhamento de saúde.", action: "Em urgência, ligue 192 ou procure uma unidade de pronto atendimento. Para cuidados regulares, busque a UBS mais próxima e leve os documentos que possuir.", attention: "A falta de um documento específico não deve impedir o acolhimento inicial. Nunca adie uma emergência por causa de documentação." },
+        assistencia: { title: "Assistência social", text: "Localize CRAS, CREAS, Centro POP e orientação social.", purpose: "A rede de assistência orienta sobre Cadastro Único, benefícios, proteção de direitos e apoio para pessoas sem moradia.", action: "Procure o CRAS para proteção social e Cadastro Único, o CREAS em situações de violação de direitos e o Centro POP para atendimento a pessoas em situação de rua.", attention: "Cada programa possui regras próprias. Fazer cadastro não garante benefício e o atendimento público não exige pagamento a intermediários." },
+        integracao: { title: "Trabalho, escola e integração", text: "Busque emprego, qualificação e caminhos para estudar.", purpose: "Reúne caminhos para estudar, procurar trabalho, reconhecer habilidades e construir autonomia no Brasil.", action: "Consulte escola ou secretaria de educação para matrícula, use canais oficiais de emprego e verifique como emitir a Carteira de Trabalho Digital.", attention: "Desconfie de vagas que cobram taxas, retêm documentos ou prometem contratação imediata. Confirme cursos e empregadores antes de fornecer dados." },
       },
-      done: "Concluido",
+      done: "Concluído",
       markDone: "Marcar como feito",
-      seeServices: "Ver servicos",
+      seeServices: "Ver serviços",
       explainStep: "Entenda este passo",
-      hideExplanation: "Fechar explicacao",
+      hideExplanation: "Fechar explicação",
       stepPurpose: "Para que serve",
       stepAction: "O que fazer",
       stepAttention: "Cuidado importante",
-      stepDoneToast: "Passo concluido.",
+      stepDoneToast: "Passo concluído.",
       stepOpenToast: "Passo reaberto.",
       resetToast: "Checklist reiniciado.",
       confirmBefore: "Confirme antes de ir.",
-      basicData: "Dados basicos disponiveis",
-      additionalReview: "Confirmacao adicional recomendada",
-      appointmentRequired: "Atendimento mediante agendamento previo",
-      address: "Endereco",
+      basicData: "Dados básicos disponíveis",
+      additionalReview: "Confirmação adicional recomendada",
+      appointmentRequired: "Atendimento mediante agendamento prévio",
+      address: "Endereço",
       phone: "Telefone",
-      hours: "Horario",
+      hours: "Horário",
       bring: "O que levar",
-      notConfirmed: "Nao confirmado",
+      notConfirmed: "Não confirmado",
       call: "Ligar",
-      route: "Abrir rota",
+      route: "Ver no mapa",
       source: "Fonte oficial",
       saved: "Salvo",
       save: "Salvar",
       recordNote: "Registro da base informativa",
-      reviewPriority: "prioridade de revisao",
+      reviewPriority: "prioridade de revisão",
       checkedAt: "conferido em",
       confirmTravel: "confirme antes do deslocamento",
       priorityLabels: {
         Urgente: "Urgente",
         Alta: "Alta",
-        Media: "Media",
+        Media: "Média",
         "Média": "Média",
         Baixa: "Baixa",
       },
-      service: "servico",
+      service: "serviço",
       foundOne: "encontrado",
       foundMany: "encontrados",
-      noServiceTitle: "Nenhum servico encontrado.",
+      noServiceTitle: "Nenhum serviço encontrado.",
       noServiceText: "Tente remover um filtro ou consulte os canais oficiais abaixo.",
-      baseUnavailable: "Base indisponivel.",
+      baseUnavailable: "Base indisponível.",
       baseUnavailableText: "Use os canais oficiais nacionais ou tente novamente.",
-      baseLoadError: "Nao foi possivel carregar a base de servicos.",
-      favoriteAdded: "Servico salvo neste aparelho.",
-      favoriteRemoved: "Servico removido dos salvos.",
-      prevPage: "Pagina anterior",
-      nextPage: "Proxima pagina",
-      paginationAria: "Paginacao dos servicos",
+      baseLoadError: "Não foi possível carregar a base de serviços.",
+      favoriteAdded: "Serviço salvo neste aparelho.",
+      favoriteRemoved: "Serviço removido dos salvos.",
+      prevPage: "Página anterior",
+      nextPage: "Próxima página",
+      paginationAria: "Paginação dos serviços",
       docs: {
-        saude: "Se tiver: documento de identificacao, CPF ou Cartao SUS. A falta desses documentos nao deve impedir acolhimento inicial.",
-        assistencia: "Se tiver: documento pessoal, CPF e comprovante de residencia. Confirme exigencias com a unidade.",
-        acolhimento: "Leve os documentos que possuir. Em risco imediato, priorize sua seguranca.",
-        trabalho: "Se tiver: CPF, identificacao e Carteira de Trabalho Digital.",
-        alimentacao: "Confirme antes se ha cadastro, encaminhamento ou documento exigido.",
-        outros: "Confirme no canal oficial quais documentos sao necessarios.",
+        saude: "Se tiver: documento de identificação, CPF ou Cartão SUS. A falta desses documentos não deve impedir acolhimento inicial.",
+        assistencia: "Se tiver: documento pessoal, CPF e comprovante de residência. Confirme exigências com a unidade.",
+        acolhimento: "Leve os documentos que possuir. Em risco imediato, priorize sua segurança.",
+        trabalho: "Se tiver: CPF, identificação e Carteira de Trabalho Digital.",
+        alimentacao: "Confirme antes se há cadastro, encaminhamento ou documento exigido.",
+        outros: "Confirme no canal oficial quais documentos são necessários.",
       },
     },
     en: {
@@ -227,6 +229,7 @@
       trustAria: "Portal commitments",
       stepsKicker: "Essential journey",
       stepsTitle: "Your first 6 steps",
+      progress: "{count} of {total} completed",
       resetSteps: "Reset checklist",
       supportKicker: "Support network",
       searchTitle: "Find services near you",
@@ -303,7 +306,7 @@
       bring: "What to bring",
       notConfirmed: "Not confirmed",
       call: "Call",
-      route: "Open route",
+      route: "View on map",
       source: "Official source",
       saved: "Saved",
       save: "Save",
@@ -376,6 +379,7 @@
       trustAria: "Compromisos del portal",
       stepsKicker: "Ruta esencial",
       stepsTitle: "Sus 6 primeros pasos",
+      progress: "{count} de {total} completados",
       resetSteps: "Reiniciar lista",
       supportKicker: "Red de apoyo",
       searchTitle: "Encuentre servicios cerca de usted",
@@ -452,7 +456,7 @@
       bring: "Qué llevar",
       notConfirmed: "No confirmado",
       call: "Llamar",
-      route: "Abrir ruta",
+      route: "Ver en el mapa",
       source: "Fuente oficial",
       saved: "Guardado",
       save: "Guardar",
@@ -492,12 +496,12 @@
   };
 
   var stepDefinitions = [
-    { id: "regularizacao", icon: "1", category: "outros" },
-    { id: "cpf", icon: "2", category: "outros" },
-    { id: "acolhimento", icon: "3", category: "acolhimento" },
-    { id: "saude", icon: "4", category: "saude" },
-    { id: "assistencia", icon: "5", category: "assistencia" },
-    { id: "integracao", icon: "6", category: "trabalho" },
+    { id: "regularizacao", category: "outros" },
+    { id: "cpf", category: "outros" },
+    { id: "acolhimento", category: "acolhimento" },
+    { id: "saude", category: "saude" },
+    { id: "assistencia", category: "assistencia" },
+    { id: "integracao", category: "trabalho" },
   ];
 
   var $ = function (id) {
@@ -900,8 +904,21 @@
     renderServices();
   }
 
+  function updateStepProgress() {
+    var count = stepDefinitions.filter(function (step) { return checklist[step.id]; }).length;
+    $("stepProgress").textContent = t("progress").replace("{count}", count).replace("{total}", stepDefinitions.length);
+  }
+
+  function focusSection(id) {
+    var heading = $(id).querySelector("h2");
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+    heading.scrollIntoView({ block: "start" });
+  }
+
   function renderSteps() {
     var grid = $("stepsGrid");
+    updateStepProgress();
     grid.innerHTML = stepDefinitions
       .map(function (step, index) {
         var done = Boolean(checklist[step.id]);
@@ -910,10 +927,10 @@
         var detailId = "step-detail-" + step.id;
         return [
           '<article class="step ' + (done ? "done" : "") + '">',
-          '<div class="step-top"><span class="step-number">' + (index + 1) + '</span><span class="step-icon" aria-hidden="true">' + step.icon + "</span></div>",
-          "<h3>" + escapeHTML(content.title) + "</h3>",
+          '<div class="step-top"><span class="step-number">' + (index + 1) + '</span></div>',
+          '<h3 id="step-title-' + step.id + '">' + escapeHTML(content.title) + "</h3>",
           '<p class="step-summary">' + escapeHTML(content.text) + "</p>",
-          '<label><input type="checkbox" data-step="' + step.id + '" ' + (done ? "checked" : "") + "> " + (done ? t("done") : t("markDone")) + "</label>",
+          '<label><input type="checkbox" data-step="' + step.id + '" aria-describedby="step-title-' + step.id + '" ' + (done ? "checked" : "") + '><span>' + (done ? t("done") : t("markDone")) + "</span></label>",
           '<div class="step-actions">',
           '<button class="step-explain-button" type="button" data-step-explain="' + step.id + '" aria-expanded="' + detailOpen + '" aria-controls="' + detailId + '"><span>' + (detailOpen ? t("hideExplanation") : t("explainStep")) + '</span><b aria-hidden="true">' + (detailOpen ? "-" : "+") + "</b></button>",
           '<button class="text-button" type="button" data-step-category="' + step.category + '">' + t("seeServices") + "</button>",
@@ -932,7 +949,9 @@
       input.addEventListener("change", function () {
         checklist[input.dataset.step] = input.checked;
         writeStorage("pi_checklist", JSON.stringify(checklist));
-        renderSteps();
+        input.closest(".step").classList.toggle("done", input.checked);
+        input.nextElementSibling.textContent = input.checked ? t("done") : t("markDone");
+        updateStepProgress();
         showToast(input.checked ? t("stepDoneToast") : t("stepOpenToast"));
       });
     });
@@ -940,13 +959,13 @@
     grid.querySelectorAll("[data-step-category]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         if (btn.dataset.stepCategory === "outros") {
-          $("oficiais").scrollIntoView({ behavior: "smooth" });
+          focusSection("oficiais");
           return;
         }
         $("category").value = btn.dataset.stepCategory;
         page = 1;
         renderServices();
-        $("busca").scrollIntoView({ behavior: "smooth" });
+        focusSection("busca");
       });
     });
 
@@ -1021,8 +1040,20 @@
     return t("docs")[category] || t("docs").outros;
   }
 
+  function categoryForQuery(q) {
+    // Keep the search examples and translated labels usable after a language switch.
+    if (!q) return "";
+    if (["emprego", "job", "empleo"].includes(q)) return "trabalho";
+    return Object.keys(i18n.pt.categories).find(function (key) {
+      return key !== "todos" && Object.keys(i18n).some(function (lang) {
+        return normalize(i18n[lang].categories[key]) === q;
+      });
+    });
+  }
+
   function filtered() {
-    var q = normalize($("query").value);
+    var q = normalize($("query").value).trim().replace(/\s+/g, " ");
+    var queryCategory = categoryForQuery(q);
     var region = $("region").value;
     var state = $("state").value;
     var city = $("city").value;
@@ -1030,7 +1061,7 @@
     return data
       .filter(function (service) {
         var hay = normalize([service.name, service.category, service.region, service.state, service.city, service.address].join(" "));
-        return (!q || hay.indexOf(q) >= 0) &&
+        return (!q || hay.indexOf(q) >= 0 || service.category === queryCategory) &&
           (!region || service.region === region) &&
           (!state || service.state === state) &&
           (!city || service.city === city) &&
@@ -1056,13 +1087,16 @@
     var route = mapUrl ? '<a class="route" href="' + escapeHTML(mapUrl) + '" target="_blank" rel="noopener noreferrer">' + t("route") + "</a>" : "";
     var source = sourceUrl ? '<a href="' + escapeHTML(sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + t("source") + "</a>" : "";
     var saved = favorites.has(service.id);
+    var locationLabel = [service.city, service.state].filter(function (value) {
+      return value && normalize(value) !== "nao informado";
+    }).join(" - ") || t("notConfirmed");
     var reasons = translateReasons(service);
     var verified = service.verified ? " - " + t("checkedAt") + " " + escapeHTML(service.verified) : "";
     var notice = service.notice ? translateDataText(service.notice) : "";
 
     return [
       '<article class="service-card">',
-      "<header><div><h3>" + escapeHTML(service.name) + '</h3><div class="location">' + escapeHTML(service.city) + " - " + escapeHTML(service.state) + '</div></div><span class="tag">' + escapeHTML(categoryLabel(service.category)) + "</span></header>",
+      "<header><div><h3>" + escapeHTML(service.name) + '</h3><div class="location">' + escapeHTML(locationLabel) + '</div></div><span class="tag">' + escapeHTML(categoryLabel(service.category)) + "</span></header>",
       '<div class="warning"><b>' + t("confirmBefore") + "</b> " + escapeHTML(reasons) + ".</div>",
       '<dl class="meta">',
       "<div><dt>" + t("address") + "</dt><dd>" + escapeHTML(translateAddress(service.address || t("notConfirmed"))) + "</dd></div>",
@@ -1070,7 +1104,7 @@
       "<div><dt>" + t("hours") + "</dt><dd>" + escapeHTML(translateHours(service.hours || t("notConfirmed"))) + "</dd></div>",
       "<div><dt>" + t("bring") + "</dt><dd>" + escapeHTML(documentsFor(service.category)) + "</dd></div>",
       "</dl>",
-      '<div class="service-actions">' + phone + route + source + '<button type="button" data-favorite="' + escapeHTML(service.id) + '" class="' + (saved ? "saved" : "") + '">' + (saved ? t("saved") : t("save")) + "</button></div>",
+      '<div class="service-actions" role="group" aria-label="' + escapeHTML(service.name) + '">' + phone + route + source + '<button type="button" data-favorite="' + escapeHTML(service.id) + '" aria-pressed="' + saved + '" class="' + (saved ? "saved" : "") + '">' + (saved ? t("saved") : t("save")) + "</button></div>",
       '<div class="service-note">' + t("recordNote") + " - " + t("reviewPriority") + ": " + escapeHTML(priorityLabel(service.priority)) + verified + " - " + (notice ? escapeHTML(notice) : t("confirmTravel")) + "</div>",
       "</article>",
     ].join("");
@@ -1097,12 +1131,24 @@
       btn.addEventListener("click", function () {
         page = Number(btn.dataset.page);
         renderServices();
-        $("busca").scrollIntoView({ behavior: "smooth" });
+        focusResults();
       });
     });
   }
 
+  function focusResults() {
+    var count = $("resultCount");
+    count.tabIndex = -1;
+    count.focus({ preventScroll: true });
+    count.scrollIntoView({ block: "start" });
+  }
+
   function renderServices() {
+    if (loadFailed) {
+      $("resultCount").textContent = t("baseLoadError");
+      $("serviceGrid").innerHTML = '<div class="empty"><b>' + t("baseUnavailable") + "</b><p>" + t("baseUnavailableText") + "</p></div>";
+      return;
+    }
     var list = filtered();
     var pages = Math.max(1, Math.ceil(list.length / pageSize));
     if (page > pages) page = 1;
@@ -1118,7 +1164,9 @@
         if (favorites.has(id)) favorites.delete(id);
         else favorites.add(id);
         writeStorage("pi_favorites", JSON.stringify(Array.from(favorites)));
-        renderServices();
+        btn.classList.toggle("saved", favorites.has(id));
+        btn.setAttribute("aria-pressed", String(favorites.has(id)));
+        btn.textContent = favorites.has(id) ? t("saved") : t("save");
         showToast(favorites.has(id) ? t("favoriteAdded") : t("favoriteRemoved"));
       });
     });
@@ -1141,30 +1189,30 @@
   async function init() {
     try {
       var payload = window.PORTAL_DATA || null;
-      if (!payload) {
+      if (!payload || !Array.isArray(payload.services)) {
         var response = await fetch("data/services.json");
         if (!response.ok) throw new Error("Failed to load database");
         payload = await response.json();
       }
 
-      data = payload.services || [];
+      if (!payload || !Array.isArray(payload.services)) throw new Error("Invalid database");
+      data = payload.services;
       meta = payload.meta || {};
       $("baseTotal").textContent = String(data.length);
       $("officialTotal").textContent = String((meta.stats && meta.stats.withSource) || data.filter(function (service) { return service.sourceRegistered; }).length);
       var coverage = meta.coverageSummary || {};
       $("coverageTotal").textContent = String(coverage.reviewedUnits || Object.keys(meta.coverage || {}).length) + "/" + String(coverage.totalUnits || 27);
-      setLanguage(currentLang);
     } catch (error) {
-      translateStatic();
-      $("resultCount").textContent = t("baseLoadError");
-      $("serviceGrid").innerHTML = '<div class="empty"><b>' + t("baseUnavailable") + "</b><p>" + t("baseUnavailableText") + "</p></div>";
+      loadFailed = true;
     }
+    setLanguage(currentLang);
   }
 
   $("searchForm").addEventListener("submit", function (event) {
     event.preventDefault();
     page = 1;
     renderServices();
+    focusResults();
   });
   $("query").addEventListener("input", function () { page = 1; renderServices(); });
   $("category").addEventListener("change", function () { page = 1; renderServices(); });
