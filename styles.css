@@ -49,3 +49,4 @@ body.contrast .service-actions :is(.route, button.saved) { background: var(--nav
   .pagination { gap: 4px; }
   .pagination button { min-width: min(44px, calc((100% - 24px) / 7)); padding-inline: 2px; }
 }
+.service-grid:empty, .pagination:empty { display: none; }

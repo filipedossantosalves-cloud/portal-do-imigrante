@@ -102,12 +102,12 @@
             <a class="base-badge" href="data/#territorios"><b id="coverageTotal">--</b><span>UFs na revisão territorial inicial</span></a>
           </div>
         </div>
-        <form class="search-panel" id="searchForm" role="search">
-          <label class="field field-wide"><span data-i18n="queryLabel">O que você procura?</span><input id="query" type="search" placeholder="Ex.: hospital, CRAS, emprego" data-i18n-placeholder="queryPlaceholder" autocomplete="off"></label>
+        <form class="search-panel" id="searchForm" autocomplete="off" role="search">
+          <label class="field field-wide"><span data-i18n="categoryLabel">O que você procura?</span><select id="category"></select></label>
+          <label class="field"><span data-i18n="queryLabel">Busca livre</span><input id="query" type="search" placeholder="Ex.: hospital" data-i18n-placeholder="queryPlaceholder" autocomplete="off"></label>
           <label class="field"><span data-i18n="regionLabel">Região</span><select id="region"><option value="">Todas</option></select></label>
           <label class="field"><span data-i18n="stateLabel">Estado</span><select id="state"><option value="">Todos</option></select></label>
           <label class="field"><span data-i18n="cityLabel">Cidade</span><select id="city"><option value="">Todas</option></select></label>
-          <label class="field"><span data-i18n="categoryLabel">Necessidade</span><select id="category"></select></label>
           <button class="button primary search-button" type="submit" data-i18n="searchButton">Buscar</button>
         </form>
         <div class="filter-summary" aria-live="polite"><span id="resultCount" data-i18n="loadingServices">Se a busca não iniciar, verifique se o JavaScript está ativado e recarregue a página. Se baixou o site, abra o index.html com a pasta completa.</span><button class="text-button" id="clearFilters" type="button" data-i18n="clearFilters">Limpar filtros</button></div>

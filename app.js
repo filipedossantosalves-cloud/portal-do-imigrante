@@ -32,7 +32,8 @@
   var loadFailed = false;
   var meta = {};
   var page = 1;
-  var pageSize = 18;
+  var pageSize = 10;
+  var submittedQuery = "";
   var favorites = new Set(Array.isArray(storedFavorites) ? storedFavorites.filter(function (id) {
     return typeof id === "string" && id.length <= 160;
   }) : []);
@@ -91,12 +92,13 @@
       directoryNote: "Atenção básica. Confirme qual equipe atende seu endereço, a recepção, os documentos e a agenda antes de ir.",
       directoryTag: "cadastro CNES",
       baseStatusAria: "Situação da base",
-      queryLabel: "O que você procura?",
-      queryPlaceholder: "Ex.: hospital, CRAS, emprego",
+      queryLabel: "Busca livre",
+      idlePrompt: "Escolha um serviço ou local, ou digite uma busca e pressione Buscar.",
+      queryPlaceholder: "Ex.: hospital",
       regionLabel: "Região",
       stateLabel: "Estado",
       cityLabel: "Cidade",
-      categoryLabel: "Necessidade",
+      categoryLabel: "O que você procura?",
       all: "Todas",
       allMasc: "Todos",
       searchButton: "Buscar",
@@ -122,7 +124,7 @@
       footerSteps: "6 passos",
       footerSources: "Fontes oficiais",
       categories: {
-        todos: "TODAS",
+        todos: "Todas as categorias",
         saude: "Saúde",
         assistencia: "Assistência social",
         acolhimento: "Acolhimento",
@@ -244,12 +246,13 @@
       directoryNote: "Primary care. Check which team serves your address, reception hours, documents and appointment requirements before visiting.",
       directoryTag: "CNES directory",
       baseStatusAria: "Database status",
-      queryLabel: "What are you looking for?",
-      queryPlaceholder: "Ex.: hospital, CRAS, job",
+      queryLabel: "Keyword",
+      idlePrompt: "Select a service or location, or enter a keyword and press Search.",
+      queryPlaceholder: "E.g. hospital",
       regionLabel: "Region",
       stateLabel: "State",
       cityLabel: "City",
-      categoryLabel: "Need",
+      categoryLabel: "What are you looking for?",
       all: "All",
       allMasc: "All",
       searchButton: "Search",
@@ -275,7 +278,7 @@
       footerSteps: "6 steps",
       footerSources: "Official sources",
       categories: {
-        todos: "ALL",
+        todos: "All categories",
         saude: "Healthcare",
         assistencia: "Social assistance",
         acolhimento: "Shelter",
@@ -397,12 +400,13 @@
       directoryNote: "Atención primaria. Confirme qué equipo atiende su domicilio, el horario de recepción, los documentos y la cita antes de ir.",
       directoryTag: "registro CNES",
       baseStatusAria: "Situación de la base",
-      queryLabel: "¿Qué busca?",
-      queryPlaceholder: "Ej.: hospital, CRAS, empleo",
+      queryLabel: "Búsqueda libre",
+      idlePrompt: "Elija un servicio o lugar, o escriba una búsqueda y pulse Buscar.",
+      queryPlaceholder: "Ej.: hospital",
       regionLabel: "Región",
       stateLabel: "Estado",
       cityLabel: "Ciudad",
-      categoryLabel: "Necesidad",
+      categoryLabel: "¿Qué busca?",
       all: "Todas",
       allMasc: "Todos",
       searchButton: "Buscar",
@@ -428,7 +432,7 @@
       footerSteps: "6 pasos",
       footerSources: "Fuentes oficiales",
       categories: {
-        todos: "TODAS",
+        todos: "Todas las categorías",
         saude: "Salud",
         assistencia: "Asistencia social",
         acolhimento: "Acogida",
@@ -978,6 +982,7 @@
           focusSection("oficiais");
           return;
         }
+        submittedQuery = $("query").value = "";
         $("category").value = btn.dataset.stepCategory;
         page = 1;
         renderServices();
@@ -1007,11 +1012,90 @@
     return '<option value="' + escapeHTML(value) + '">' + escapeHTML(label) + "</option>";
   }
 
+  // Match institutional names, not mentions in addresses or referral notes.
+  var serviceGroups = [
+    { category: "saude", types: [
+      ["hospital", "Hospital", "Hospital", "Hospital", /^hospital\b/],
+      ["upa", "UPA", "UPA", "UPA", /^upa\b/],
+      ["ubs", "UBS e atenção básica", "UBS and primary care", "UBS y atención primaria", /^(ubs|usf|esf|centro de saude)\b/],
+      ["pronto", "Pronto atendimento e socorro", "Emergency care", "Urgencias", /^(pa|pronto socorro|pronto atendimento|upinha|instituto dr jose frota)\b/],
+      ["caps", "CAPS · Saúde mental", "CAPS · Mental health", "CAPS · Salud mental", /^caps\b/],
+      ["clinica", "Clínica-escola", "Teaching clinic", "Clínica universitaria", /^clinica escola\b/],
+      ["programas", "Programas e secretarias de saúde", "Health programs and offices", "Programas y secretarías de salud", /^(programa|secretaria)\b/],
+      ["farmacia", "Farmácia", "Pharmacy", "Farmacia", /^farmacia\b/]
+    ] },
+    { category: "assistencia", types: [
+      ["cras", "CRAS", "CRAS", "CRAS", /^cras\b/],
+      ["creas", "CREAS", "CREAS", "CREAS", /^creas\b/],
+      ["cadunico", "Cadastro Único", "Single Registry", "Registro Único", /\bcadastro unico\b/],
+      ["conselho", "Conselho Tutelar", "Child protection council", "Consejo tutelar", /^conselho tutelar\b/],
+      ["mulher", "Apoio à mulher", "Support for women", "Apoyo a mujeres", /\bmulher(es)?\b/],
+      ["agua", "Serviços de água", "Water services", "Servicios de agua", /tarifa social de agua|atendimento csa\b/],
+      ["social", "Secretarias de assistência", "Social services offices", "Secretarías de asistencia", /^secretaria\b/]
+    ] },
+    { category: "acolhimento", types: [
+      ["pop", "Centro POP", "Centro POP", "Centro POP", /\bcentro pop\b/],
+      ["migrantes", "Apoio a migrantes", "Migrant support", "Apoyo a migrantes", /^(?!receita federal).*\b(ptrig|caritas|pastoral|imigrantes?|migrantes?|refugiados?)\b/],
+      ["abordagem", "Abordagem e encaminhamento", "Outreach and referrals", "Asistencia en calle y derivación", /^(seas|encaminhamento|fundacao de acao social)\b/],
+      ["abrigo", "Abrigos e casas de passagem", "Shelters and transit homes", "Albergues y casas de paso", /^(abrigo|albergue|casa abrigo|casa de passagem|unidade de acolhimento)\b/],
+      ["rodoviaria", "Rodoviária", "Bus station", "Terminal de autobuses", /\brodoviari[ao]\b/]
+    ] },
+    { category: "trabalho", types: [
+      ["emprego", "Emprego e Sine", "Jobs and Sine", "Empleo y Sine", /^(sine|idt sine|sistema|agencia|casa do trabalhador|cepat|nat)\b/],
+      ["gestao", "Serviços municipais de trabalho", "Municipal employment services", "Servicios municipales de empleo", /^(secretaria|servicos municipais)\b/],
+      ["cursos", "Formação profissional", "Job training", "Formación profesional", /^escola de educacao profissional\b/]
+    ] },
+    { category: "alimentacao", types: [
+      ["restaurante", "Restaurante popular", "Community restaurant", "Restaurante popular", /^restaurante\b/]
+    ] },
+    { category: "outros", title: ["Documentos, direitos e educação", "Documents, rights and education", "Documentos, derechos y educación"], types: [
+      ["cpf", "CPF", "CPF", "CPF", /\bcpf\b/],
+      ["receita", "Receita Federal", "Federal Revenue", "Receita Federal", /^receita federal\b/],
+      ["regularizacao", "Regularização migratória · PF", "Immigration services · PF", "Regularización migratoria · PF", /^policia federal (migracao|setor de imigracao|unidade de registro)\b/],
+      ["crnm", "Retirada de CRNM", "CRNM collection", "Retiro de CRNM", /\bretirada de crnm\b/],
+      ["defensoria", "Defensoria Pública", "Public defender", "Defensoría Pública", /^defensoria\b/],
+      ["procon", "Procon", "Procon", "Procon", /\bprocon\b/],
+      ["cidadao", "Atendimento ao cidadão", "Citizen services", "Atención al ciudadano", /^(central ja|posto sac|posto de identificacao|uai|super facil|pronto atendimento ao cidadao|servicos ao cidadao)\b/],
+      ["transito", "Trânsito · Ciretran", "Traffic services · Ciretran", "Tránsito · Ciretran", /^ciretran\b/],
+      ["seguranca", "Distrito policial", "Police station", "Comisaría", /\bdistrito policial\b/],
+      ["ouvidoria", "Ouvidorias e cartas de serviços", "Ombudsman and service guides", "Defensor del usuario y guías", /^(ouvidoria|carta de servicos)\b/],
+      ["educacao", "Coordenação de educação", "Education office", "Coordinación de educación", /^coordenadoria geral de educacao\b/],
+      ["portugues", "Curso de português", "Portuguese classes", "Curso de portugués", /\blingua portuguesa\b/]
+    ] }
+  ];
+
+  // These names occur under multiple source categories.
+  var crossCategory = new Set(["pop", "cras", "migrantes", "mulher", "agua"]);
+
+  function classify(service) {
+    var name = normalize(service.name).replace(/[^a-z0-9]+/g, " ").trim();
+    var types = [];
+    serviceGroups.forEach(function (group) {
+      group.types.forEach(function (type) {
+        if (type[0] === "ubs" && service.territory) types.push("ubs");
+        else if ((group.category === service.category || crossCategory.has(type[0])) && type[4].test(name)) types.push(type[0]);
+      });
+    });
+    return types;
+  }
+
+  var typesByService = new Map();
+  var availableTypes = new Set();
+  var queryAliases = new Map();
+
   function populateCategories() {
     var previous = $("category").value;
-    var html = "";
-    Object.keys(t("categories")).forEach(function (key) {
-      html += option(key === "todos" ? "" : key, categoryLabel(key));
+    var lang = { pt: 0, en: 1, es: 2 }[currentLang];
+    var html = option("", categoryLabel("todos"));
+    serviceGroups.forEach(function (group) {
+      var label = categoryLabel(group.category);
+      html += '<optgroup label="' + escapeHTML(group.title ? group.title[lang] : label) + '">';
+      html += option(group.category, label);
+      group.types.forEach(function (type) {
+        if (!availableTypes.has(type[0])) return;
+        html += option(type[0], type[lang + 1]);
+      });
+      html += "</optgroup>";
     });
     $("category").innerHTML = html;
     $("category").value = previous;
@@ -1059,7 +1143,6 @@
   function categoryForQuery(q) {
     // Keep the search examples and translated labels usable after a language switch.
     if (!q) return "";
-    if (["emprego", "job", "empleo"].includes(q)) return "trabalho";
     return Object.keys(i18n.pt.categories).find(function (key) {
       return key !== "todos" && Object.keys(i18n).some(function (lang) {
         return normalize(i18n[lang].categories[key]) === q;
@@ -1068,8 +1151,9 @@
   }
 
   function filtered() {
-    var q = normalize($("query").value).trim().replace(/\s+/g, " ");
+    var q = normalize(submittedQuery).trim().replace(/\s+/g, " ");
     var queryCategory = categoryForQuery(q);
+    var queryType = queryAliases.get(q);
     var region = $("region").value;
     var state = $("state").value;
     var city = $("city").value;
@@ -1077,11 +1161,12 @@
     return data
       .filter(function (service) {
         var hay = normalize([service.name, service.category, service.region, service.state, service.city, service.address, service.cnes, service.territory ? "UBS atenção básica saúde da família primary care atención primaria" : ""].join(" "));
-        return (!q || hay.indexOf(q) >= 0 || service.category === queryCategory) &&
+        var types = typesByService.get(service);
+        return (queryType ? types.includes(queryType) : !q || hay.includes(q) || service.category === queryCategory) &&
           (!region || service.region === region) &&
           (!state || service.state === state) &&
           (!city || service.city === city) &&
-          (!category || service.category === category);
+          (!category || service.category === category || types.includes(category));
       })
       .sort(function (a, b) {
         var official = Number(Boolean(b.sourceRegistered)) - Number(Boolean(a.sourceRegistered));
@@ -1165,6 +1250,12 @@
       $("serviceGrid").innerHTML = '<div class="empty"><b>' + t("baseUnavailable") + "</b><p>" + t("baseUnavailableText") + "</p></div>";
       return;
     }
+    if (!submittedQuery && !["category", "region", "state", "city"].some(function (id) { return $(id).value; })) {
+      $("resultCount").textContent = t("idlePrompt");
+      $("serviceGrid").innerHTML = "";
+      renderPagination(0);
+      return;
+    }
     var list = filtered();
     var pages = Math.max(1, Math.ceil(list.length / pageSize));
     if (page > pages) page = 1;
@@ -1189,7 +1280,7 @@
   }
 
   function clearFilters() {
-    $("query").value = "";
+    submittedQuery = $("query").value = "";
     $("region").value = "";
     $("state").value = "";
     $("city").value = "";
@@ -1213,6 +1304,18 @@
 
       if (!payload || !Array.isArray(payload.services)) throw new Error("Invalid database");
       data = payload.services;
+      data.forEach(function (service) {
+        var types = classify(service);
+        typesByService.set(service, types);
+        types.forEach(function (type) { availableTypes.add(type); });
+      });
+      serviceGroups.forEach(function (group) {
+        group.types.forEach(function (type) {
+          type.slice(1, 4).forEach(function (label) { queryAliases.set(normalize(label), type[0]); });
+        });
+      });
+      ["job", "emprego", "empleo", "sine"].forEach(function (key) { queryAliases.set(key, "emprego"); });
+      ["ubs", "caps", "cadunico", "regularizacao"].forEach(function (key) { queryAliases.set(key, key); });
       meta = payload.meta || {};
       $("baseTotal").textContent = String(data.length);
       $("officialTotal").textContent = String((meta.stats && meta.stats.withSource) || data.filter(function (service) { return service.sourceRegistered; }).length);
@@ -1226,11 +1329,17 @@
 
   $("searchForm").addEventListener("submit", function (event) {
     event.preventDefault();
+    submittedQuery = $("query").value.trim();
     page = 1;
     renderServices();
     focusResults();
   });
-  $("query").addEventListener("input", function () { page = 1; renderServices(); });
+  $("query").addEventListener("input", function () {
+    if (!submittedQuery) return;
+    submittedQuery = "";
+    page = 1;
+    renderServices();
+  });
   $("category").addEventListener("change", function () { page = 1; renderServices(); });
   $("region").addEventListener("change", function () { populateStates(); populateCities(); page = 1; renderServices(); });
   $("state").addEventListener("change", function () { populateCities(); page = 1; renderServices(); });
