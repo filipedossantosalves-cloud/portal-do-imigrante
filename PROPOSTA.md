@@ -4,13 +4,13 @@
 
 [Acessar o Portal do Imigrante](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/) · [Conhecer o projeto no GitHub](https://github.com/filipedossantosalves-cloud/portal-do-imigrante)
 
-## O problema começa antes do atendimento
+## Um ponto de partida para quem chega ao Brasil
 
-Imagine uma família que acabou de chegar ao Recife. Uma criança precisa continuar um tratamento e a outra precisa de uma vaga na escola. Os pais ainda não têm CPF, conhecem pouco o bairro e estão aprendendo português. Encontraram o endereço da Secretaria de Saúde. É lá que devem ir para marcar uma consulta?
+Quando uma pessoa chega ao Brasil, as primeiras dúvidas são práticas: onde tiro meu CPF? Onde posso ser atendido se eu passar mal? A quem recorro se eu não tiver onde ficar? As respostas existem, mas estão espalhadas em sites, mapas e listas que nem sempre batem. Para quem ainda não conhece a cidade, tem pouco dinheiro ou não fala português, um endereço errado pode custar duas passagens e um dia sem atendimento.
 
-Um endereço errado pode custar duas passagens, uma manhã de trabalho e mais um dia sem atendimento. Até uma informação verdadeira pode levar à porta errada. Uma unidade pode orientar sobre documentos sem emiti-los. Um centro de atendimento diurno pode oferecer banho e alimentação sem ter onde receber alguém à noite.
+Foi para diminuir essa distância entre precisar de um serviço e conseguir encontrá-lo que criei o Portal do Imigrante. Ele é pensado para migrantes e refugiados, incluindo pessoas que precisaram sair do seu país por ameaças, perseguição política ou outras formas de violência, pessoas que buscam proteção contra agressões e quem chega para recomeçar a vida. Cada pessoa tem uma história. O Portal parte do que elas podem ter em comum: a necessidade de saber por onde começar.
 
-O Portal do Imigrante foi criado por Filipe dos Santos Alves para ajudar migrantes, refugiados e quem os orienta a decidir o próximo passo. A pergunta que guia o projeto é simples. **Antes de sair de casa, o que essa pessoa precisa saber para chegar ao serviço certo?**
+O protótipo já está no ar, com serviços catalogados em vários estados, e ainda não passou por uma divulgação pública. Um guia de seis passos organiza as primeiras orientações, de regularização migratória e CPF a saúde, acolhimento e proteção social. A ideia é que a pessoa entenda qual serviço procurar e, quando houver informação confirmada, encontre o endereço, o mapa, o telefone e o horário de atendimento no mesmo lugar.
 
 ## O que a primeira versão oferece
 
@@ -32,13 +32,17 @@ Cada ficha deve indicar a instituição responsável, a fonte e a data de confer
 
 O endereço de uma sede administrativa só serve como destino se ela atender o público naquele local. Um telefone geral deve ser identificado como tal. Um resultado de busca no mapa não comprova a localização da entrada. Quando fontes divergem, o dado incerto fica em revisão. Endereços protegidos permanecem fora do Portal. Nesses casos, a ficha deve indicar a porta pública de encaminhamento.
 
+## O trabalho por trás de cada ficha
+
+Mantenho o projeto sozinho e uso ferramentas como o Codex para pesquisar cidade por cidade, bairro por bairro. Encontrar um nome não basta: é preciso cruzar fontes, conferir o endereço e a numeração, verificar se o link do Google Maps é o da unidade certa e confirmar horário, telefone e WhatsApp quando disponível. Os limites das ferramentas interrompem essas rodadas com frequência. O apoio que busco é acesso a ferramentas que me permitam continuar a pesquisa e a revisão com menos interrupções, sem reduzir o cuidado na publicação.
+
 ## Primeira fase no Brasil
 
 A primeira fase prevê consolidar a cobertura nacional por etapas. A prioridade será conferir portas de entrada nas fronteiras e em cidades com grande fluxo de pessoas, registrar a data de cada consulta e manter uma rotina de revisão das fontes oficiais. A versão atual não exige cadastro nem envio de documentos para consultar as fichas. Os requisitos de cada órgão são informados separadamente.
 
 ## Piloto proposto para o Recife
 
-Propomos testar o Portal em um período a combinar em **um ponto de acolhimento e uma UBS**, mediante autorização dos responsáveis. Os locais ainda precisam ser definidos. A participação das equipes e a exposição de materiais dependem de acordo prévio.
+Recife, onde moro, é onde pretendo aprofundar o levantamento. Quando o Portal estiver mais maduro, proponho testá-lo em um período a combinar em **um ponto de acolhimento e uma UBS**, mediante autorização dos responsáveis. Os locais ainda precisam ser definidos. A participação das equipes e a exposição de materiais dependem de acordo prévio.
 
 1. **Preparar com as equipes.** Conferir as fichas mais usadas no território, ouvir profissionais da prefeitura, agentes comunitários de saúde e pessoas migrantes e escolher pontos visíveis para os materiais.
 2. **Testar situações reais de busca.** Convidar quem quiser participar a localizar, por exemplo, a UBS do bairro ou o canal de matrícula. Oferecer orientação impressa a quem estiver sem celular ou internet. A participação será voluntária e não afetará o atendimento.
