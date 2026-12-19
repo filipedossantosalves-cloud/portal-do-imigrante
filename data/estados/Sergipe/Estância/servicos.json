@@ -2,8 +2,8 @@
   "uf": "SE",
   "state": "Sergipe",
   "city": "Estância",
-  "serviceCount": 4,
-  "officialServiceCount": 0,
+  "serviceCount": 5,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00241-se-estancia-creas-estancia",
@@ -104,6 +104,32 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-4e5a3b0f50d092884ed6",
+      "name": "Receita Federal — PST Estância",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Estância",
+      "address": "Rua Dr. Pedro Soares, 403, SEFAZ, Centro",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "8h às 12h e 13h às 15h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05013",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos."
     }
   ]
 }

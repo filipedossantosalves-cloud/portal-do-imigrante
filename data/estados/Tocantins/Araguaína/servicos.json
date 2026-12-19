@@ -2,8 +2,8 @@
   "uf": "TO",
   "state": "Tocantins",
   "city": "Araguaína",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00141-to-araguaina-hospital-municipal-de-araguaina",
@@ -29,6 +29,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-73cc86ffe5e9e816bf72",
+      "name": "Polícia Federal — Migração em Araguaína",
+      "category": "outros",
+      "region": "Norte",
+      "uf": "TO",
+      "state": "Tocantins",
+      "city": "Araguaína",
+      "address": "Rua 13 de Junho, 111, Vila Rosário",
+      "map": "",
+      "phone": "(63) 3413-6966",
+      "phoneLabel": "(63) 3413-6966",
+      "hours": "10h às 18h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. umig.aga.to@pf.gov.br"
     }
   ]
 }

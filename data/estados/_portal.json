@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "Portal do Imigrante",
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "disclaimer": "Base informativa em validação. Confirme todos os dados antes do deslocamento.",
     "stats": {
-      "total": 822,
-      "rawWorkspaceRecords": 833,
+      "total": 853,
+      "rawWorkspaceRecords": 864,
       "supersededLegacyRecords": 11,
-      "withPhone": 255,
-      "withSource": 338,
-      "urgent": 361,
+      "withPhone": 283,
+      "withSource": 370,
+      "urgent": 370,
       "states": 27,
-      "cities": 164,
-      "updated": "2026-12-18"
+      "cities": 167,
+      "updated": "2026-12-19"
     },
     "coverage": {
       "rioGrandeDoSul": {
@@ -38,7 +38,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 22,
+        "records": 25,
         "verified": "2026-06-28"
       },
       "acre": {
@@ -64,7 +64,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 26,
         "verified": "2026-06-28"
       },
       "amapa": {
@@ -103,7 +103,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 24,
         "verified": "2026-06-28"
       },
       "ceara": {
@@ -116,7 +116,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 25,
         "verified": "2026-06-29"
       },
       "distritoFederal": {
@@ -130,7 +130,7 @@
         "territorialUnit": "Regiões administrativas",
         "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
         "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-        "records": 20,
+        "records": 21,
         "verified": "2026-06-29"
       },
       "espiritoSanto": {
@@ -169,7 +169,7 @@
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 26,
+        "records": 27,
         "verified": "2026-06-30"
       },
       "matoGrosso": {
@@ -228,20 +228,22 @@
         "partial": true,
         "cities": [
           "Parnaíba",
+          "Picos",
           "Teresina"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 4,
+        "verified": "2026-12-19"
       },
       "tocantins": {
         "partial": true,
         "cities": [
+          "Araguaína",
           "Palmas"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 3,
+        "verified": "2026-12-19"
       },
       "paraiba": {
         "partial": true,
@@ -250,26 +252,39 @@
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
         "records": 1,
-        "verified": "2026-12-18"
+        "verified": "2026-12-19"
       },
       "rioGrandeDoNorte": {
         "partial": true,
         "cities": [
+          "Macaíba",
           "Mossoró",
-          "Natal"
+          "Natal",
+          "São Gonçalo do Amarante"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 7,
+        "verified": "2026-12-19"
+      },
+      "sergipe": {
+        "partial": true,
+        "cities": [
+          "Aracaju",
+          "Estância",
+          "Itabaiana"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 4,
+        "verified": "2026-12-19"
       }
     },
-    "consolidated": "2026-12-18",
+    "consolidated": "2026-12-19",
     "coverageSummary": {
       "reviewedUnits": 16,
       "pendingUnits": 11,
       "totalUnits": 27,
       "reviewedCities": 80,
-      "officialRecords": 338
+      "officialRecords": 370
     }
   },
   "exportedFrom": "data/services.json",

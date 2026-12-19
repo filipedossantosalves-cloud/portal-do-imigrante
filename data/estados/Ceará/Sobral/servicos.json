@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Sobral",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ce-curated-sobral-centro-pop",
@@ -106,6 +106,30 @@
         "A página informa a faixa de horário, mas não especifica os dias de atendimento"
       ],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-74d111536e74942b47fd",
+      "name": "Polícia Federal — Migração em Sobral",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Sobral",
+      "address": "Centro de Convenções de Sobral, Rua Padre Anchieta, s/n, Campos Velhos",
+      "map": "",
+      "phone": "(85) 3533-4162",
+      "phoneLabel": "(85) 3533-4162",
+      "hours": "Segunda a sexta, 13h30 às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. protocolo.sob.ce@pf.gov.br"
     }
   ]
 }

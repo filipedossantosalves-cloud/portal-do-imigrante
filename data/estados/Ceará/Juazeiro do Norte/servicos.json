@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Juazeiro do Norte",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 7,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ce-curated-juazeiro-centro-pop",
@@ -131,6 +131,54 @@
         "A página informa a faixa de horário, mas não especifica os dias de atendimento"
       ],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-1880c8c0f0e56dbab772",
+      "name": "UPA Limoeiro",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Juazeiro do Norte",
+      "address": "Rua Capitão Domingos, s/n, Limoeiro",
+      "map": "",
+      "phone": "(88) 2178-8013",
+      "phoneLabel": "(88) 2178-8013",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307307501366",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "wb-2bc71f61753951313d0a",
+      "name": "Polícia Federal — Migração em Juazeiro do Norte",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Juazeiro do Norte",
+      "address": "Av. Castelo Branco, 400, CEP 63050-480",
+      "map": "",
+      "phone": "(88) 3311-3211",
+      "phoneLabel": "(88) 3311-3211",
+      "hours": "Segunda a sexta, 8h às 12h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. nad.jne.ce@pf.gov.br"
     }
   ]
 }

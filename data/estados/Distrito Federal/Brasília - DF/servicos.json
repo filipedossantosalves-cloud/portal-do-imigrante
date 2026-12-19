@@ -2,7 +2,7 @@
   "uf": "DF",
   "state": "Distrito Federal",
   "city": "Brasília - DF",
-  "serviceCount": 35,
+  "serviceCount": 34,
   "officialServiceCount": 0,
   "services": [
     {
@@ -467,31 +467,6 @@
       "city": "Brasília - DF",
       "address": "Hospital Regional de Taguatinga (HRT), Brasília - DF - DF",
       "map": "https://www.google.com/maps/search/?api=1&query=Hospital+Regional+de+Taguatinga+%28HRT%29%2C+Bras%C3%ADlia+-+DF+-+DF",
-      "phone": "",
-      "phoneLabel": "Não confirmado",
-      "hours": "24 horas",
-      "source": "",
-      "contactConfirmed": false,
-      "addressSpecific": true,
-      "hoursInformed": true,
-      "sourceRegistered": false,
-      "priority": "Urgente",
-      "reasons": [
-        "Fonte não registrada",
-        "Telefone não confirmado"
-      ],
-      "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
-    },
-    {
-      "id": "svc-00286-df-brasilia-df-hospital-regional-do-gama-hrg",
-      "name": "Hospital Regional do Gama (HRG)",
-      "category": "saude",
-      "region": "Centro-Oeste",
-      "uf": "DF",
-      "state": "Distrito Federal",
-      "city": "Brasília - DF",
-      "address": "Hospital Regional do Gama (HRG), Brasília - DF - DF",
-      "map": "https://www.google.com/maps/search/?api=1&query=Hospital+Regional+do+Gama+%28HRG%29%2C+Bras%C3%ADlia+-+DF+-+DF",
       "phone": "",
       "phoneLabel": "Não confirmado",
       "hours": "24 horas",

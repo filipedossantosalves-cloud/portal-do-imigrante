@@ -12,12 +12,12 @@
     ],
     "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
     "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 22,
+    "records": 25,
     "verified": "2026-06-28"
   },
-  "cityCount": 6,
-  "serviceCount": 30,
-  "officialServiceCount": 22,
+  "cityCount": 7,
+  "serviceCount": 33,
+  "officialServiceCount": 25,
   "cities": [
     {
       "name": "Caruaru",
@@ -40,14 +40,20 @@
     {
       "name": "Olinda",
       "folder": "Olinda",
-      "serviceCount": 5,
-      "officialServiceCount": 5
+      "serviceCount": 6,
+      "officialServiceCount": 6
+    },
+    {
+      "name": "Paulista",
+      "folder": "Paulista",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Petrolina",
       "folder": "Petrolina",
-      "serviceCount": 3,
-      "officialServiceCount": 3
+      "serviceCount": 4,
+      "officialServiceCount": 4
     },
     {
       "name": "Recife",
@@ -56,5 +62,5 @@
       "officialServiceCount": 6
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

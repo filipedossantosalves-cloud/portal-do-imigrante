@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Petrolina",
-  "serviceCount": 3,
-  "officialServiceCount": 3,
+  "serviceCount": 4,
+  "officialServiceCount": 4,
   "services": [
     {
       "id": "pe-petrolina-abrigo-municipal",
@@ -76,6 +76,30 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-9cb2fe891cd52d9ba093",
+      "name": "Sine — Petrolina",
+      "category": "trabalho",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Petrolina",
+      "address": "River Shopping, Av. Monsenhor Ângelo Sampaio, 100, Centro",
+      "map": "",
+      "phone": "(87) 3866-6541",
+      "phoneLabel": "(87) 3866-6541",
+      "hours": "Segunda a sexta, 8h às 17h",
+      "source": "Secretaria de Desenvolvimento Profissional e Empreendedorismo de Pernambuco",
+      "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/petrolina/",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: petrolina@sedepe.pe.gov.br"
     }
   ]
 }

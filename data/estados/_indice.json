@@ -2,9 +2,9 @@
   "totalFolders": 28,
   "totalStatesWithUf": 27,
   "totalWithoutUf": 1,
-  "totalCities": 164,
-  "totalServices": 833,
-  "totalOfficialServices": 338,
+  "totalCities": 167,
+  "totalServices": 864,
+  "totalOfficialServices": 370,
   "states": [
     {
       "uf": "AC",
@@ -19,8 +19,8 @@
       "state": "Alagoas",
       "folder": "Alagoas",
       "cityCount": 5,
-      "serviceCount": 26,
-      "officialServiceCount": 20
+      "serviceCount": 32,
+      "officialServiceCount": 26
     },
     {
       "uf": "AP",
@@ -43,16 +43,16 @@
       "state": "Bahia",
       "folder": "Bahia",
       "cityCount": 5,
-      "serviceCount": 27,
-      "officialServiceCount": 20
+      "serviceCount": 31,
+      "officialServiceCount": 24
     },
     {
       "uf": "CE",
       "state": "Ceará",
       "folder": "Ceará",
       "cityCount": 5,
-      "serviceCount": 28,
-      "officialServiceCount": 20
+      "serviceCount": 33,
+      "officialServiceCount": 25
     },
     {
       "uf": "DF",
@@ -60,7 +60,7 @@
       "folder": "Distrito Federal",
       "cityCount": 12,
       "serviceCount": 75,
-      "officialServiceCount": 20
+      "officialServiceCount": 21
     },
     {
       "uf": "ES",
@@ -83,8 +83,8 @@
       "state": "Maranhão",
       "folder": "Maranhão",
       "cityCount": 5,
-      "serviceCount": 32,
-      "officialServiceCount": 26
+      "serviceCount": 33,
+      "officialServiceCount": 27
     },
     {
       "uf": "MT",
@@ -146,17 +146,17 @@
       "uf": "PE",
       "state": "Pernambuco",
       "folder": "Pernambuco",
-      "cityCount": 6,
-      "serviceCount": 30,
-      "officialServiceCount": 22
+      "cityCount": 7,
+      "serviceCount": 33,
+      "officialServiceCount": 25
     },
     {
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
       "cityCount": 3,
-      "serviceCount": 9,
-      "officialServiceCount": 2
+      "serviceCount": 11,
+      "officialServiceCount": 4
     },
     {
       "uf": "RJ",
@@ -170,9 +170,9 @@
       "uf": "RN",
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
-      "cityCount": 2,
-      "serviceCount": 9,
-      "officialServiceCount": 2
+      "cityCount": 4,
+      "serviceCount": 14,
+      "officialServiceCount": 7
     },
     {
       "uf": "RS",
@@ -219,16 +219,16 @@
       "state": "Sergipe",
       "folder": "Sergipe",
       "cityCount": 11,
-      "serviceCount": 46,
-      "officialServiceCount": 0
+      "serviceCount": 50,
+      "officialServiceCount": 4
     },
     {
       "uf": "TO",
       "state": "Tocantins",
       "folder": "Tocantins",
       "cityCount": 5,
-      "serviceCount": 15,
-      "officialServiceCount": 2
+      "serviceCount": 16,
+      "officialServiceCount": 3
     }
   ]
 }

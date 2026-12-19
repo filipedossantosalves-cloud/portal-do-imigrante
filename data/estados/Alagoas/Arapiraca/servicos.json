@@ -2,8 +2,8 @@
   "uf": "AL",
   "state": "Alagoas",
   "city": "Arapiraca",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "al-curated-arapiraca-caps-nise",
@@ -107,6 +107,56 @@
         "Horário a confirmar"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-95e33113d88d73dd569b",
+      "name": "Receita Federal — ARF Arapiraca",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "Arapiraca",
+      "address": "Av. Deputada Ceci Cunha, 555, Novo Horizonte",
+      "map": "",
+      "phone": "(82) 98172-5742",
+      "phoneLabel": "(82) 98172-5742",
+      "hours": "8h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04049",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos. Outro telefone da agência: (82) 3076-0270."
+    },
+    {
+      "id": "wb-0fab8e72d4be5215f5ae",
+      "name": "Central do Cadastro Único",
+      "category": "assistencia",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "Arapiraca",
+      "address": "Av. Rio Branco, 104, Centro",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "Segunda a sexta, 8h às 16h",
+      "source": "Prefeitura de Arapiraca",
+      "sourceUrl": "https://guiadeservicos.arapiraca.al.gov.br/servico/493",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Procure a Central ou o CRAS de referência da sua família. A carta de serviços lista atendimento descentralizado em Batingas, Canafístula, Mangabeiras, Planalto e Primavera."
     }
   ]
 }

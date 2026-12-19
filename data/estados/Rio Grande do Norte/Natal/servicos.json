@@ -2,8 +2,8 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "city": "Natal",
-  "serviceCount": 6,
-  "officialServiceCount": 1,
+  "serviceCount": 7,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00206-rn-natal-cras-alecrim",
@@ -153,6 +153,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme dia e agendamento em rne.delemig.drex.srrn@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "wb-bdccc471c831acddf986",
+      "name": "UPA Potengi",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Natal",
+      "address": "Av. Senhor do Bomfim, s/n, Potengi",
+      "map": "",
+      "phone": "(84) 3232-4450",
+      "phoneLabel": "(84) 3232-4450",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408107923287",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
     }
   ]
 }

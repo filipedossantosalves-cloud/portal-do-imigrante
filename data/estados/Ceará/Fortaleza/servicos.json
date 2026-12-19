@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Fortaleza",
-  "serviceCount": 10,
-  "officialServiceCount": 4,
+  "serviceCount": 11,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ce-curated-fortaleza-centro-pop-benfica",
@@ -256,6 +256,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-fddc5e7149490630f423",
+      "name": "Polícia Federal — Migração em Fortaleza",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Fortaleza",
+      "address": "Shopping Iguatemi Bosque, Alameda de Serviços, Av. Washington Soares, 85, Edson Queiroz",
+      "map": "",
+      "phone": "(85) 3533-4180",
+      "phoneLabel": "(85) 3533-4180",
+      "hours": "Segunda a sexta, 7h às 14h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Agende previamente pelo site da PF. ure.drex.srce@pf.gov.br"
     }
   ]
 }

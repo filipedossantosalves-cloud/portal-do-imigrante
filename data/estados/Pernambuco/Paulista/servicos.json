@@ -1,0 +1,33 @@
+{
+  "uf": "PE",
+  "state": "Pernambuco",
+  "city": "Paulista",
+  "services": [
+    {
+      "id": "wb-44233bba16d0cc1fcbcb",
+      "name": "Sine — Paulista",
+      "category": "trabalho",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Paulista",
+      "address": "Praça Cel. Frederico Lundgren, s/n, Centro",
+      "map": "",
+      "phone": "(81) 3183-7296",
+      "phoneLabel": "(81) 3183-7296",
+      "hours": "Segunda a sexta, 8h às 17h",
+      "source": "Secretaria de Desenvolvimento Profissional e Empreendedorismo de Pernambuco",
+      "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/paulista/",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: paulista@sedepe.pe.gov.br"
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

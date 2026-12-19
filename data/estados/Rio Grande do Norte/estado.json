@@ -3,22 +3,34 @@
   "state": "Rio Grande do Norte",
   "coverageKey": null,
   "coverage": null,
-  "cityCount": 2,
-  "serviceCount": 9,
-  "officialServiceCount": 2,
+  "cityCount": 4,
+  "serviceCount": 14,
+  "officialServiceCount": 7,
   "cities": [
+    {
+      "name": "Macaíba",
+      "folder": "Macaíba",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Mossoró",
       "folder": "Mossoró",
-      "serviceCount": 3,
-      "officialServiceCount": 1
+      "serviceCount": 5,
+      "officialServiceCount": 3
     },
     {
       "name": "Natal",
       "folder": "Natal",
-      "serviceCount": 6,
+      "serviceCount": 7,
+      "officialServiceCount": 2
+    },
+    {
+      "name": "São Gonçalo do Amarante",
+      "folder": "São Gonçalo do Amarante",
+      "serviceCount": 1,
       "officialServiceCount": 1
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

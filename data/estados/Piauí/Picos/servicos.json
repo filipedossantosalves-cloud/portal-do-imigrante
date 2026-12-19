@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Picos",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00198-pi-picos-hospital-municipal-de-picos",
@@ -29,6 +29,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-db5e613bfc2c5d8dc26f",
+      "name": "Polícia Federal — Migração em Picos",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Picos",
+      "address": "Av. Urbano Eulálio Filho, 1130, Canto da Várzea",
+      "map": "",
+      "phone": "(86) 3089-9987",
+      "phoneLabel": "(86) 3089-9987",
+      "hours": "Dias úteis, 9h às 12h e 14h às 17h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme a competência para o seu município e o tipo de registro antes de ir. pa.pcs.srpi@pf.gov.br"
     }
   ]
 }

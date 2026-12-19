@@ -1,0 +1,33 @@
+{
+  "uf": "RN",
+  "state": "Rio Grande do Norte",
+  "city": "São Gonçalo do Amarante",
+  "services": [
+    {
+      "id": "wb-f99008924e68a87f7080",
+      "name": "Central do Cadastro Único",
+      "category": "assistencia",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "São Gonçalo do Amarante",
+      "address": "Av. Alexandre Cavalcanti, 726, CEP 59291-625",
+      "map": "",
+      "phone": "(84) 99924-6865",
+      "phoneLabel": "(84) 99924-6865",
+      "hours": "Segunda a sexta, 8h às 16h",
+      "source": "Prefeitura de São Gonçalo do Amarante",
+      "sourceUrl": "https://www.saogoncalo.rn.gov.br/setores.php?set=113",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Consulte a unidade central pelo telefone ou por cadastrounicopbfsga@gmail.com para confirmar os documentos e a necessidade de agendamento."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

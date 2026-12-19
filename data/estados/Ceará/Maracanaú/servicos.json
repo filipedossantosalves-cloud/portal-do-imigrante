@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Maracanaú",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ce-curated-maracanau-centro-pop",
@@ -132,6 +132,30 @@
         "A página informa a faixa de horário, mas não especifica os dias de atendimento"
       ],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-6dc282483b7afa9146f0",
+      "name": "UPA Maracanaú",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Maracanaú",
+      "address": "Rua João Henrique da Silva, s/n, Pajuçara",
+      "map": "",
+      "phone": "(85) 4042-7720",
+      "phoneLabel": "(85) 4042-7720",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307659411798",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
     }
   ]
 }

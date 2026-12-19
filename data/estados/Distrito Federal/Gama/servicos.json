@@ -2,8 +2,8 @@
   "uf": "DF",
   "state": "Distrito Federal",
   "city": "Gama",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00304-df-gama-upa-gama",
@@ -30,6 +30,32 @@
         "Endereço a confirmar"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "svc-00286-df-brasilia-df-hospital-regional-do-gama-hrg",
+      "name": "Hospital Regional do Gama — pronto-socorro",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "DF",
+      "state": "Distrito Federal",
+      "city": "Gama",
+      "address": "Área Especial 1, Setor Central, Gama/DF",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "Pronto-socorro 24h",
+      "source": "Secretaria de Saúde do Distrito Federal",
+      "sourceUrl": "https://www.saude.df.gov.br/documents/37101/1116509/CARTA-DE-SERVI%C3%87OS-HOSPITAL-REGIONAL-DO-GAMA-1.pdf/46ce09df-4eb2-8a70-c063-e9b078f70002#page=1",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Na emergência, abra a ficha. A clínica médica faz classificação de risco. A disponibilidade de especialidades pode variar."
     }
   ]
 }

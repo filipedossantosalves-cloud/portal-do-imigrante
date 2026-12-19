@@ -2,8 +2,8 @@
   "uf": "SE",
   "state": "Sergipe",
   "city": "Itabaiana",
-  "serviceCount": 4,
-  "officialServiceCount": 0,
+  "serviceCount": 5,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00245-se-itabaiana-caps-itabaiana",
@@ -104,6 +104,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-878f5e066d6cb9de28d9",
+      "name": "Receita Federal — PST Itabaiana",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Itabaiana",
+      "address": "Av. José Amâncio Bispo, 5419, CEAC Shopping Peixoto",
+      "map": "",
+      "phone": "(79) 2105-3147",
+      "phoneLabel": "(79) 2105-3147",
+      "hours": "8h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05014",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos."
     }
   ]
 }

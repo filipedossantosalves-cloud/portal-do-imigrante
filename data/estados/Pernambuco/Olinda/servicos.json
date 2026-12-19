@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Olinda",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "pe-olinda-agencia-trabalho",
@@ -130,6 +130,30 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Urgência clínica e pediátrica por demanda espontânea. Prioridade por classificação de risco."
+    },
+    {
+      "id": "wb-31e60b77f79645af373f",
+      "name": "Sine — Expresso Cidadão",
+      "category": "trabalho",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Olinda",
+      "address": "Expresso Cidadão, L4, Rua Carmelita Muniz Soares de Araújo, 225, Casa Caiada",
+      "map": "",
+      "phone": "(81) 3183-8112",
+      "phoneLabel": "(81) 3183-8112",
+      "hours": "Segunda a sexta, 8h às 20h, e sábado, 8h às 13h30",
+      "source": "Secretaria de Desenvolvimento Profissional e Empreendedorismo de Pernambuco",
+      "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/expresso-olinda/",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: agenciaolinda@sedepe.pe.gov.br"
     }
   ]
 }

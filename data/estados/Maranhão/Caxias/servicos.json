@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "Caxias",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ma-curated-caxias-cras-bacuri",
@@ -110,6 +110,30 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 30/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-207bf67f295f057e7f14",
+      "name": "Polícia Federal — Retirada de CRNM em Caxias",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "Caxias",
+      "address": "Rua do Parnazio, 676, Ponte",
+      "map": "",
+      "phone": "(99) 3422-6513",
+      "phoneLabel": "(99) 3422-6513",
+      "hours": "Retirada em dias úteis de segunda a sexta, 8h às 11h e 14h às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Retirada de Carteira de Registro Nacional Migratório sem agendamento. Para outros serviços, consulte o setor por telefone."
     }
   ]
 }

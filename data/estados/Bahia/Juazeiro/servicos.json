@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Juazeiro",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 7,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ba-curated-juazeiro-ciam",
@@ -134,6 +134,54 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-afe9914226a6b88a6b23",
+      "name": "UPA Dr. João Oliveira",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Juazeiro",
+      "address": "Rodovia Lomanto Júnior, s/n, km 4, Castelo Branco",
+      "map": "",
+      "phone": "(74) 3613-4288",
+      "phoneLabel": "(74) 3613-4288",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2918407094647",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "wb-ce4a41d4767c95d0602a",
+      "name": "Polícia Federal — Migração em Juazeiro",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Juazeiro",
+      "address": "Rua Amazonas, 99, Santo Antônio",
+      "map": "",
+      "phone": "(74) 3614-9137",
+      "phoneLabel": "(74) 3614-9137",
+      "hours": "8h às 12h e 14h às 17h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. umig.jzo.ba@pf.gov.br"
     }
   ]
 }

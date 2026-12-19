@@ -12,18 +12,18 @@
     ],
     "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
     "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 26,
+    "records": 27,
     "verified": "2026-06-30"
   },
   "cityCount": 5,
-  "serviceCount": 32,
-  "officialServiceCount": 26,
+  "serviceCount": 33,
+  "officialServiceCount": 27,
   "cities": [
     {
       "name": "Caxias",
       "folder": "Caxias",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Imperatriz",
@@ -50,5 +50,5 @@
       "officialServiceCount": 4
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

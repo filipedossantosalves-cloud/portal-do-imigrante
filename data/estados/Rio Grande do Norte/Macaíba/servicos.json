@@ -1,0 +1,33 @@
+{
+  "uf": "RN",
+  "state": "Rio Grande do Norte",
+  "city": "Macaíba",
+  "services": [
+    {
+      "id": "wb-019a88ade9843580240a",
+      "name": "UPA Macaíba",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Macaíba",
+      "address": "Av. Jundiaí, RN-160, 1050, Campinas",
+      "map": "",
+      "phone": "(84) 3271-4204",
+      "phoneLabel": "(84) 3271-4204",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2407106742017",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

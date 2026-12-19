@@ -2,8 +2,8 @@
   "uf": "AL",
   "state": "Alagoas",
   "city": "Palmeira dos Índios",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "al-curated-palmeira-caps-osvaldo",
@@ -104,6 +104,32 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-d34e1a0f20aed75efcb9",
+      "name": "UPA Dra. Helenilda Veloso Pimentel Canales",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "Palmeira dos Índios",
+      "address": "Rua Bráulio Montenegro, s/n, Vila Maria",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "24h",
+      "source": "Prefeitura de Palmeira dos Índios",
+      "sourceUrl": "https://palmeiradosindios.al.gov.br/unidades-de-saude/",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso."
     }
   ]
 }

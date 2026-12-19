@@ -4,14 +4,14 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 5,
-  "serviceCount": 15,
-  "officialServiceCount": 2,
+  "serviceCount": 16,
+  "officialServiceCount": 3,
   "cities": [
     {
       "name": "Araguaína",
       "folder": "Araguaína",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Gurupi",
@@ -38,5 +38,5 @@
       "officialServiceCount": 2
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

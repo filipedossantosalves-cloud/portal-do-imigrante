@@ -4,8 +4,8 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 3,
-  "serviceCount": 9,
-  "officialServiceCount": 2,
+  "serviceCount": 11,
+  "officialServiceCount": 4,
   "cities": [
     {
       "name": "Parnaíba",
@@ -16,15 +16,15 @@
     {
       "name": "Picos",
       "folder": "Picos",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Teresina",
       "folder": "Teresina",
-      "serviceCount": 6,
-      "officialServiceCount": 1
+      "serviceCount": 7,
+      "officialServiceCount": 2
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

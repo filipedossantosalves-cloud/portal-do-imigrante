@@ -2,8 +2,8 @@
   "uf": "SE",
   "state": "Sergipe",
   "city": "Aracaju",
-  "serviceCount": 28,
-  "officialServiceCount": 0,
+  "serviceCount": 30,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00211-se-aracaju-abrigo-municipal-de-aracaju",
@@ -707,6 +707,54 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-38bf17f0ae29b8221113",
+      "name": "Receita Federal — CAC Aracaju",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Aracaju",
+      "address": "Av. Mário Jorge Menezes Vieira, 3028, Nexus Empresarial, Coroa do Meio",
+      "map": "",
+      "phone": "(79) 2105-3100",
+      "phoneLabel": "(79) 2105-3100",
+      "hours": "8h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05012",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos."
+    },
+    {
+      "id": "wb-f8f63b5094e4d8e0769e",
+      "name": "Polícia Federal — Migração em Aracaju",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Aracaju",
+      "address": "Shopping RioMar, 2º piso, Av. Delmiro Gouveia, 400, Coroa do Meio",
+      "map": "",
+      "phone": "(79) 3234-8542",
+      "phoneLabel": "(79) 3234-8542",
+      "hours": "8h às 13h e 13h às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sergipe/",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. nre.drex.srse@pf.gov.br"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Teresina",
-  "serviceCount": 6,
-  "officialServiceCount": 1,
+  "serviceCount": 7,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00199-pi-teresina-cras-centro",
@@ -153,6 +153,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme dia e agendamento em delemig.drex.srpi@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "wb-d69cf7dad4219d2ec4e8",
+      "name": "UPA Dr. Antônio Dib Tajra",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Teresina",
+      "address": "Rua Saturno, 4281, Satélite",
+      "map": "",
+      "phone": "(86) 3231-5755",
+      "phoneLabel": "(86) 3231-5755",
+      "hours": "24h (cadastro CNES)",
+      "source": "Ministério da Saúde — CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2211009939571",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
     }
   ]
 }

@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Salvador",
-  "serviceCount": 10,
-  "officialServiceCount": 4,
+  "serviceCount": 11,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ba-curated-salvador-cram-loreta-valadares",
@@ -259,6 +259,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-c1d98046040a127bb2a1",
+      "name": "Polícia Federal — Migração em Salvador",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Salvador",
+      "address": "Aeroporto Internacional Luís Eduardo Magalhães, Praça Gago Coutinho, 282, São Cristóvão",
+      "map": "",
+      "phone": "(71) 3254-4460",
+      "phoneLabel": "(71) 3254-4460",
+      "hours": "Segunda a sexta, dias úteis, 9h às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. migracao.srba@pf.gov.br"
     }
   ]
 }

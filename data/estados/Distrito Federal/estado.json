@@ -13,12 +13,12 @@
     "territorialUnit": "Regiões administrativas",
     "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
     "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-    "records": 20,
+    "records": 21,
     "verified": "2026-06-29"
   },
   "cityCount": 12,
   "serviceCount": 75,
-  "officialServiceCount": 20,
+  "officialServiceCount": 21,
   "cities": [
     {
       "name": "Brasília",
@@ -29,7 +29,7 @@
     {
       "name": "Brasília - DF",
       "folder": "Brasília - DF",
-      "serviceCount": 35,
+      "serviceCount": 34,
       "officialServiceCount": 0
     },
     {
@@ -47,8 +47,8 @@
     {
       "name": "Gama",
       "folder": "Gama",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Itapoã",
@@ -92,5 +92,6 @@
       "serviceCount": 6,
       "officialServiceCount": 4
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

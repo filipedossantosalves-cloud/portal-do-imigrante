@@ -1,14 +1,14 @@
 window.RESEARCH_DESK_DATA={
-  "generatedAt": "2026-12-19T02:45:13.264Z",
+  "generatedAt": "2026-12-19T03:09:52.653Z",
   "totals": {
     "states": 27,
-    "cities": 163,
-    "services": 794,
-    "rawWorkspaceServices": 805,
+    "cities": 166,
+    "services": 825,
+    "rawWorkspaceServices": 836,
     "supersededLegacyRecords": 11,
-    "officialServices": 338,
+    "officialServices": 370,
     "pendingStates": 11,
-    "publicServices": 822,
+    "publicServices": 853,
     "unassignedPublicServices": 28
   },
   "recommendedNext": {
@@ -27,7 +27,7 @@ window.RESEARCH_DESK_DATA={
       ],
       "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
       "records": 1,
-      "verified": "2026-12-18"
+      "verified": "2026-12-19"
     },
     "cities": [
       {
@@ -830,9 +830,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "AL",
       "state": "Alagoas",
       "folder": "Alagoas",
-      "serviceCount": 25,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 31,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -845,17 +845,17 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 26,
         "verified": "2026-06-28"
       },
       "cities": [
         {
           "name": "Arapiraca",
           "folder": "Arapiraca",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -920,16 +920,46 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-95e33113d88d73dd569b",
+              "name": "Receita Federal — ARF Arapiraca",
+              "category": "outros",
+              "city": "Arapiraca",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04049",
+              "phone": "(82) 98172-5742",
+              "address": "Av. Deputada Ceci Cunha, 555, Novo Horizonte",
+              "hours": "8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-0fab8e72d4be5215f5ae",
+              "name": "Central do Cadastro Único",
+              "category": "assistencia",
+              "city": "Arapiraca",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://guiadeservicos.arapiraca.al.gov.br/servico/493",
+              "phone": "",
+              "address": "Av. Rio Branco, 104, Centro",
+              "hours": "Segunda a sexta, 8h às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Maceió",
           "folder": "Maceió",
-          "serviceCount": 9,
-          "rawServiceCount": 10,
+          "serviceCount": 12,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 7,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1048,12 +1078,12 @@ window.RESEARCH_DESK_DATA={
               "state": "Alagoas",
               "uf": "AL",
               "sourceRegistered": true,
-              "sourceUrl": "https://maceio.al.gov.br/noticias/semtes/secretaria-do-trabalho-oferta-1-583-vagas-de-emprego-por-meio-do-sine-maceio",
+              "sourceUrl": "https://maceio.al.gov.br/noticias/semtes/sine-maceio-oferece-cursos-e-encaminhamento-para-o-mercado-de-trabalho",
               "phone": "0800 082 6205",
               "address": "Rua do Livramento, 468, 2º piso, Shopping Popular, Centro",
-              "hours": "Segunda a sexta, das 8h às 14h",
-              "priority": "Baixa",
-              "verified": "28/06/2026"
+              "hours": "Segunda a sexta, 8h às 14h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             },
             {
               "id": "svc-00160-al-maceio-upa-trapiche",
@@ -1069,6 +1099,51 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-fa965146c7a03bc092d5",
+              "name": "Receita Federal — CAC Maceió",
+              "category": "outros",
+              "city": "Maceió",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04012",
+              "phone": "(82) 98173-3666",
+              "address": "Rua Sá e Albuquerque, 541, prédio anexo, Jaraguá",
+              "hours": "8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-0c673e7cc59a168e245e",
+              "name": "UPA Dr. Délio Almeida — Jaraguá",
+              "category": "saude",
+              "city": "Maceió",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://alagoasdigital.al.gov.br/unidade-de-atendimento/1351",
+              "phone": "(82) 98752-2864",
+              "address": "Av. Walter Ananias, s/n, Jaraguá",
+              "hours": "24h",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-fdcbd2c6f684964f3ad1",
+              "name": "Polícia Federal — Migração em Maceió",
+              "category": "outros",
+              "city": "Maceió",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/alagoas/superintendencia-regional-em-alagoas",
+              "phone": "(82) 3216-6701",
+              "address": "Av. Walter Ananias, 705, Jaraguá",
+              "hours": "Segunda a sexta, 8h30 às 11h30 e 14h às 16h30",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -1149,10 +1224,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Palmeira dos Índios",
           "folder": "Palmeira dos Índios",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1217,6 +1292,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 14h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-d34e1a0f20aed75efcb9",
+              "name": "UPA Dra. Helenilda Veloso Pimentel Canales",
+              "category": "saude",
+              "city": "Palmeira dos Índios",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://palmeiradosindios.al.gov.br/unidades-de-saude/",
+              "phone": "",
+              "address": "Rua Bráulio Montenegro, s/n, Vila Maria",
+              "hours": "24h",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -2567,9 +2657,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "BA",
       "state": "Bahia",
       "folder": "Bahia",
-      "serviceCount": 25,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 29,
+      "officialServiceCount": 24,
+      "targetOfficialServiceCount": 24,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -2582,7 +2672,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 24,
         "verified": "2026-06-28"
       },
       "cities": [
@@ -2737,10 +2827,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Juazeiro",
           "folder": "Juazeiro",
-          "serviceCount": 4,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2805,16 +2895,46 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-afe9914226a6b88a6b23",
+              "name": "UPA Dr. João Oliveira",
+              "category": "saude",
+              "city": "Juazeiro",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2918407094647",
+              "phone": "(74) 3613-4288",
+              "address": "Rodovia Lomanto Júnior, s/n, km 4, Castelo Branco",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-ce4a41d4767c95d0602a",
+              "name": "Polícia Federal — Migração em Juazeiro",
+              "category": "outros",
+              "city": "Juazeiro",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+              "phone": "(74) 3614-9137",
+              "address": "Rua Amazonas, 99, Santo Antônio",
+              "hours": "8h às 12h e 14h às 17h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Salvador",
           "folder": "Salvador",
-          "serviceCount": 9,
-          "rawServiceCount": 10,
+          "serviceCount": 10,
+          "rawServiceCount": 11,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2954,16 +3074,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-c1d98046040a127bb2a1",
+              "name": "Polícia Federal — Migração em Salvador",
+              "category": "outros",
+              "city": "Salvador",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+              "phone": "(71) 3254-4460",
+              "address": "Aeroporto Internacional Luís Eduardo Magalhães, Praça Gago Coutinho, 282, São Cristóvão",
+              "hours": "Segunda a sexta, dias úteis, 9h às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Vitória da Conquista",
           "folder": "Vitória da Conquista",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3028,6 +3163,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 9h às 18h",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-056d6ccf300b419a992e",
+              "name": "Polícia Federal — Migração em Vitória da Conquista",
+              "category": "outros",
+              "city": "Vitória da Conquista",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+              "phone": "(77) 3421-5969",
+              "address": "SAC Conquista II, Av. Olívia Flores, 2500, Candeias",
+              "hours": "Segunda a sexta, dias úteis, 9h às 12h e 13h às 18h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -3037,9 +3187,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "CE",
       "state": "Ceará",
       "folder": "Ceará",
-      "serviceCount": 27,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 32,
+      "officialServiceCount": 25,
+      "targetOfficialServiceCount": 25,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -3052,7 +3202,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
+        "records": 25,
         "verified": "2026-06-29"
       },
       "cities": [
@@ -3133,10 +3283,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Fortaleza",
           "folder": "Fortaleza",
-          "serviceCount": 10,
-          "rawServiceCount": 10,
+          "serviceCount": 11,
+          "rawServiceCount": 11,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3291,16 +3441,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-fddc5e7149490630f423",
+              "name": "Polícia Federal — Migração em Fortaleza",
+              "category": "outros",
+              "city": "Fortaleza",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+              "phone": "(85) 3533-4180",
+              "address": "Shopping Iguatemi Bosque, Alameda de Serviços, Av. Washington Soares, 85, Edson Queiroz",
+              "hours": "Segunda a sexta, 7h às 14h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juazeiro do Norte",
           "folder": "Juazeiro do Norte",
-          "serviceCount": 4,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3365,16 +3530,46 @@ window.RESEARCH_DESK_DATA={
               "hours": "Das 8h às 17h; confirmar dias de atendimento",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "wb-1880c8c0f0e56dbab772",
+              "name": "UPA Limoeiro",
+              "category": "saude",
+              "city": "Juazeiro do Norte",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307307501366",
+              "phone": "(88) 2178-8013",
+              "address": "Rua Capitão Domingos, s/n, Limoeiro",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-2bc71f61753951313d0a",
+              "name": "Polícia Federal — Migração em Juazeiro do Norte",
+              "category": "outros",
+              "city": "Juazeiro do Norte",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+              "phone": "(88) 3311-3211",
+              "address": "Av. Castelo Branco, 400, CEP 63050-480",
+              "hours": "Segunda a sexta, 8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Maracanaú",
           "folder": "Maracanaú",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3454,16 +3649,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Das 8h às 17h; confirmar dias de atendimento",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "wb-6dc282483b7afa9146f0",
+              "name": "UPA Maracanaú",
+              "category": "saude",
+              "city": "Maracanaú",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307659411798",
+              "phone": "(85) 4042-7720",
+              "address": "Rua João Henrique da Silva, s/n, Pajuçara",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sobral",
           "folder": "Sobral",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3528,6 +3738,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Das 8h às 17h; confirmar dias de atendimento",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "wb-74d111536e74942b47fd",
+              "name": "Polícia Federal — Migração em Sobral",
+              "category": "outros",
+              "city": "Sobral",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara",
+              "phone": "(85) 3533-4162",
+              "address": "Centro de Convenções de Sobral, Rua Padre Anchieta, s/n, Campos Velhos",
+              "hours": "Segunda a sexta, 13h30 às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -3538,8 +3763,8 @@ window.RESEARCH_DESK_DATA={
       "state": "Distrito Federal",
       "folder": "Distrito Federal",
       "serviceCount": 73,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "officialServiceCount": 21,
+      "targetOfficialServiceCount": 21,
       "status": "reviewed",
       "cityCount": 12,
       "coverage": {
@@ -3553,7 +3778,7 @@ window.RESEARCH_DESK_DATA={
         "territorialUnit": "Regiões administrativas",
         "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
         "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-        "records": 20,
+        "records": 21,
         "verified": "2026-06-29"
       },
       "cities": [
@@ -3724,11 +3949,11 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Brasília - DF",
           "folder": "Brasília - DF",
-          "serviceCount": 35,
-          "rawServiceCount": 35,
+          "serviceCount": 34,
+          "rawServiceCount": 34,
           "supersededLegacyCount": 0,
           "officialServiceCount": 0,
-          "missingSourceCount": 35,
+          "missingSourceCount": 34,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
@@ -4006,21 +4231,6 @@ window.RESEARCH_DESK_DATA={
             {
               "id": "svc-00285-df-brasilia-df-hospital-regional-de-taguatinga-hrt",
               "name": "Hospital Regional de Taguatinga (HRT)",
-              "category": "saude",
-              "city": "Brasília - DF",
-              "state": "Distrito Federal",
-              "uf": "DF",
-              "sourceRegistered": false,
-              "sourceUrl": "",
-              "phone": "",
-              "address": "",
-              "hours": "Confirmar no canal oficial",
-              "priority": "Urgente",
-              "verified": ""
-            },
-            {
-              "id": "svc-00286-df-brasilia-df-hospital-regional-do-gama-hrg",
-              "name": "Hospital Regional do Gama (HRG)",
               "category": "saude",
               "city": "Brasília - DF",
               "state": "Distrito Federal",
@@ -4381,10 +4591,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Gama",
           "folder": "Gama",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -4404,6 +4614,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "svc-00286-df-brasilia-df-hospital-regional-do-gama-hrg",
+              "name": "Hospital Regional do Gama — pronto-socorro",
+              "category": "saude",
+              "city": "Gama",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saude.df.gov.br/documents/37101/1116509/CARTA-DE-SERVI%C3%87OS-HOSPITAL-REGIONAL-DO-GAMA-1.pdf/46ce09df-4eb2-8a70-c063-e9b078f70002#page=1",
+              "phone": "",
+              "address": "Área Especial 1, Setor Central, Gama/DF",
+              "hours": "Pronto-socorro 24h",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -6078,9 +6303,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "MA",
       "state": "Maranhão",
       "folder": "Maranhão",
-      "serviceCount": 32,
-      "officialServiceCount": 26,
-      "targetOfficialServiceCount": 26,
+      "serviceCount": 33,
+      "officialServiceCount": 27,
+      "targetOfficialServiceCount": 27,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -6093,17 +6318,17 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 26,
+        "records": 27,
         "verified": "2026-06-30"
       },
       "cities": [
         {
           "name": "Caxias",
           "folder": "Caxias",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6168,6 +6393,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia",
               "priority": "Alta",
               "verified": "30/06/2026"
+            },
+            {
+              "id": "wb-207bf67f295f057e7f14",
+              "name": "Polícia Federal — Retirada de CRNM em Caxias",
+              "category": "outros",
+              "city": "Caxias",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao",
+              "phone": "(99) 3422-6513",
+              "address": "Rua do Parnazio, 676, Ponte",
+              "hours": "Retirada em dias úteis de segunda a sexta, 8h às 11h e 14h às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -8831,7 +9071,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
         "records": 1,
-        "verified": "2026-12-18"
+        "verified": "2026-12-19"
       },
       "cities": [
         {
@@ -9906,11 +10146,11 @@ window.RESEARCH_DESK_DATA={
       "uf": "PE",
       "state": "Pernambuco",
       "folder": "Pernambuco",
-      "serviceCount": 29,
-      "officialServiceCount": 22,
-      "targetOfficialServiceCount": 22,
+      "serviceCount": 32,
+      "officialServiceCount": 25,
+      "targetOfficialServiceCount": 25,
       "status": "reviewed",
-      "cityCount": 6,
+      "cityCount": 7,
       "coverage": {
         "cities": [
           "Recife",
@@ -9921,7 +10161,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 22,
+        "records": 25,
         "verified": "2026-06-28"
       },
       "cities": [
@@ -9954,18 +10194,18 @@ window.RESEARCH_DESK_DATA={
             },
             {
               "id": "pe-caruaru-policia-federal",
-              "name": "Delegacia de Polícia Federal — Caruaru",
+              "name": "Polícia Federal — Migração em Caruaru",
               "category": "outros",
               "city": "Caruaru",
               "state": "Pernambuco",
               "uf": "PE",
               "sourceRegistered": true,
-              "sourceUrl": "https://conheca.caruaru.pe.gov.br/outras-informacoes/servicos-publicos",
-              "phone": "(81) 3721-1485",
-              "address": "Avenida Dr. Pedro Jordão, 532, Maurício de Nassau",
-              "hours": "Confirmar no canal oficial",
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco",
+              "phone": "(81) 3725-6612",
+              "address": "Av. Dr. Pedro Jordão, 333, Maurício de Nassau",
+              "hours": "8h às 12h e 14h às 16h",
               "priority": "Alta",
-              "verified": "28/06/2026"
+              "verified": "19/12/2026"
             },
             {
               "id": "pe-caruaru-hra",
@@ -10105,10 +10345,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Olinda",
           "folder": "Olinda",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10188,16 +10428,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas, todos os dias",
               "priority": "Urgente",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-31e60b77f79645af373f",
+              "name": "Sine — Expresso Cidadão",
+              "category": "trabalho",
+              "city": "Olinda",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/expresso-olinda/",
+              "phone": "(81) 3183-8112",
+              "address": "Expresso Cidadão, L4, Rua Carmelita Muniz Soares de Araújo, 225, Casa Caiada",
+              "hours": "Segunda a sexta, 8h às 20h, e sábado, 8h às 13h30",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Paulista",
+          "folder": "Paulista",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-44233bba16d0cc1fcbcb",
+              "name": "Sine — Paulista",
+              "category": "trabalho",
+              "city": "Paulista",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/paulista/",
+              "phone": "(81) 3183-7296",
+              "address": "Praça Cel. Frederico Lundgren, s/n, Centro",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Petrolina",
           "folder": "Petrolina",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 3,
+          "officialServiceCount": 4,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10247,6 +10531,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-9cb2fe891cd52d9ba093",
+              "name": "Sine — Petrolina",
+              "category": "trabalho",
+              "city": "Petrolina",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.sedepe.pe.gov.br/unidade/petrolina/",
+              "phone": "(87) 3866-6541",
+              "address": "River Shopping, Av. Monsenhor Ângelo Sampaio, 100, Centro",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10450,8 +10749,8 @@ window.RESEARCH_DESK_DATA={
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
-      "serviceCount": 9,
-      "officialServiceCount": 2,
+      "serviceCount": 11,
+      "officialServiceCount": 4,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
       "cityCount": 3,
@@ -10459,11 +10758,12 @@ window.RESEARCH_DESK_DATA={
         "partial": true,
         "cities": [
           "Parnaíba",
+          "Picos",
           "Teresina"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 4,
+        "verified": "2026-12-19"
       },
       "cities": [
         {
@@ -10513,10 +10813,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Picos",
           "folder": "Picos",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10536,16 +10836,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-db5e613bfc2c5d8dc26f",
+              "name": "Polícia Federal — Migração em Picos",
+              "category": "outros",
+              "city": "Picos",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+              "phone": "(86) 3089-9987",
+              "address": "Av. Urbano Eulálio Filho, 1130, Canto da Várzea",
+              "hours": "Dias úteis, 9h às 12h e 14h às 17h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Teresina",
           "folder": "Teresina",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10640,6 +10955,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "9h às 16h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-d69cf7dad4219d2ec4e8",
+              "name": "UPA Dr. Antônio Dib Tajra",
+              "category": "saude",
+              "city": "Teresina",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2211009939571",
+              "phone": "(86) 3231-5755",
+              "address": "Rua Saturno, 4281, Satélite",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -10928,29 +11258,60 @@ window.RESEARCH_DESK_DATA={
       "uf": "RN",
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
-      "serviceCount": 9,
-      "officialServiceCount": 2,
+      "serviceCount": 14,
+      "officialServiceCount": 7,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
-      "cityCount": 2,
+      "cityCount": 4,
       "coverage": {
         "partial": true,
         "cities": [
+          "Macaíba",
           "Mossoró",
-          "Natal"
+          "Natal",
+          "São Gonçalo do Amarante"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 7,
+        "verified": "2026-12-19"
       },
       "cities": [
         {
-          "name": "Mossoró",
-          "folder": "Mossoró",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "name": "Macaíba",
+          "folder": "Macaíba",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-019a88ade9843580240a",
+              "name": "UPA Macaíba",
+              "category": "saude",
+              "city": "Macaíba",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2407106742017",
+              "phone": "(84) 3271-4204",
+              "address": "Av. Jundiaí, RN-160, 1050, Campinas",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Mossoró",
+          "folder": "Mossoró",
+          "serviceCount": 5,
+          "rawServiceCount": 5,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 3,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11000,16 +11361,46 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 10h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-57893a1c4591547d293d",
+              "name": "Receita Federal — ARF Mossoró",
+              "category": "outros",
+              "city": "Mossoró",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04062",
+              "phone": "(84) 3113-6236",
+              "address": "Av. Alberto Maranhão, 1720, Centro",
+              "hours": "8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-1c7df2e954a3c7a8cb77",
+              "name": "UPA Raimundo Benjamim Franco",
+              "category": "saude",
+              "city": "Mossoró",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408006902235",
+              "phone": "(84) 3315-3417",
+              "address": "Rua Souza Leão, s/n, Belo Horizonte",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Natal",
           "folder": "Natal",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11104,6 +11495,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 16h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-bdccc471c831acddf986",
+              "name": "UPA Potengi",
+              "category": "saude",
+              "city": "Natal",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408107923287",
+              "phone": "(84) 3232-4450",
+              "address": "Av. Senhor do Bomfim, s/n, Potengi",
+              "hours": "24h (cadastro CNES)",
+              "priority": "Urgente",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "São Gonçalo do Amarante",
+          "folder": "São Gonçalo do Amarante",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-f99008924e68a87f7080",
+              "name": "Central do Cadastro Único",
+              "category": "assistencia",
+              "city": "São Gonçalo do Amarante",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saogoncalo.rn.gov.br/setores.php?set=113",
+              "phone": "(84) 99924-6865",
+              "address": "Av. Alexandre Cavalcanti, 726, CEP 59291-625",
+              "hours": "Segunda a sexta, 8h às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -13782,20 +14217,30 @@ window.RESEARCH_DESK_DATA={
       "uf": "SE",
       "state": "Sergipe",
       "folder": "Sergipe",
-      "serviceCount": 46,
-      "officialServiceCount": 0,
+      "serviceCount": 50,
+      "officialServiceCount": 4,
       "targetOfficialServiceCount": 20,
-      "status": "pending",
+      "status": "in-progress",
       "cityCount": 11,
-      "coverage": null,
+      "coverage": {
+        "partial": true,
+        "cities": [
+          "Aracaju",
+          "Estância",
+          "Itabaiana"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 4,
+        "verified": "2026-12-19"
+      },
       "cities": [
         {
           "name": "Aracaju",
           "folder": "Aracaju",
-          "serviceCount": 28,
-          "rawServiceCount": 28,
+          "serviceCount": 30,
+          "rawServiceCount": 30,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 28,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14220,6 +14665,36 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-38bf17f0ae29b8221113",
+              "name": "Receita Federal — CAC Aracaju",
+              "category": "outros",
+              "city": "Aracaju",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05012",
+              "phone": "(79) 2105-3100",
+              "address": "Av. Mário Jorge Menezes Vieira, 3028, Nexus Empresarial, Coroa do Meio",
+              "hours": "8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-f8f63b5094e4d8e0769e",
+              "name": "Polícia Federal — Migração em Aracaju",
+              "category": "outros",
+              "city": "Aracaju",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sergipe/",
+              "phone": "(79) 3234-8542",
+              "address": "Shopping RioMar, 2º piso, Av. Delmiro Gouveia, 400, Coroa do Meio",
+              "hours": "8h às 13h e 13h às 16h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14284,10 +14759,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Estância",
           "folder": "Estância",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14352,16 +14827,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "wb-4e5a3b0f50d092884ed6",
+              "name": "Receita Federal — PST Estância",
+              "category": "outros",
+              "city": "Estância",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05013",
+              "phone": "",
+              "address": "Rua Dr. Pedro Soares, 403, SEFAZ, Centro",
+              "hours": "8h às 12h e 13h às 15h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Itabaiana",
           "folder": "Itabaiana",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14426,6 +14916,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-878f5e066d6cb9de28d9",
+              "name": "Receita Federal — PST Itabaiana",
+              "category": "outros",
+              "city": "Itabaiana",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05014",
+              "phone": "(79) 2105-3147",
+              "address": "Av. José Amâncio Bispo, 5419, CEAC Shopping Peixoto",
+              "hours": "8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14639,28 +15144,29 @@ window.RESEARCH_DESK_DATA={
       "uf": "TO",
       "state": "Tocantins",
       "folder": "Tocantins",
-      "serviceCount": 15,
-      "officialServiceCount": 2,
+      "serviceCount": 16,
+      "officialServiceCount": 3,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
       "cityCount": 5,
       "coverage": {
         "partial": true,
         "cities": [
+          "Araguaína",
           "Palmas"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 2,
-        "verified": "2026-12-18"
+        "records": 3,
+        "verified": "2026-12-19"
       },
       "cities": [
         {
           "name": "Araguaína",
           "folder": "Araguaína",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14680,6 +15186,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-73cc86ffe5e9e816bf72",
+              "name": "Polícia Federal — Migração em Araguaína",
+              "category": "outros",
+              "city": "Araguaína",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins",
+              "phone": "(63) 3413-6966",
+              "address": "Rua 13 de Junho, 111, Vila Rosário",
+              "hours": "10h às 18h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },

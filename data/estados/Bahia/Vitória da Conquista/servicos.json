@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Vitória da Conquista",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ba-curated-vitoria-crav-albertina",
@@ -109,6 +109,30 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-056d6ccf300b419a992e",
+      "name": "Polícia Federal — Migração em Vitória da Conquista",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Vitória da Conquista",
+      "address": "SAC Conquista II, Av. Olívia Flores, 2500, Candeias",
+      "map": "",
+      "phone": "(77) 3421-5969",
+      "phoneLabel": "(77) 3421-5969",
+      "hours": "Segunda a sexta, dias úteis, 9h às 12h e 13h às 18h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. Consulte o posto por telefone."
     }
   ]
 }

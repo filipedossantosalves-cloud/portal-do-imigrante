@@ -12,12 +12,12 @@
     ],
     "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
     "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 20,
+    "records": 25,
     "verified": "2026-06-29"
   },
   "cityCount": 5,
-  "serviceCount": 28,
-  "officialServiceCount": 20,
+  "serviceCount": 33,
+  "officialServiceCount": 25,
   "cities": [
     {
       "name": "Caucaia",
@@ -28,26 +28,27 @@
     {
       "name": "Fortaleza",
       "folder": "Fortaleza",
-      "serviceCount": 10,
-      "officialServiceCount": 4
+      "serviceCount": 11,
+      "officialServiceCount": 5
     },
     {
       "name": "Juazeiro do Norte",
       "folder": "Juazeiro do Norte",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 6
     },
     {
       "name": "Maracanaú",
       "folder": "Maracanaú",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Sobral",
       "folder": "Sobral",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

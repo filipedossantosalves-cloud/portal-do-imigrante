@@ -4,14 +4,14 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 11,
-  "serviceCount": 46,
-  "officialServiceCount": 0,
+  "serviceCount": 50,
+  "officialServiceCount": 4,
   "cities": [
     {
       "name": "Aracaju",
       "folder": "Aracaju",
-      "serviceCount": 28,
-      "officialServiceCount": 0
+      "serviceCount": 30,
+      "officialServiceCount": 2
     },
     {
       "name": "Aracaju/São Cristóvão",
@@ -28,14 +28,14 @@
     {
       "name": "Estância",
       "folder": "Estância",
-      "serviceCount": 4,
-      "officialServiceCount": 0
+      "serviceCount": 5,
+      "officialServiceCount": 1
     },
     {
       "name": "Itabaiana",
       "folder": "Itabaiana",
-      "serviceCount": 4,
-      "officialServiceCount": 0
+      "serviceCount": 5,
+      "officialServiceCount": 1
     },
     {
       "name": "Lagarto",
@@ -73,5 +73,6 @@
       "serviceCount": 1,
       "officialServiceCount": 0
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }
