@@ -2,8 +2,8 @@
   "uf": "MS",
   "state": "Mato Grosso do Sul",
   "city": "Três Lagoas",
-  "serviceCount": 6,
-  "officialServiceCount": 4,
+  "serviceCount": 7,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ms-curated-tres-lagoas-casa-trabalhador",
@@ -155,6 +155,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 02/07/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2757087",
+      "name": "UNIDADE DE SAUDE DA FAMILIA JUPIA",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "MS",
+      "state": "Mato Grosso do Sul",
+      "city": "Três Lagoas",
+      "cnes": "2757087",
+      "address": "RUA ALFA, 855, JUPIA, 79601970",
+      "map": "",
+      "phone": "(67) 99224-5979",
+      "phoneLabel": "(67) 99224-5979 (cadastro CNES)",
+      "hours": "seg–sex 06:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5008302757087",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5008305",
+        "population": 145514,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

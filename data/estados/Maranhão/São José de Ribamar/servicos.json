@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "São José de Ribamar",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ma-curated-ribamar-agencia-trabalho",
@@ -112,6 +112,39 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 30/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2517264",
+      "name": "UNIDADE BASICA DE SAUDE DO SAO RAIMUNDO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "São José de Ribamar",
+      "cnes": "2517264",
+      "address": "RUA SAO JUDAS TADEU, 17, SAO RAIMUNDO, 65113721",
+      "map": "",
+      "phone": "(09)82241495",
+      "phoneLabel": "(09)82241495 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2111202517264",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2111201",
+        "population": 260695,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

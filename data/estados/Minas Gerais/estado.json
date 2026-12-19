@@ -2,41 +2,69 @@
   "uf": "MG",
   "state": "Minas Gerais",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 5,
-  "serviceCount": 32,
-  "officialServiceCount": 26,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Belo Horizonte",
+      "Uberlândia",
+      "Contagem",
+      "Juiz de Fora",
+      "Montes Claros",
+      "Betim"
+    ],
+    "cnes": [
+      "0023795",
+      "3051617",
+      "2189968",
+      "2153327",
+      "7780621",
+      "2125900"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 32,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 6,
+  "serviceCount": 38,
+  "officialServiceCount": 32,
   "cities": [
     {
       "name": "Belo Horizonte",
       "folder": "Belo Horizonte",
-      "serviceCount": 13,
-      "officialServiceCount": 11
+      "serviceCount": 14,
+      "officialServiceCount": 12
     },
     {
       "name": "Betim",
       "folder": "Betim",
-      "serviceCount": 7,
-      "officialServiceCount": 6
+      "serviceCount": 8,
+      "officialServiceCount": 7
     },
     {
       "name": "Contagem",
       "folder": "Contagem",
-      "serviceCount": 9,
-      "officialServiceCount": 9
+      "serviceCount": 10,
+      "officialServiceCount": 10
     },
     {
       "name": "Juiz de Fora",
       "folder": "Juiz de Fora",
+      "serviceCount": 2,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Montes Claros",
+      "folder": "Montes Claros",
       "serviceCount": 1,
-      "officialServiceCount": 0
+      "officialServiceCount": 1
     },
     {
       "name": "Uberlândia",
       "folder": "Uberlândia",
-      "serviceCount": 2,
-      "officialServiceCount": 0
+      "serviceCount": 3,
+      "officialServiceCount": 1
     }
   ],
-  "updated": "2026-07-18"
+  "updated": "2026-12-19"
 }

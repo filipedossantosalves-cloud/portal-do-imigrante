@@ -26,8 +26,41 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-2356724",
+      "name": "USF CENTRO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "Cabedelo",
+      "cnes": "2356724",
+      "address": "RUA MARIA NAZARE JORGE DE SENA, 67, CENTRO, 58100595",
+      "map": "",
+      "phone": "(83)32060405",
+      "phoneLabel": "(83)32060405 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2503202356724",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2503209",
+        "population": 71364,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ],
-  "serviceCount": 1,
-  "officialServiceCount": 1
+  "serviceCount": 2,
+  "officialServiceCount": 2
 }

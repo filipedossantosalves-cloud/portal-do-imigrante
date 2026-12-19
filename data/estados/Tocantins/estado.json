@@ -2,22 +2,50 @@
   "uf": "TO",
   "state": "Tocantins",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 5,
-  "serviceCount": 16,
-  "officialServiceCount": 3,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Palmas",
+      "Araguaína",
+      "Gurupi",
+      "Porto Nacional",
+      "Paraíso do Tocantins",
+      "Colinas do Tocantins"
+    ],
+    "cnes": [
+      "9140301",
+      "2467844",
+      "2546418",
+      "9901752",
+      "2469073",
+      "2649314"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 9,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 8,
+  "serviceCount": 22,
+  "officialServiceCount": 9,
   "cities": [
     {
       "name": "Araguaína",
       "folder": "Araguaína",
-      "serviceCount": 2,
+      "serviceCount": 3,
+      "officialServiceCount": 2
+    },
+    {
+      "name": "Colinas do Tocantins",
+      "folder": "Colinas do Tocantins",
+      "serviceCount": 1,
       "officialServiceCount": 1
     },
     {
       "name": "Gurupi",
       "folder": "Gurupi",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "HGP",
@@ -34,8 +62,20 @@
     {
       "name": "Palmas",
       "folder": "Palmas",
-      "serviceCount": 8,
-      "officialServiceCount": 2
+      "serviceCount": 9,
+      "officialServiceCount": 3
+    },
+    {
+      "name": "Paraíso do Tocantins",
+      "folder": "Paraíso do Tocantins",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Porto Nacional",
+      "folder": "Porto Nacional",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     }
   ],
   "updated": "2026-12-19"

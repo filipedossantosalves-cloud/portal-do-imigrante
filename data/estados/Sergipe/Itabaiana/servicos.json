@@ -2,8 +2,8 @@
   "uf": "SE",
   "state": "Sergipe",
   "city": "Itabaiana",
-  "serviceCount": 5,
-  "officialServiceCount": 1,
+  "serviceCount": 6,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00245-se-itabaiana-caps-itabaiana",
@@ -128,6 +128,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos."
+    },
+    {
+      "id": "cnes-2611880",
+      "name": "CENTRO DE SAUDE DR JOSE SOUTO DINIZ",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Itabaiana",
+      "cnes": "2611880",
+      "address": "AV OTONIEL DOREA, 534, CENTRO, 49500139",
+      "map": "",
+      "phone": "(79)3431 4287",
+      "phoneLabel": "(79)3431 4287 (cadastro CNES)",
+      "hours": "dom, sáb 07:00 às 17:00 / seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2802902611880",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2802908",
+        "population": 110041,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

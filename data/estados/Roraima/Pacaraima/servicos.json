@@ -1,0 +1,42 @@
+{
+  "uf": "RR",
+  "state": "Roraima",
+  "city": "Pacaraima",
+  "services": [
+    {
+      "id": "cnes-6890784",
+      "name": "UNIDADE BASICA DE SAUDE TELMARIO GOUVEA COELHO",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "RR",
+      "state": "Roraima",
+      "city": "Pacaraima",
+      "cnes": "6890784",
+      "address": "RUA PIAUI, S/N, SUAPI, 69345000",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400456890784",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1400456",
+        "population": 24132,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

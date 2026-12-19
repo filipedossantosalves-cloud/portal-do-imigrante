@@ -2,8 +2,8 @@
   "uf": "SE",
   "state": "Sergipe",
   "city": "Estância",
-  "serviceCount": 5,
-  "officialServiceCount": 1,
+  "serviceCount": 6,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00241-se-estancia-creas-estancia",
@@ -130,6 +130,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Atendimento cadastral de pessoa física preferencialmente agendado. Senhas presenciais dependem de vagas e capacidade. Para o primeiro CPF, confirme antes o procedimento e os documentos."
+    },
+    {
+      "id": "cnes-6986080",
+      "name": "USF DR RAIMUNDO GOOD LIMA",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "SE",
+      "state": "Sergipe",
+      "city": "Estância",
+      "cnes": "6986080",
+      "address": "RUA JOSE VENANCIO CRUZ, 116, SAO JORGE, 49200000",
+      "map": "",
+      "phone": "(79)35222771",
+      "phoneLabel": "(79)35222771 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 12:00 / seg–sex 13:00 às 16:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2802106986080",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2802106",
+        "population": 67136,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

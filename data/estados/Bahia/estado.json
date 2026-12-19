@@ -3,51 +3,67 @@
   "state": "Bahia",
   "coverageKey": "bahia",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Salvador",
       "Feira de Santana",
       "Vitória da Conquista",
       "Camaçari",
-      "Juazeiro"
+      "Juazeiro",
+      "Lauro de Freitas"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 28,
-    "verified": "2026-06-28"
+    "cnes": [
+      "0004383",
+      "4025466",
+      "2487640",
+      "2647001",
+      "2770989",
+      "5555140"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 34,
+    "verified": "2026-12-19"
   },
-  "cityCount": 5,
-  "serviceCount": 35,
-  "officialServiceCount": 28,
+  "cityCount": 6,
+  "serviceCount": 41,
+  "officialServiceCount": 34,
   "cities": [
     {
       "name": "Camaçari",
       "folder": "Camaçari",
-      "serviceCount": 4,
-      "officialServiceCount": 4
-    },
-    {
-      "name": "Feira de Santana",
-      "folder": "Feira de Santana",
       "serviceCount": 5,
       "officialServiceCount": 5
     },
     {
+      "name": "Feira de Santana",
+      "folder": "Feira de Santana",
+      "serviceCount": 6,
+      "officialServiceCount": 6
+    },
+    {
       "name": "Juazeiro",
       "folder": "Juazeiro",
-      "serviceCount": 8,
-      "officialServiceCount": 7
+      "serviceCount": 9,
+      "officialServiceCount": 8
+    },
+    {
+      "name": "Lauro de Freitas",
+      "folder": "Lauro de Freitas",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Salvador",
       "folder": "Salvador",
-      "serviceCount": 12,
-      "officialServiceCount": 6
+      "serviceCount": 13,
+      "officialServiceCount": 7
     },
     {
       "name": "Vitória da Conquista",
       "folder": "Vitória da Conquista",
-      "serviceCount": 6,
-      "officialServiceCount": 6
+      "serviceCount": 7,
+      "officialServiceCount": 7
     }
   ],
   "updated": "2026-12-19"

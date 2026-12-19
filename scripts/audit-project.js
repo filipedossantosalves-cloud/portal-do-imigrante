@@ -178,6 +178,35 @@ for (const service of publicData.services) {
 const deskContext = { window: {} };
 vm.runInNewContext(read(path.join(root, "research-desk", "data.js")), deskContext);
 const desk = deskContext.window.RESEARCH_DESK_DATA;
+// Territorial coverage requires six distinct, sourced local references per UF.
+const territoryIds = new Set();
+const review = publicData.meta.coverageSummary;
+for (const service of publicData.services.filter(s => s.territory)) {
+  const { cnes, territory, sourceUrl, id } = service;
+  const expected = "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=";
+  if (!/^\d{7}$/.test(cnes) || territoryIds.has(cnes) || !/^\d{7}$/.test(territory.ibge) ||
+      sourceUrl !== expected + territory.ibge.slice(0, 6) + cnes || !service.sourceRegistered ||
+      !service.address || !service.hours || !validHttpsUrl(territory.source) ||
+      (service.contactConfirmed && !validHttpsUrl(service.phoneSourceUrl || ""))) {
+    errors.push(id + ": invalid or duplicate territorial reference");
+  }
+  territoryIds.add(cnes);
+}
+for (const state of desk.states.filter(s => s.status === "reviewed")) {
+  const plan = state.coverage;
+  const units = publicData.services.filter(s => s.uf === state.uf && s.territory);
+  if (plan?.scope !== "territorial-initial" || plan.cities.length !== 6 ||
+      new Set(plan.cities.map(normalize)).size !== 6 || new Set(plan.cnes).size !== 6 ||
+      !plan.cities.every((city, i) => units.some(s =>
+        normalize(s.city) === normalize(city) && s.cnes === plan.cnes[i]))) {
+    errors.push(state.uf + ": inconsistent territorial coverage");
+  }
+}
+if (review.scope !== "territorial-initial" ||
+    review.reviewedUnits !== desk.states.filter(s => s.status === "reviewed").length ||
+    review.reviewedCities !== 6 * review.reviewedUnits || review.totalUnits !== 27) {
+  errors.push("Territorial totals differ from reviewed coverage");
+}
 const ufLinkedPublic = publicData.services.filter((service) => service.uf).length;
 if (desk.totals.services !== ufLinkedPublic) {
   errors.push(`Research Desk has ${desk.totals.services} UF-linked records; public export has ${ufLinkedPublic}`);

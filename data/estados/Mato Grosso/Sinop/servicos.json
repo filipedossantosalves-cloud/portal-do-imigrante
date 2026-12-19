@@ -2,8 +2,8 @@
   "uf": "MT",
   "state": "Mato Grosso",
   "city": "Sinop",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "mt-curated-sinop-cras-boa-esperanca",
@@ -131,6 +131,39 @@
         "A lista oficial de telefones confirma endereço e contato; o atendimento 24h foi reconferido em publicação municipal de 2025"
       ],
       "notice": "Fonte oficial consultada em 02/07/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-3491005",
+      "name": "UNIDADE BASICA DE SAUDE OLIVEIRAS",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "MT",
+      "state": "Mato Grosso",
+      "city": "Sinop",
+      "cnes": "3491005",
+      "address": "RUA DAS OLIVEIRAS, 602, JARDIM DAS OLIVEIRAS, 78552373",
+      "map": "",
+      "phone": "66992294967",
+      "phoneLabel": "66992294967 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 11:00 / seg, ter, qui, sex 13:00 às 17:00 / qua 13:00 às 22:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5107903491005",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5107909",
+        "population": 231452,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

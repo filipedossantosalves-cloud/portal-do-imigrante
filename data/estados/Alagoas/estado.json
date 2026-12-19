@@ -3,51 +3,67 @@
   "state": "Alagoas",
   "coverageKey": "alagoas",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Maceió",
       "Arapiraca",
       "Rio Largo",
       "Palmeira dos Índios",
-      "Marechal Deodoro"
+      "Marechal Deodoro",
+      "União dos Palmares"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 26,
-    "verified": "2026-06-28"
+    "cnes": [
+      "2009714",
+      "2005921",
+      "2720248",
+      "2010569",
+      "2007800",
+      "3631044"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 32,
+    "verified": "2026-12-19"
   },
-  "cityCount": 5,
-  "serviceCount": 32,
-  "officialServiceCount": 26,
+  "cityCount": 6,
+  "serviceCount": 38,
+  "officialServiceCount": 32,
   "cities": [
     {
       "name": "Arapiraca",
       "folder": "Arapiraca",
-      "serviceCount": 6,
-      "officialServiceCount": 6
+      "serviceCount": 7,
+      "officialServiceCount": 7
     },
     {
       "name": "Maceió",
       "folder": "Maceió",
-      "serviceCount": 13,
-      "officialServiceCount": 7
+      "serviceCount": 14,
+      "officialServiceCount": 8
     },
     {
       "name": "Marechal Deodoro",
       "folder": "Marechal Deodoro",
-      "serviceCount": 4,
-      "officialServiceCount": 4
-    },
-    {
-      "name": "Palmeira dos Índios",
-      "folder": "Palmeira dos Índios",
       "serviceCount": 5,
       "officialServiceCount": 5
     },
     {
+      "name": "Palmeira dos Índios",
+      "folder": "Palmeira dos Índios",
+      "serviceCount": 6,
+      "officialServiceCount": 6
+    },
+    {
       "name": "Rio Largo",
       "folder": "Rio Largo",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
+    },
+    {
+      "name": "União dos Palmares",
+      "folder": "União dos Palmares",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     }
   ],
   "updated": "2026-12-19"

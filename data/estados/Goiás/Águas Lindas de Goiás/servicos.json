@@ -2,8 +2,8 @@
   "uf": "GO",
   "state": "Goiás",
   "city": "Águas Lindas de Goiás",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "go-curated-aguas-lindas-cras-jardim-brasilia",
@@ -103,6 +103,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-4070593",
+      "name": "UNIDADE BASICA DE SAUDE SETOR X",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "GO",
+      "state": "Goiás",
+      "city": "Águas Lindas de Goiás",
+      "cnes": "4070593",
+      "address": "QD 108 CONJ A LOTE, 31, SETOR 09, 72925123",
+      "map": "",
+      "phone": "(61)36171273",
+      "phoneLabel": "(61)36171273 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 22:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5200254070593",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5200258",
+        "population": 249978,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

@@ -3,39 +3,49 @@
   "state": "Goiás",
   "coverageKey": "goias",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Goiânia",
       "Aparecida de Goiânia",
       "Anápolis",
       "Águas Lindas de Goiás",
-      "Rio Verde"
+      "Rio Verde",
+      "Luziânia"
     ],
-    "selection": "Cinco municípios mais populosos de Goiás segundo as Estimativas da População 2025 do IBGE/SIDRA",
-    "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 20,
-    "verified": "2026-06-29"
+    "cnes": [
+      "7381549",
+      "3927229",
+      "4070690",
+      "4070593",
+      "4165357",
+      "0085502"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
   "cityCount": 7,
-  "serviceCount": 36,
-  "officialServiceCount": 20,
+  "serviceCount": 42,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Águas Lindas de Goiás",
       "folder": "Águas Lindas de Goiás",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Anápolis",
       "folder": "Anápolis",
-      "serviceCount": 7,
-      "officialServiceCount": 4
+      "serviceCount": 8,
+      "officialServiceCount": 5
     },
     {
       "name": "Aparecida de Goiânia",
       "folder": "Aparecida de Goiânia",
-      "serviceCount": 7,
-      "officialServiceCount": 4
+      "serviceCount": 8,
+      "officialServiceCount": 5
     },
     {
       "name": "Formosa",
@@ -46,20 +56,21 @@
     {
       "name": "Goiânia",
       "folder": "Goiânia",
-      "serviceCount": 12,
-      "officialServiceCount": 4
+      "serviceCount": 13,
+      "officialServiceCount": 5
     },
     {
       "name": "Luziânia",
       "folder": "Luziânia",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Rio Verde",
       "folder": "Rio Verde",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

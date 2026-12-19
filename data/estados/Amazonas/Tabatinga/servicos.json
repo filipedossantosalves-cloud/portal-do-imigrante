@@ -1,0 +1,42 @@
+{
+  "uf": "AM",
+  "state": "Amazonas",
+  "city": "Tabatinga",
+  "services": [
+    {
+      "id": "cnes-6657206",
+      "name": "CENTRO DE SAUDE DO BAIRRO BRILHANTE",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AM",
+      "state": "Amazonas",
+      "city": "Tabatinga",
+      "cnes": "6657206",
+      "address": "RUA GENERAL OSORIO, S/N, BRILHANTE, 69640000",
+      "map": "",
+      "phone": "973412 2327",
+      "phoneLabel": "973412 2327 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1304066657206",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1304062",
+        "population": 74384,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

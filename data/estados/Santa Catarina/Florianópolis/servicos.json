@@ -3,7 +3,7 @@
   "state": "Santa Catarina",
   "city": "Florianópolis",
   "serviceCount": 16,
-  "officialServiceCount": 0,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00473-sc-florianopolis-albergue-municipal-de-florianopolis",
@@ -319,27 +319,36 @@
     },
     {
       "id": "svc-00486-sc-florianopolis-ubs-centro",
-      "name": "UBS Centro",
+      "name": "CS CENTRO",
       "category": "saude",
       "region": "Sul",
       "uf": "SC",
       "state": "Santa Catarina",
       "city": "Florianópolis",
-      "address": "Rua Tenente Silveira, 100",
+      "cnes": "6359981",
+      "address": "RUA SANTOS DUMONT, 52, CENTRO, 88015200",
       "map": "",
-      "phone": "(48) 3251-9200",
-      "phoneLabel": "(48) 3251-9200",
-      "hours": "Segunda a sexta, 7h às 17h",
-      "source": "",
-      "contactConfirmed": true,
+      "phone": "(48) 39520123",
+      "phoneLabel": "(48) 39520123 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4205406359981",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
       "addressSpecific": true,
       "hoursInformed": true,
-      "sourceRegistered": false,
+      "sourceRegistered": true,
       "priority": "Média",
       "reasons": [
-        "Fonte não registrada"
+        "Confirme a equipe do seu território e a agenda"
       ],
-      "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4205407",
+        "population": 598370,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     },
     {
       "id": "svc-00487-sc-florianopolis-upa-24h-canasvieiras",

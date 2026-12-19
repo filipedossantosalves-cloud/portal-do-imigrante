@@ -26,8 +26,41 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-5053188",
+      "name": "UBS ARAXA",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "Campina Grande",
+      "cnes": "5053188",
+      "address": "RUA PROFESSOR EURIPEDES GOMES DA CRUZ, 140, JEREMIAS, 58404175",
+      "map": "",
+      "phone": "(83)33106049",
+      "phoneLabel": "(83)33106049 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2504005053188",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2504009",
+        "population": 446720,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ],
-  "serviceCount": 1,
-  "officialServiceCount": 1
+  "serviceCount": 2,
+  "officialServiceCount": 2
 }

@@ -2,10 +2,32 @@
   "uf": "SC",
   "state": "Santa Catarina",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 9,
-  "serviceCount": 56,
-  "officialServiceCount": 26,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Florianópolis",
+      "Joinville",
+      "Blumenau",
+      "Itajaí",
+      "São José",
+      "Chapecó"
+    ],
+    "cnes": [
+      "6359981",
+      "2511371",
+      "2660741",
+      "2514133",
+      "2663589",
+      "2537664"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 32,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 10,
+  "serviceCount": 61,
+  "officialServiceCount": 32,
   "cities": [
     {
       "name": "Araranguá",
@@ -22,26 +44,32 @@
     {
       "name": "Blumenau",
       "folder": "Blumenau",
-      "serviceCount": 6,
-      "officialServiceCount": 0
+      "serviceCount": 7,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Chapecó",
+      "folder": "Chapecó",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Florianópolis",
       "folder": "Florianópolis",
       "serviceCount": 16,
-      "officialServiceCount": 0
+      "officialServiceCount": 1
     },
     {
       "name": "Itajaí",
       "folder": "Itajaí",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
     },
     {
       "name": "Joinville",
       "folder": "Joinville",
-      "serviceCount": 26,
-      "officialServiceCount": 26
+      "serviceCount": 27,
+      "officialServiceCount": 27
     },
     {
       "name": "Navegantes",
@@ -52,8 +80,8 @@
     {
       "name": "São José",
       "folder": "São José",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "São Miguel do Oeste",
@@ -62,5 +90,5 @@
       "officialServiceCount": 0
     }
   ],
-  "updated": "2026-07-18"
+  "updated": "2026-12-19"
 }

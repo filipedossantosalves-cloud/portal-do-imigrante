@@ -3,23 +3,38 @@
   "state": "Distrito Federal",
   "coverageKey": "distritoFederal",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
+      "Plano Piloto",
       "Ceilândia",
       "Samambaia",
-      "Plano Piloto",
-      "Planaltina",
-      "Taguatinga"
+      "Taguatinga",
+      "Águas Claras",
+      "Gama"
     ],
-    "territorialUnit": "Regiões administrativas",
-    "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
-    "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-    "records": 21,
-    "verified": "2026-06-29"
+    "cnes": [
+      "0010723",
+      "0010995",
+      "7771479",
+      "0010952",
+      "7108923",
+      "0010863"
+    ],
+    "selection": "Plano Piloto e cinco outras RAs por população urbana da PDAD-A 2024",
+    "source": "https://pdad.ipe.df.gov.br/",
+    "records": 27,
+    "verified": "2026-12-19"
   },
-  "cityCount": 12,
-  "serviceCount": 75,
-  "officialServiceCount": 21,
+  "cityCount": 13,
+  "serviceCount": 81,
+  "officialServiceCount": 27,
   "cities": [
+    {
+      "name": "Águas Claras",
+      "folder": "Águas Claras",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Brasília",
       "folder": "Brasília",
@@ -35,8 +50,8 @@
     {
       "name": "Ceilândia",
       "folder": "Ceilândia",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Estrutural",
@@ -47,8 +62,8 @@
     {
       "name": "Gama",
       "folder": "Gama",
-      "serviceCount": 2,
-      "officialServiceCount": 1
+      "serviceCount": 3,
+      "officialServiceCount": 2
     },
     {
       "name": "Itapoã",
@@ -65,8 +80,8 @@
     {
       "name": "Plano Piloto",
       "folder": "Plano Piloto",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Recanto das Emas",
@@ -77,8 +92,8 @@
     {
       "name": "Samambaia",
       "folder": "Samambaia",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Sobradinho",
@@ -89,8 +104,8 @@
     {
       "name": "Taguatinga",
       "folder": "Taguatinga",
-      "serviceCount": 6,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 5
     }
   ],
   "updated": "2026-12-19"

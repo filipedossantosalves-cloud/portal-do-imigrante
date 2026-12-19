@@ -2,8 +2,8 @@
   "uf": "MT",
   "state": "Mato Grosso",
   "city": "Várzea Grande",
-  "serviceCount": 8,
-  "officialServiceCount": 4,
+  "serviceCount": 9,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "svc-00341-mt-varzea-grande-cras-jardim-gloria",
@@ -204,6 +204,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-4626435",
+      "name": "USF PASTOR JOSE GERARDO DOS ANJOS MARINGA I",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "MT",
+      "state": "Mato Grosso",
+      "city": "Várzea Grande",
+      "cnes": "4626435",
+      "address": "RUA SOL NASCENTE, 17, JARDIM MARINGA, 78121010",
+      "map": "",
+      "phone": "65 9 8475 7161",
+      "phoneLabel": "65 9 8475 7161 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5108404626435",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5108402",
+        "population": 323172,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

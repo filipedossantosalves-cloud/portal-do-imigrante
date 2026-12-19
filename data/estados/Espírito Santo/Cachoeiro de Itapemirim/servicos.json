@@ -2,8 +2,8 @@
   "uf": "ES",
   "state": "Espírito Santo",
   "city": "Cachoeiro de Itapemirim",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "es-curated-cachoeiro-cras-alto-uniao",
@@ -100,6 +100,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2547546",
+      "name": "UBSF DO PARAISO",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "ES",
+      "state": "Espírito Santo",
+      "city": "Cachoeiro de Itapemirim",
+      "cnes": "2547546",
+      "address": "RUA GONCALVES COELHO, 02, PARAISO, 29304050",
+      "map": "",
+      "phone": "(28)3511-3845",
+      "phoneLabel": "(28)3511-3845 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3201202547546",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3201209",
+        "population": 198367,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

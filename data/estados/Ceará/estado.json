@@ -3,51 +3,67 @@
   "state": "Ceará",
   "coverageKey": "ceara",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Fortaleza",
       "Caucaia",
       "Juazeiro do Norte",
       "Maracanaú",
-      "Sobral"
+      "Sobral",
+      "Crato"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 28,
-    "verified": "2026-06-29"
+    "cnes": [
+      "5128439",
+      "2562618",
+      "4011473",
+      "3773043",
+      "2424282",
+      "2415097"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 34,
+    "verified": "2026-12-19"
   },
-  "cityCount": 5,
-  "serviceCount": 36,
-  "officialServiceCount": 28,
+  "cityCount": 6,
+  "serviceCount": 42,
+  "officialServiceCount": 34,
   "cities": [
     {
       "name": "Caucaia",
       "folder": "Caucaia",
-      "serviceCount": 5,
-      "officialServiceCount": 5
+      "serviceCount": 6,
+      "officialServiceCount": 6
+    },
+    {
+      "name": "Crato",
+      "folder": "Crato",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Fortaleza",
       "folder": "Fortaleza",
-      "serviceCount": 12,
-      "officialServiceCount": 6
+      "serviceCount": 13,
+      "officialServiceCount": 7
     },
     {
       "name": "Juazeiro do Norte",
       "folder": "Juazeiro do Norte",
-      "serviceCount": 8,
-      "officialServiceCount": 7
+      "serviceCount": 9,
+      "officialServiceCount": 8
     },
     {
       "name": "Maracanaú",
       "folder": "Maracanaú",
-      "serviceCount": 6,
-      "officialServiceCount": 5
+      "serviceCount": 7,
+      "officialServiceCount": 6
     },
     {
       "name": "Sobral",
       "folder": "Sobral",
-      "serviceCount": 5,
-      "officialServiceCount": 5
+      "serviceCount": 6,
+      "officialServiceCount": 6
     }
   ],
   "updated": "2026-12-19"

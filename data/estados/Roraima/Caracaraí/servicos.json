@@ -1,0 +1,42 @@
+{
+  "uf": "RR",
+  "state": "Roraima",
+  "city": "Caracaraí",
+  "services": [
+    {
+      "id": "cnes-0078484",
+      "name": "UNIDADE BASICA DE SAUDE NILZA DA SILVA SOUZA",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "RR",
+      "state": "Roraima",
+      "city": "Caracaraí",
+      "cnes": "0078484",
+      "address": "AV AMOR PERFEITO, S/N, SANTO ANTONIO, 69360000",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400200078484",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1400209",
+        "population": 23061,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

@@ -4,292 +4,674 @@
     "updated": "2026-12-19",
     "disclaimer": "Base informativa em validação. Confirme todos os dados antes do deslocamento.",
     "stats": {
-      "total": 878,
-      "rawWorkspaceRecords": 889,
+      "total": 1039,
+      "rawWorkspaceRecords": 1050,
       "supersededLegacyRecords": 11,
-      "withPhone": 302,
-      "withSource": 395,
+      "withPhone": 303,
+      "withSource": 557,
       "urgent": 370,
       "states": 27,
-      "cities": 171,
+      "cities": 208,
       "updated": "2026-12-19"
     },
     "coverage": {
       "rioGrandeDoSul": {
+        "scope": "territorial-initial",
         "cities": [
           "Porto Alegre",
           "Caxias do Sul",
           "Canoas",
           "Pelotas",
-          "Santa Maria"
+          "Santa Maria",
+          "Gravataí"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 19,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2264560",
+          "2223163",
+          "2230100",
+          "2254018",
+          "2242664",
+          "5099250"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 25,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "pernambuco": {
+        "scope": "territorial-initial",
         "cities": [
           "Recife",
           "Jaboatão dos Guararapes",
           "Petrolina",
           "Caruaru",
+          "Paulista",
           "Olinda"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 30,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0022322",
+          "5273021",
+          "2429667",
+          "2345862",
+          "2349272",
+          "5367999"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 36,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "acre": {
+        "scope": "territorial-initial",
         "cities": [
           "Rio Branco",
           "Cruzeiro do Sul",
           "Tarauacá",
           "Sena Madureira",
-          "Feijó"
+          "Feijó",
+          "Brasiléia"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 12,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2003031",
+          "4665627",
+          "3900975",
+          "2000873",
+          "3544915",
+          "3042553"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 18,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "alagoas": {
+        "scope": "territorial-initial",
         "cities": [
           "Maceió",
           "Arapiraca",
           "Rio Largo",
           "Palmeira dos Índios",
-          "Marechal Deodoro"
+          "Marechal Deodoro",
+          "União dos Palmares"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 26,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2009714",
+          "2005921",
+          "2720248",
+          "2010569",
+          "2007800",
+          "3631044"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "amapa": {
+        "scope": "territorial-initial",
         "cities": [
           "Macapá",
           "Santana",
           "Laranjal do Jari",
           "Oiapoque",
-          "Mazagão"
+          "Mazagão",
+          "Porto Grande"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0454826",
+          "2020831",
+          "2020157",
+          "5312604",
+          "6057594",
+          "3039897"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "amazonas": {
+        "scope": "territorial-initial",
         "cities": [
           "Manaus",
           "Itacoatiara",
           "Manacapuru",
           "Parintins",
-          "Tefé"
+          "Tefé",
+          "Tabatinga"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2014424",
+          "2708825",
+          "2013169",
+          "3112845",
+          "3581748",
+          "6657206"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "bahia": {
+        "scope": "territorial-initial",
         "cities": [
           "Salvador",
           "Feira de Santana",
           "Vitória da Conquista",
           "Camaçari",
-          "Juazeiro"
+          "Juazeiro",
+          "Lauro de Freitas"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 28,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0004383",
+          "4025466",
+          "2487640",
+          "2647001",
+          "2770989",
+          "5555140"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 34,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "ceara": {
+        "scope": "territorial-initial",
         "cities": [
           "Fortaleza",
           "Caucaia",
           "Juazeiro do Norte",
           "Maracanaú",
-          "Sobral"
+          "Sobral",
+          "Crato"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 28,
-        "verified": "2026-06-29"
+        "cnes": [
+          "5128439",
+          "2562618",
+          "4011473",
+          "3773043",
+          "2424282",
+          "2415097"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 34,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "distritoFederal": {
+        "scope": "territorial-initial",
         "cities": [
+          "Plano Piloto",
           "Ceilândia",
           "Samambaia",
-          "Plano Piloto",
-          "Planaltina",
-          "Taguatinga"
+          "Taguatinga",
+          "Águas Claras",
+          "Gama"
         ],
-        "territorialUnit": "Regiões administrativas",
-        "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
-        "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-        "records": 21,
-        "verified": "2026-06-29"
+        "cnes": [
+          "0010723",
+          "0010995",
+          "7771479",
+          "0010952",
+          "7108923",
+          "0010863"
+        ],
+        "selection": "Plano Piloto e cinco outras RAs por população urbana da PDAD-A 2024",
+        "source": "https://pdad.ipe.df.gov.br/",
+        "records": 27,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "espiritoSanto": {
+        "scope": "territorial-initial",
         "cities": [
+          "Vitória",
           "Serra",
           "Vila Velha",
           "Cariacica",
-          "Vitória",
-          "Cachoeiro de Itapemirim"
+          "Cachoeiro de Itapemirim",
+          "Linhares"
         ],
-        "selection": "Cinco municípios mais populosos do Espírito Santo segundo panorama/estimativas oficiais do IBGE",
-        "source": "https://cidades.ibge.gov.br/brasil/es/panorama",
-        "records": 20,
-        "verified": "2026-06-29"
+        "cnes": [
+          "0012262",
+          "2522810",
+          "2358069",
+          "3182096",
+          "2547546",
+          "2465973"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "goias": {
+        "scope": "territorial-initial",
         "cities": [
           "Goiânia",
           "Aparecida de Goiânia",
           "Anápolis",
           "Águas Lindas de Goiás",
-          "Rio Verde"
+          "Rio Verde",
+          "Luziânia"
         ],
-        "selection": "Cinco municípios mais populosos de Goiás segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-06-29"
+        "cnes": [
+          "7381549",
+          "3927229",
+          "4070690",
+          "4070593",
+          "4165357",
+          "0085502"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "maranhao": {
+        "scope": "territorial-initial",
         "cities": [
           "São Luís",
           "Imperatriz",
           "São José de Ribamar",
           "Timon",
-          "Caxias"
+          "Caxias",
+          "Paço do Lumiar"
         ],
-        "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 30,
-        "verified": "2026-06-30"
+        "cnes": [
+          "2702878",
+          "3508722",
+          "2517264",
+          "2452022",
+          "5616778",
+          "2531054"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 36,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "matoGrosso": {
+        "scope": "territorial-initial",
         "cities": [
           "Cuiabá",
           "Várzea Grande",
           "Rondonópolis",
           "Sinop",
-          "Sorriso"
+          "Sorriso",
+          "Tangará da Serra"
         ],
-        "selection": "Cinco municípios mais populosos de Mato Grosso segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-07-02"
+        "cnes": [
+          "2470985",
+          "4626435",
+          "2767252",
+          "3491005",
+          "3513890",
+          "7781997"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "matoGrossoDoSul": {
+        "scope": "territorial-initial",
         "cities": [
           "Campo Grande",
           "Dourados",
           "Três Lagoas",
+          "Ponta Porã",
           "Corumbá",
-          "Ponta Porã"
+          "Naviraí"
         ],
-        "selection": "Cinco municípios mais populosos de Mato Grosso do Sul segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-07-02"
+        "cnes": [
+          "3361837",
+          "2710897",
+          "2757087",
+          "9042849",
+          "3043770",
+          "9912835"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "minasGerais": {
+        "scope": "territorial-initial",
         "cities": [
           "Belo Horizonte",
-          "Betim",
+          "Uberlândia",
           "Contagem",
           "Juiz de Fora",
-          "Uberlândia"
+          "Montes Claros",
+          "Betim"
         ],
-        "selection": "Cinco municipios usados na etapa revisada do Portal do Imigrante.",
-        "source": "",
-        "records": 26,
-        "verified": "2026-07-18"
+        "cnes": [
+          "0023795",
+          "3051617",
+          "2189968",
+          "2153327",
+          "7780621",
+          "2125900"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "santaCatarina": {
+        "scope": "territorial-initial",
         "cities": [
-          "Araranguá",
-          "Balneário Camboriú",
-          "Blumenau",
           "Florianópolis",
-          "Itajaí"
+          "Joinville",
+          "Blumenau",
+          "Itajaí",
+          "São José",
+          "Chapecó"
         ],
-        "selection": "Cinco municipios usados na etapa revisada do Portal do Imigrante.",
-        "source": "",
-        "records": 26,
-        "verified": "2026-07-18"
+        "cnes": [
+          "6359981",
+          "2511371",
+          "2660741",
+          "2514133",
+          "2663589",
+          "2537664"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "piaui": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Floriano",
+          "Teresina",
           "Parnaíba",
           "Picos",
-          "Teresina"
+          "Piripiri",
+          "Floriano",
+          "Altos"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 8,
-        "verified": "2026-12-19"
+        "cnes": [
+          "2443988",
+          "2326345",
+          "7414757",
+          "6923372",
+          "2364697",
+          "2367556"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 14,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "tocantins": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
+          "Palmas",
           "Araguaína",
-          "Palmas"
+          "Gurupi",
+          "Porto Nacional",
+          "Paraíso do Tocantins",
+          "Colinas do Tocantins"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 3,
-        "verified": "2026-12-19"
+        "cnes": [
+          "9140301",
+          "2467844",
+          "2546418",
+          "9901752",
+          "2469073",
+          "2649314"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 9,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "paraiba": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Cabedelo",
-          "Campina Grande",
           "João Pessoa",
+          "Campina Grande",
+          "Santa Rita",
           "Patos",
-          "Santa Rita"
+          "Bayeux",
+          "Cabedelo"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 6,
-        "verified": "2026-12-19"
+        "cnes": [
+          "3280268",
+          "5053188",
+          "2343312",
+          "3456404",
+          "2356902",
+          "2356724"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 12,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "rioGrandeDoNorte": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Macaíba",
-          "Mossoró",
           "Natal",
-          "São Gonçalo do Amarante"
+          "Mossoró",
+          "Parnamirim",
+          "São Gonçalo do Amarante",
+          "Macaíba",
+          "Ceará-Mirim"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 8,
-        "verified": "2026-12-19"
+        "cnes": [
+          "7958021",
+          "0915211",
+          "2416778",
+          "9147012",
+          "7612699",
+          "2410567"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 14,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "sergipe": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
           "Aracaju",
-          "Estância",
-          "Itabaiana"
+          "Nossa Senhora do Socorro",
+          "São Cristóvão",
+          "Itabaiana",
+          "Lagarto",
+          "Estância"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 4,
-        "verified": "2026-12-19"
+        "cnes": [
+          "0003344",
+          "2421747",
+          "6966721",
+          "2611880",
+          "2680122",
+          "6986080"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 10,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "para": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Belém",
+          "Ananindeua",
+          "Santarém",
+          "Parauapebas",
+          "Marabá",
+          "Castanhal"
+        ],
+        "cnes": [
+          "5609739",
+          "2328593",
+          "3983285",
+          "7067186",
+          "2614898",
+          "3329593"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "parana": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Curitiba",
+          "Londrina",
+          "Maringá",
+          "Ponta Grossa",
+          "Cascavel",
+          "São José dos Pinhais"
+        ],
+        "cnes": [
+          "2639440",
+          "2577895",
+          "2586282",
+          "2683512",
+          "7045107",
+          "0018864"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "rioDeJaneiro": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Rio de Janeiro",
+          "São Gonçalo",
+          "Duque de Caxias",
+          "Nova Iguaçu",
+          "Campos dos Goytacazes",
+          "Belford Roxo"
+        ],
+        "cnes": [
+          "7052049",
+          "2291614",
+          "2277603",
+          "3512649",
+          "2287064",
+          "2297884"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "rondonia": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Porto Velho",
+          "Ji-Paraná",
+          "Vilhena",
+          "Ariquemes",
+          "Cacoal",
+          "Rolim de Moura"
+        ],
+        "cnes": [
+          "6670709",
+          "2495325",
+          "2789418",
+          "2494191",
+          "2496518",
+          "2495171"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "roraima": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Boa Vista",
+          "Rorainópolis",
+          "Alto Alegre",
+          "Pacaraima",
+          "Caracaraí",
+          "Cantá"
+        ],
+        "cnes": [
+          "2744473",
+          "4462246",
+          "2319969",
+          "6890784",
+          "0078484",
+          "7271603"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
+      "saoPaulo": {
+        "scope": "territorial-initial",
+        "cities": [
+          "São Paulo",
+          "Guarulhos",
+          "Campinas",
+          "São Bernardo do Campo",
+          "Santo André",
+          "Sorocaba"
+        ],
+        "cnes": [
+          "5975220",
+          "2090570",
+          "6032419",
+          "2045338",
+          "0008958",
+          "2055139"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
       }
     },
     "consolidated": "2026-12-19",
     "coverageSummary": {
-      "reviewedUnits": 16,
-      "pendingUnits": 11,
+      "scope": "territorial-initial",
+      "reviewedUnits": 27,
+      "pendingUnits": 0,
       "totalUnits": 27,
-      "reviewedCities": 80,
-      "officialRecords": 395
+      "reviewedCities": 162,
+      "officialRecords": 557
     }
   },
   "exportedFrom": "data/services.json",

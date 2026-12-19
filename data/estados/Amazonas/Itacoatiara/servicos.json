@@ -2,8 +2,8 @@
   "uf": "AM",
   "state": "Amazonas",
   "city": "Itacoatiara",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "am-curated-itacoatiara-defensoria",
@@ -127,6 +127,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2708825",
+      "name": "UNIDADE BASICA DE SAUDE JOSE RESK MAKLOUF",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AM",
+      "state": "Amazonas",
+      "city": "Itacoatiara",
+      "cnes": "2708825",
+      "address": "AV EDUARDO RIBEIRO, 2280, CENTRO, 69100081",
+      "map": "",
+      "phone": "(92)35216503",
+      "phoneLabel": "(92)35216503 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1301902708825",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1301902",
+        "population": 115218,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

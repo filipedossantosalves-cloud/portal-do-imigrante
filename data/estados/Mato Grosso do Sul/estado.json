@@ -3,57 +3,68 @@
   "state": "Mato Grosso do Sul",
   "coverageKey": "matoGrossoDoSul",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Campo Grande",
       "Dourados",
       "Três Lagoas",
+      "Ponta Porã",
       "Corumbá",
-      "Ponta Porã"
+      "Naviraí"
     ],
-    "selection": "Cinco municípios mais populosos de Mato Grosso do Sul segundo as Estimativas da População 2025 do IBGE/SIDRA",
-    "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 20,
-    "verified": "2026-07-02"
+    "cnes": [
+      "3361837",
+      "2710897",
+      "2757087",
+      "9042849",
+      "3043770",
+      "9912835"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
   "cityCount": 6,
-  "serviceCount": 37,
-  "officialServiceCount": 20,
+  "serviceCount": 43,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Campo Grande",
       "folder": "Campo Grande",
-      "serviceCount": 14,
-      "officialServiceCount": 4
+      "serviceCount": 15,
+      "officialServiceCount": 5
     },
     {
       "name": "Corumbá",
       "folder": "Corumbá",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Dourados",
       "folder": "Dourados",
-      "serviceCount": 7,
-      "officialServiceCount": 4
+      "serviceCount": 8,
+      "officialServiceCount": 5
     },
     {
       "name": "Naviraí",
       "folder": "Naviraí",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Ponta Porã",
       "folder": "Ponta Porã",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Três Lagoas",
       "folder": "Três Lagoas",
-      "serviceCount": 6,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

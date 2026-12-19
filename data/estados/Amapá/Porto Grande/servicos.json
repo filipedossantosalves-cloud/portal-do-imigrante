@@ -1,0 +1,42 @@
+{
+  "uf": "AP",
+  "state": "Amapá",
+  "city": "Porto Grande",
+  "services": [
+    {
+      "id": "cnes-3039897",
+      "name": "PMPG UBS WENDER RODRIGUES DE SOUSA",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AP",
+      "state": "Amapá",
+      "city": "Porto Grande",
+      "cnes": "3039897",
+      "address": "AV PRINCESA DAYANE, S/N, AEROPORTO, 68997000",
+      "map": "",
+      "phone": "96-3234 1898",
+      "phoneLabel": "96-3234 1898 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600533039897",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1600535",
+        "population": 19103,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

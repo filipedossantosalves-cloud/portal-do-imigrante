@@ -2,8 +2,8 @@
   "uf": "AP",
   "state": "Amapá",
   "city": "Oiapoque",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ap-curated-oiapoque-csa",
@@ -111,6 +111,39 @@
         "Horário a confirmar"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-5312604",
+      "name": "PMOPQ UBS DO INFRAERO",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AP",
+      "state": "Amapá",
+      "city": "Oiapoque",
+      "cnes": "5312604",
+      "address": "AV SANTA HELENA, 1304, INFRAERO, 68980000",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600505312604",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1600501",
+        "population": 31071,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

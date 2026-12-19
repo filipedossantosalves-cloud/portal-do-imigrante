@@ -14,7 +14,7 @@ O protótipo já está no ar, com serviços catalogados em vários estados, e ai
 
 ## O que a primeira versão oferece
 
-A versão pública reúne **878 registros em 19/12/2026**, com cobertura ainda parcial. A busca permite consultar serviços por localização e necessidade. A interface está disponível em português, inglês e espanhol. A presença de uma cidade no filtro não significa que todos os serviços locais estejam mapeados.
+A versão pública reúne **1.039 registros em 19/12/2026**, com cobertura ainda parcial. A busca permite consultar serviços por localização e necessidade. A interface está disponível em português, inglês e espanhol. A presença de uma cidade no filtro não significa que todos os serviços locais estejam mapeados.
 
 | Necessidade | O que uma boa orientação precisa esclarecer |
 | --- | --- |

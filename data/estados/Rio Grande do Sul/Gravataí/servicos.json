@@ -1,0 +1,42 @@
+{
+  "uf": "RS",
+  "state": "Rio Grande do Sul",
+  "city": "Gravataí",
+  "services": [
+    {
+      "id": "cnes-5099250",
+      "name": "UBS CENTRO",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "RS",
+      "state": "Rio Grande do Sul",
+      "city": "Gravataí",
+      "cnes": "5099250",
+      "address": "RUA CARLOS LINCK, 75, CENTRO, 94035370",
+      "map": "",
+      "phone": "5136007670",
+      "phoneLabel": "5136007670 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4309205099250",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4309209",
+        "population": 275432,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

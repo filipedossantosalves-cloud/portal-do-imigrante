@@ -2,16 +2,38 @@
   "uf": "SE",
   "state": "Sergipe",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 11,
-  "serviceCount": 50,
-  "officialServiceCount": 4,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Aracaju",
+      "Nossa Senhora do Socorro",
+      "São Cristóvão",
+      "Itabaiana",
+      "Lagarto",
+      "Estância"
+    ],
+    "cnes": [
+      "0003344",
+      "2421747",
+      "6966721",
+      "2611880",
+      "2680122",
+      "6986080"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 10,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 12,
+  "serviceCount": 56,
+  "officialServiceCount": 10,
   "cities": [
     {
       "name": "Aracaju",
       "folder": "Aracaju",
-      "serviceCount": 30,
-      "officialServiceCount": 2
+      "serviceCount": 31,
+      "officialServiceCount": 3
     },
     {
       "name": "Aracaju/São Cristóvão",
@@ -28,20 +50,20 @@
     {
       "name": "Estância",
       "folder": "Estância",
-      "serviceCount": 5,
-      "officialServiceCount": 1
+      "serviceCount": 6,
+      "officialServiceCount": 2
     },
     {
       "name": "Itabaiana",
       "folder": "Itabaiana",
-      "serviceCount": 5,
-      "officialServiceCount": 1
+      "serviceCount": 6,
+      "officialServiceCount": 2
     },
     {
       "name": "Lagarto",
       "folder": "Lagarto",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
     },
     {
       "name": "Neópolis",
@@ -58,8 +80,8 @@
     {
       "name": "Nossa Senhora do Socorro",
       "folder": "Nossa Senhora do Socorro",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Porto Folha",
@@ -72,6 +94,12 @@
       "folder": "Propriá",
       "serviceCount": 1,
       "officialServiceCount": 0
+    },
+    {
+      "name": "São Cristóvão",
+      "folder": "São Cristóvão",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     }
   ],
   "updated": "2026-12-19"

@@ -26,8 +26,41 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-2364697",
+      "name": "UBS RAIMUNDO FILHO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Floriano",
+      "cnes": "2364697",
+      "address": "RUA MAJOR CARLINDO NUNES, 271, CATUMBI, 64806315",
+      "map": "",
+      "phone": "(89)3515-1042",
+      "phoneLabel": "(89)3515-1042 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 17:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2203902364697",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2203909",
+        "population": 64614,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ],
-  "serviceCount": 1,
-  "officialServiceCount": 1
+  "serviceCount": 2,
+  "officialServiceCount": 2
 }

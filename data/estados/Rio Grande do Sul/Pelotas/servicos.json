@@ -2,8 +2,8 @@
   "uf": "RS",
   "state": "Rio Grande do Sul",
   "city": "Pelotas",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "rs-pelotas-fgtas-sine",
@@ -104,6 +104,39 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2254018",
+      "name": "UBS DUNAS",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "RS",
+      "state": "Rio Grande do Sul",
+      "city": "Pelotas",
+      "cnes": "2254018",
+      "address": "RUA UM, 100, DUNAS, 96081110",
+      "map": "",
+      "phone": "(53) 32284666",
+      "phoneLabel": "(53) 32284666 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 11:30 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4314402254018",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4314407",
+        "population": 336150,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

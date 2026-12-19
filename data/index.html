@@ -45,11 +45,11 @@
             <dd id="officialRate">--</dd>
           </div>
           <div>
-            <dt>UFs revisadas</dt>
+            <dt>Revisão territorial inicial</dt>
             <dd id="reviewedStates">--</dd>
           </div>
           <div>
-            <dt>Próximo alvo</dt>
+            <dt>Próxima etapa</dt>
             <dd id="nextTarget">--</dd>
           </div>
         </dl>
@@ -90,13 +90,21 @@
       </div>
     </section>
 
+    <section class="data-panel" id="territorios">
+      <h2>Revisão territorial inicial · 19/12/2026</h2>
+      <p>Em cada UF, conferimos uma referência pública de atenção básica em seis localidades. São 156 municípios e seis regiões administrativas do DF. A revisão não garante cobertura de todas as categorias, vagas ou atendimento imediato.</p>
+      <p>Usamos a capital e os cinco municípios mais populosos fora dela nas <a href="https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx">estimativas do IBGE de outubro de 2026</a>. No DF, usamos Plano Piloto e as cinco outras regiões com maior população urbana segundo a <a href="https://pdad.ipe.df.gov.br/">PDAD-A 2024</a>.</p>
+      <p>As 162 referências foram conferidas no <a href="https://dadosabertos.saude.gov.br/dataset/cnes_estabelecimentos_cadastrados">CNES</a>. Horários e telefones são cadastrais. Doze referências ficaram sem telefone completo. Nenhum ponto de mapa foi validado nesta rodada. Confirme o território e a agenda na unidade.</p>
+      <p>O <a href="https://www.ibge.gov.br/geociencias/organizacao-do-territorio/estrutura-territorial/24073-municipios-da-faixa-de-frontei-ra.html">limite internacional do IBGE</a> identifica 121 municípios lindeiros em 11 UFs. A análise de fronteiras não transforma uma divisa em passagem autorizada ou o expediente de um posto em horário de travessia.</p>
+      <details><summary>Ver localidades e fontes por UF</summary><div id="territoryList"></div></details>
+    </section>
     <section class="data-layout">
       <article class="data-panel">
         <div class="section-head">
           <div>
             <p class="eyebrow">Cobertura por UF</p>
             <h2>Estados, cidades e registros oficiais</h2>
-            <p class="lead">A tabela mostra <span id="linkedCount">850</span> registros ligados às 27 UFs. Outros 28 registros históricos sem UF permanecem identificados separadamente no export público.</p>
+            <p class="lead">A tabela mostra <span id="linkedCount">1011</span> registros ligados às 27 UFs. Outros 28 registros históricos sem UF permanecem identificados separadamente no export público.</p>
           </div>
         </div>
         <div class="table-wrap">
@@ -105,10 +113,10 @@
               <tr>
                 <th>UF</th>
                 <th>Estado</th>
-                <th>Status</th>
-                <th>Cidades</th>
+                <th>Revisão territorial</th>
+                <th>Locais na base</th>
                 <th>Serviços</th>
-                <th>Oficiais</th>
+                <th>Com fonte</th>
               </tr>
             </thead>
             <tbody id="stateRows"></tbody>

@@ -2,8 +2,8 @@
   "uf": "ES",
   "state": "Espírito Santo",
   "city": "Serra",
-  "serviceCount": 6,
-  "officialServiceCount": 4,
+  "serviceCount": 7,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "es-curated-serra-procon",
@@ -161,6 +161,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2522810",
+      "name": "ESF DE SAO DIOGO",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "ES",
+      "state": "Espírito Santo",
+      "city": "Serra",
+      "cnes": "2522810",
+      "address": "RUA MANOEL BANDEIRA, 649, SAO DIOGO I, 29163278",
+      "map": "",
+      "phone": "27 - 3241-2353",
+      "phoneLabel": "27 - 3241-2353 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3205002522810",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3205002",
+        "population": 586901,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

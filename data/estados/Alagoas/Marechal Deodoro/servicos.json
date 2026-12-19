@@ -2,8 +2,8 @@
   "uf": "AL",
   "state": "Alagoas",
   "city": "Marechal Deodoro",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "al-curated-marechal-caps-maria-celia",
@@ -105,6 +105,39 @@
         "Horário a confirmar"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2007800",
+      "name": "UNIDADE DE SAUDE DA FAMILIA DE MALHADAS",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "Marechal Deodoro",
+      "cnes": "2007800",
+      "address": "POVOADO MALHADAS, S/N, MALHADAS, 57160000",
+      "map": "",
+      "phone": "8299003724",
+      "phoneLabel": "8299003724 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2704702007800",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2704708",
+        "population": 62528,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

@@ -29,7 +29,7 @@
   }
 
   function statusLabel(status) {
-    if (status === "reviewed") return "revisado";
+    if (status === "reviewed") return "Inicial";
     if (status === "in-progress") return "em revisão";
     return "pendente";
   }
@@ -44,8 +44,8 @@
     $("updatedAt").textContent = portal.meta.updated || portal.meta.consolidated || "--";
     $("headline").textContent = fmt(total) + " registros no export público seguro";
     $("officialRate").textContent = fmt(official) + " (" + officialRate + "%)";
-    $("reviewedStates").textContent = fmt(reviewed) + " revisadas, " + fmt(pending) + " pendentes";
-    $("nextTarget").textContent = next ? next.state : "Sem pendências";
+    $("reviewedStates").textContent = fmt(reviewed) + "/" + fmt(states.length) + " UFs";
+    $("nextTarget").textContent = next ? next.state : "Revisar serviços e contatos";
     if ($("linkedCount")) $("linkedCount").textContent = fmt(desk.totals.services);
     $("totalServices").textContent = fmt(total);
     $("officialServices").textContent = fmt(official);
@@ -65,7 +65,7 @@
           '<td><span class="status ' + esc(state.status) + '">' + esc(statusLabel(state.status)) + "</span></td>",
           "<td>" + fmt(state.cityCount) + "</td>",
           "<td>" + fmt(state.serviceCount) + "</td>",
-          "<td>" + fmt(state.officialServiceCount) + " / " + fmt(state.targetOfficialServiceCount || 20) + "</td>",
+          "<td>" + fmt(state.officialServiceCount) + "</td>",
           "</tr>",
         ].join("");
       })
@@ -97,6 +97,28 @@
       .join("");
   }
 
+  states.forEach(function (state) {
+    var section = document.createElement("details");
+    var label = document.createElement("summary");
+    label.textContent = state.state;
+    section.appendChild(label);
+    services.filter(function (s) { return s.territory && s.uf === state.uf; }).forEach(function (s) {
+      var line = document.createElement("p");
+      line.textContent = s.city + " · " + s.name + " · ";
+      function reference(url, title) {
+        if (!url || !/^https:\/\//.test(url)) return;
+        var a = document.createElement("a");
+        a.href = url;
+        a.textContent = title;
+        line.appendChild(a);
+      }
+      reference(s.sourceUrl, "CNES " + s.cnes);
+      if (s.phoneSourceUrl) reference(s.phoneSourceUrl, " · Telefone municipal");
+      if (s.uf === "DF") reference(s.territory.source, " · PDAD-A");
+      section.appendChild(line);
+    });
+    $("territoryList").appendChild(section);
+  });
   renderMetrics();
   renderStates();
   renderCategories();

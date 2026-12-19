@@ -1,0 +1,42 @@
+{
+  "uf": "AL",
+  "state": "Alagoas",
+  "city": "União dos Palmares",
+  "services": [
+    {
+      "id": "cnes-3631044",
+      "name": "USF SANTA LUZIA",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "União dos Palmares",
+      "cnes": "3631044",
+      "address": "POVOADO MUQUEM, S/N, ZONA RURAL, 57800000",
+      "map": "",
+      "phone": "(82)32811239",
+      "phoneLabel": "(82)32811239 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2709303631044",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2709301",
+        "population": 60855,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

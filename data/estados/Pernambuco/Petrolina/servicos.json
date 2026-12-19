@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Petrolina",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "pe-petrolina-abrigo-municipal",
@@ -124,6 +124,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-2429667",
+      "name": "UBS MIGUEL DE LIMA DURANDO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Petrolina",
+      "cnes": "2429667",
+      "address": "RUA 24, 80, LOTEAMENTO RECIFE, 56320720",
+      "map": "",
+      "phone": "(87) 3864-4168",
+      "phoneLabel": "(87) 3864-4168 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2611102429667",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2611101",
+        "population": 422461,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

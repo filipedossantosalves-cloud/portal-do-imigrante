@@ -2,8 +2,8 @@
   "uf": "PA",
   "state": "Pará",
   "city": "Belém",
-  "serviceCount": 6,
-  "officialServiceCount": 0,
+  "serviceCount": 7,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00073-pa-belem-cras-barreiro",
@@ -154,6 +154,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-5609739",
+      "name": "UBS SAO BRAS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "PA",
+      "state": "Pará",
+      "city": "Belém",
+      "cnes": "5609739",
+      "address": "TRAVESSA 14 DE ABRIL, 1811, SAO BRAS, 66063005",
+      "map": "",
+      "phone": "9131846115",
+      "phoneLabel": "9131846115 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1501405609739",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1501402",
+        "population": 1396157,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

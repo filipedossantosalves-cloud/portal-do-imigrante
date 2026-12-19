@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Olinda",
-  "serviceCount": 6,
-  "officialServiceCount": 6,
+  "serviceCount": 7,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "pe-olinda-agencia-trabalho",
@@ -154,6 +154,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: agenciaolinda@sedepe.pe.gov.br"
+    },
+    {
+      "id": "cnes-5367999",
+      "name": "USF JATOBA",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Olinda",
+      "cnes": "5367999",
+      "address": "RUA JOAO FIGUEIREDO MAIA, 97, JATOBA, 53370670",
+      "map": "",
+      "phone": "8134392354",
+      "phoneLabel": "8134392354 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 12:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2609605367999",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2609600",
+        "population": 364087,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

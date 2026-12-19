@@ -2,10 +2,32 @@
   "uf": "RJ",
   "state": "Rio de Janeiro",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 4,
-  "serviceCount": 14,
-  "officialServiceCount": 0,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Rio de Janeiro",
+      "São Gonçalo",
+      "Duque de Caxias",
+      "Nova Iguaçu",
+      "Campos dos Goytacazes",
+      "Belford Roxo"
+    ],
+    "cnes": [
+      "7052049",
+      "2291614",
+      "2277603",
+      "3512649",
+      "2287064",
+      "2297884"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 6,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 9,
+  "serviceCount": 20,
+  "officialServiceCount": 6,
   "cities": [
     {
       "name": "Araruama",
@@ -14,16 +36,46 @@
       "officialServiceCount": 0
     },
     {
+      "name": "Belford Roxo",
+      "folder": "Belford Roxo",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Campos dos Goytacazes",
+      "folder": "Campos dos Goytacazes",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Duque de Caxias",
+      "folder": "Duque de Caxias",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "Niterói",
       "folder": "Niterói",
       "serviceCount": 1,
       "officialServiceCount": 0
     },
     {
+      "name": "Nova Iguaçu",
+      "folder": "Nova Iguaçu",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "Rio de Janeiro",
       "folder": "Rio de Janeiro",
-      "serviceCount": 11,
-      "officialServiceCount": 0
+      "serviceCount": 12,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "São Gonçalo",
+      "folder": "São Gonçalo",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Volta Redonda",
@@ -31,5 +83,6 @@
       "serviceCount": 1,
       "officialServiceCount": 0
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

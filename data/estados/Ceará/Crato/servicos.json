@@ -1,0 +1,42 @@
+{
+  "uf": "CE",
+  "state": "Ceará",
+  "city": "Crato",
+  "services": [
+    {
+      "id": "cnes-2415097",
+      "name": "UNIDADE DE SAUDE DA FAMILIA CENTRO DE NUTRICAO DE CRATO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Crato",
+      "cnes": "2415097",
+      "address": "RUA IMPERADOR D PEDRO I, 01, MUTIRAO, 63104260",
+      "map": "",
+      "phone": "88 993075183",
+      "phoneLabel": "88 993075183 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2304202415097",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2304202",
+        "population": 139781,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

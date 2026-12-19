@@ -86,7 +86,10 @@
       searchNote: "A base está em validação. Confirme telefone, endereço e horário antes de sair.",
       mappedServices: "serviços mapeados",
       officialSource: "com fonte oficial",
-      reviewedUnits: "unidades revisadas",
+      reviewedUnits: "UFs na revisão territorial inicial",
+      directoryWarning: "Dados cadastrais do CNES",
+      directoryNote: "Atenção básica. Confirme qual equipe atende seu endereço, a recepção, os documentos e a agenda antes de ir.",
+      directoryTag: "cadastro CNES",
       baseStatusAria: "Situação da base",
       queryLabel: "O que você procura?",
       queryPlaceholder: "Ex.: hospital, CRAS, emprego",
@@ -236,7 +239,10 @@
       searchNote: "The database is under validation. Confirm phone, address and hours before leaving.",
       mappedServices: "mapped services",
       officialSource: "with official source",
-      reviewedUnits: "reviewed units",
+      reviewedUnits: "states in the initial territorial review",
+      directoryWarning: "CNES directory information",
+      directoryNote: "Primary care. Check which team serves your address, reception hours, documents and appointment requirements before visiting.",
+      directoryTag: "CNES directory",
       baseStatusAria: "Database status",
       queryLabel: "What are you looking for?",
       queryPlaceholder: "Ex.: hospital, CRAS, job",
@@ -386,7 +392,10 @@
       searchNote: "La base está en validación. Confirme teléfono, dirección y horario antes de salir.",
       mappedServices: "servicios mapeados",
       officialSource: "con fuente oficial",
-      reviewedUnits: "unidades revisadas",
+      reviewedUnits: "UF en la revisión territorial inicial",
+      directoryWarning: "Datos del registro CNES",
+      directoryNote: "Atención primaria. Confirme qué equipo atiende su domicilio, el horario de recepción, los documentos y la cita antes de ir.",
+      directoryTag: "registro CNES",
       baseStatusAria: "Situación de la base",
       queryLabel: "¿Qué busca?",
       queryPlaceholder: "Ej.: hospital, CRAS, empleo",
@@ -678,6 +687,13 @@
 
   function translateHours(value) {
     if (currentLang === "pt") return value;
+    if (String(value).endsWith("(cadastro CNES)")) {
+      var days = currentLang === "en"
+        ? {seg:"Mon",ter:"Tue",qua:"Wed",qui:"Thu",sex:"Fri","sáb":"Sat",dom:"Sun"}
+        : {seg:"lun",ter:"mar",qua:"mié",qui:"jue",sex:"vie","sáb":"sáb",dom:"dom"};
+      return value.replace(/seg|ter|qua|qui|sex|sáb|dom/g, function (day) { return days[day]; })
+        .replace(/ às /g, "–").replace("cadastro CNES", t("directoryTag"));
+    }
     var raw = translateKnownValue(value);
     if (!raw) return raw;
     var result = raw;
@@ -1060,7 +1076,7 @@
     var category = $("category").value;
     return data
       .filter(function (service) {
-        var hay = normalize([service.name, service.category, service.region, service.state, service.city, service.address].join(" "));
+        var hay = normalize([service.name, service.category, service.region, service.state, service.city, service.address, service.cnes, service.territory ? "UBS atenção básica saúde da família primary care atención primaria" : ""].join(" "));
         return (!q || hay.indexOf(q) >= 0 || service.category === queryCategory) &&
           (!region || service.region === region) &&
           (!state || service.state === state) &&
@@ -1090,9 +1106,9 @@
     var locationLabel = [service.city, service.state].filter(function (value) {
       return value && normalize(value) !== "nao informado";
     }).join(" - ") || t("notConfirmed");
-    var reasons = translateReasons(service);
+    var reasons = service.territory ? t("directoryWarning") : translateReasons(service);
     var verified = service.verified ? " - " + t("checkedAt") + " " + escapeHTML(service.verified) : "";
-    var notice = service.notice ? translateDataText(service.notice) : "";
+    var notice = service.territory ? t("directoryNote") : service.notice ? translateDataText(service.notice) : "";
 
     return [
       '<article class="service-card">',
@@ -1100,7 +1116,7 @@
       '<div class="warning"><b>' + t("confirmBefore") + "</b> " + escapeHTML(reasons) + ".</div>",
       '<dl class="meta">',
       "<div><dt>" + t("address") + "</dt><dd>" + escapeHTML(translateAddress(service.address || t("notConfirmed"))) + "</dd></div>",
-      "<div><dt>" + t("phone") + "</dt><dd>" + escapeHTML(translateKnownValue(service.phoneLabel || t("notConfirmed"))) + "</dd></div>",
+      "<div><dt>" + t("phone") + "</dt><dd>" + escapeHTML(service.territory && service.phone && !service.phoneSourceUrl ? service.phone + " (" + t("directoryTag") + ")" : translateKnownValue(service.phoneLabel || t("notConfirmed"))) + "</dd></div>",
       "<div><dt>" + t("hours") + "</dt><dd>" + escapeHTML(translateHours(service.hours || t("notConfirmed"))) + "</dd></div>",
       "<div><dt>" + t("bring") + "</dt><dd>" + escapeHTML(documentsFor(service.category)) + "</dd></div>",
       "</dl>",
@@ -1201,7 +1217,7 @@
       $("baseTotal").textContent = String(data.length);
       $("officialTotal").textContent = String((meta.stats && meta.stats.withSource) || data.filter(function (service) { return service.sourceRegistered; }).length);
       var coverage = meta.coverageSummary || {};
-      $("coverageTotal").textContent = String(coverage.reviewedUnits || Object.keys(meta.coverage || {}).length) + "/" + String(coverage.totalUnits || 27);
+      $("coverageTotal").textContent = String(coverage.scope === "territorial-initial" ? coverage.reviewedUnits : "–") + "/" + String(coverage.totalUnits || 27);
     } catch (error) {
       loadFailed = true;
     }

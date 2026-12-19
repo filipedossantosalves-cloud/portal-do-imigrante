@@ -1,0 +1,42 @@
+{
+  "uf": "PA",
+  "state": "Pará",
+  "city": "Parauapebas",
+  "services": [
+    {
+      "id": "cnes-7067186",
+      "name": "UNIDADE BASICA DE SAUDE DA PAZ",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "PA",
+      "state": "Pará",
+      "city": "Parauapebas",
+      "cnes": "7067186",
+      "address": "RUA SANTA MARIA LOTE ESPECIAL, 57911, BAIRRO DA PAZ, 68515000",
+      "map": "",
+      "phone": "94 3346 1739",
+      "phoneLabel": "94 3346 1739 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1505537067186",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1505536",
+        "population": 312427,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

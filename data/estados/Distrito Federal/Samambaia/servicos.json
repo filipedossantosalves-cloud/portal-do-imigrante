@@ -2,8 +2,8 @@
   "uf": "DF",
   "state": "Distrito Federal",
   "city": "Samambaia",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "df-curated-samambaia-agencia-trabalhador",
@@ -130,6 +130,39 @@
         "Endereço a confirmar"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-7771479",
+      "name": "UBS 11 SAMAMBAIA",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "DF",
+      "state": "Distrito Federal",
+      "city": "Samambaia",
+      "cnes": "7771479",
+      "address": "QR 831 CONJUNTO 02 LOTE 01, 1, SAMAMBAIA NORTE, 72338712",
+      "map": "",
+      "phone": "61 3359-5500",
+      "phoneLabel": "61 3359-5500 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300107771479",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5300108",
+        "population": 227118,
+        "source": "https://pdad.ipe.df.gov.br/files/reports/samambaia_AuICYUn.pdf#page=15",
+        "type": "RA"
+      }
     }
   ]
 }

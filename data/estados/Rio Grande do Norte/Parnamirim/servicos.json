@@ -1,0 +1,42 @@
+{
+  "uf": "RN",
+  "state": "Rio Grande do Norte",
+  "city": "Parnamirim",
+  "services": [
+    {
+      "id": "cnes-2416778",
+      "name": "USF EMAUS I PROF CLOVIS GONSALVES DOS SANTOS",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Parnamirim",
+      "cnes": "2416778",
+      "address": "RUA DOM BOSCO, 642, EMAUS, 59148450",
+      "map": "",
+      "phone": "(84)36448191",
+      "phoneLabel": "(84)36448191 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 16:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2403252416778",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2403251",
+        "population": 273952,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

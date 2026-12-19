@@ -3,33 +3,43 @@
   "state": "Espírito Santo",
   "coverageKey": "espiritoSanto",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
+      "Vitória",
       "Serra",
       "Vila Velha",
       "Cariacica",
-      "Vitória",
-      "Cachoeiro de Itapemirim"
+      "Cachoeiro de Itapemirim",
+      "Linhares"
     ],
-    "selection": "Cinco municípios mais populosos do Espírito Santo segundo panorama/estimativas oficiais do IBGE",
-    "source": "https://cidades.ibge.gov.br/brasil/es/panorama",
-    "records": 20,
-    "verified": "2026-06-29"
+    "cnes": [
+      "0012262",
+      "2522810",
+      "2358069",
+      "3182096",
+      "2547546",
+      "2465973"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
-  "cityCount": 6,
-  "serviceCount": 32,
-  "officialServiceCount": 20,
+  "cityCount": 7,
+  "serviceCount": 38,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Cachoeiro de Itapemirim",
       "folder": "Cachoeiro de Itapemirim",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Cariacica",
       "folder": "Cariacica",
-      "serviceCount": 6,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 5
     },
     {
       "name": "Colatina",
@@ -38,22 +48,29 @@
       "officialServiceCount": 0
     },
     {
+      "name": "Linhares",
+      "folder": "Linhares",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "Serra",
       "folder": "Serra",
-      "serviceCount": 6,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 5
     },
     {
       "name": "Vila Velha",
       "folder": "Vila Velha",
-      "serviceCount": 7,
-      "officialServiceCount": 4
+      "serviceCount": 8,
+      "officialServiceCount": 5
     },
     {
       "name": "Vitória",
       "folder": "Vitória",
-      "serviceCount": 8,
-      "officialServiceCount": 4
+      "serviceCount": 9,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

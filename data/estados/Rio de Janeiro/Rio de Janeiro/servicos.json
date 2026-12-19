@@ -2,8 +2,8 @@
   "uf": "RJ",
   "state": "Rio de Janeiro",
   "city": "Rio de Janeiro",
-  "serviceCount": 11,
-  "officialServiceCount": 0,
+  "serviceCount": 12,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00387-rj-rio-de-janeiro-cras-nelson-mandela",
@@ -279,6 +279,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-7052049",
+      "name": "SMS CF CARIOCA AP 32",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "RJ",
+      "state": "Rio de Janeiro",
+      "city": "Rio de Janeiro",
+      "cnes": "7052049",
+      "address": "RUA BERGAMO, 320, ROCHA, 20960045",
+      "map": "",
+      "phone": "(21) 97092-0426",
+      "phoneLabel": "(21) 97092-0426 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3304557052049",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3304557",
+        "population": 6731133,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

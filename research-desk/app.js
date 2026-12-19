@@ -41,7 +41,7 @@
   }
 
   function statusLabel(status) {
-    if (status === "reviewed") return "reviewed";
+    if (status === "reviewed") return "initial review";
     if (status === "in-progress") return "in progress";
     return "pending";
   }
@@ -90,9 +90,9 @@
       : 0;
 
     $("pilotHeadline").textContent =
-      fmt(data.totals.officialServices) + " official-source records across reviewed UFs";
+      fmt(data.totals.officialServices) + " records with official sources";
     $("pilotState").textContent = fmt(reviewed) + " reviewed, " + fmt(data.totals.pendingStates) + " pending";
-    $("nextState").textContent = next ? next.state : "No pending state";
+    $("nextState").textContent = next ? next.state : "Check services and contacts";
     $("reviewedUnits").textContent = fmt(reviewed) + " / " + fmt(data.totals.states);
     $("exportStatus").textContent =
       fmt(data.totals.publicServices || data.totals.services) + " safe public records; " +
@@ -100,7 +100,7 @@
     $("evidenceStatus").textContent = officialRate + "% official evidence across UF-linked services";
     $("nextTarget").textContent = next
       ? next.state + ": " + fmt(next.officialServiceCount) + "/" + fmt(next.targetOfficialServiceCount || 20)
-      : "All reviewed";
+      : "Initial territorial review complete. Service checks continue.";
   }
 
   function renderStateButtons() {
@@ -112,7 +112,7 @@
         return [
           '<button class="state-button ' + esc(status) + (active ? " active" : "") + '" type="button" data-uf="' + esc(state.uf) + '">',
           '<span class="uf">' + esc(state.uf) + "</span>",
-          "<span><strong>" + esc(state.state) + "</strong><small>" + fmt(state.serviceCount) + " services, " + fmt(state.officialServiceCount) + "/" + fmt(state.targetOfficialServiceCount || 20) + " official</small></span>",
+          "<span><strong>" + esc(state.state) + "</strong><small>" + fmt(state.serviceCount) + " services, " + fmt(state.officialServiceCount) + "/" + fmt(state.serviceCount) + " official</small></span>",
           '<span class="badge ' + (reviewed ? "good" : status === "in-progress" ? "work" : "") + '">' + esc(statusLabel(status)) + "</span>",
           "</button>",
         ].join("");
@@ -130,7 +130,7 @@
 
   function renderStateDetail() {
     if (!selectedState) return;
-    var progress = pct(selectedState.officialServiceCount, selectedState.targetOfficialServiceCount || 20);
+    var progress = pct(selectedState.officialServiceCount, selectedState.serviceCount);
     var packetCount = selectedState.cities.filter(function (city) { return city.hasResearchPacket; }).length;
     $("selectedUf").textContent = selectedState.uf + " pipeline";
     $("selectedState").textContent = selectedState.state;
@@ -138,7 +138,7 @@
     $("progressBar").style.width = progress + "%";
     $("stateCityCount").textContent = fmt(selectedState.cityCount);
     $("stateOfficialCount").textContent =
-      fmt(selectedState.officialServiceCount) + "/" + fmt(selectedState.targetOfficialServiceCount || 20);
+      fmt(selectedState.officialServiceCount) + "/" + fmt(selectedState.serviceCount);
     $("statePacketCount").textContent = fmt(packetCount);
 
     cityGrid.innerHTML = selectedState.cities

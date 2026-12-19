@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "portal-imigrante-";
-const CACHE = CACHE_PREFIX + "v37";
+const CACHE = CACHE_PREFIX + "v38";
 const CORE = [
   "./",
   "index.html",

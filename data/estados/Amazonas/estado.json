@@ -3,21 +3,31 @@
   "state": "Amazonas",
   "coverageKey": "amazonas",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Manaus",
       "Itacoatiara",
       "Manacapuru",
       "Parintins",
-      "Tefé"
+      "Tefé",
+      "Tabatinga"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 20,
-    "verified": "2026-06-28"
+    "cnes": [
+      "2014424",
+      "2708825",
+      "2013169",
+      "3112845",
+      "3581748",
+      "6657206"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
-  "cityCount": 7,
-  "serviceCount": 35,
-  "officialServiceCount": 20,
+  "cityCount": 8,
+  "serviceCount": 41,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Eirunepé",
@@ -28,20 +38,20 @@
     {
       "name": "Itacoatiara",
       "folder": "Itacoatiara",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Manacapuru",
       "folder": "Manacapuru",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Manaus",
       "folder": "Manaus",
-      "serviceCount": 12,
-      "officialServiceCount": 4
+      "serviceCount": 13,
+      "officialServiceCount": 5
     },
     {
       "name": "Não informado",
@@ -52,14 +62,21 @@
     {
       "name": "Parintins",
       "folder": "Parintins",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
+    },
+    {
+      "name": "Tabatinga",
+      "folder": "Tabatinga",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Tefé",
       "folder": "Tefé",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

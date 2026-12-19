@@ -3,51 +3,67 @@
   "state": "Maranhão",
   "coverageKey": "maranhao",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "São Luís",
       "Imperatriz",
       "São José de Ribamar",
       "Timon",
-      "Caxias"
+      "Caxias",
+      "Paço do Lumiar"
     ],
-    "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
-    "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 30,
-    "verified": "2026-06-30"
+    "cnes": [
+      "2702878",
+      "3508722",
+      "2517264",
+      "2452022",
+      "5616778",
+      "2531054"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 36,
+    "verified": "2026-12-19"
   },
-  "cityCount": 5,
-  "serviceCount": 36,
-  "officialServiceCount": 30,
+  "cityCount": 6,
+  "serviceCount": 42,
+  "officialServiceCount": 36,
   "cities": [
     {
       "name": "Caxias",
       "folder": "Caxias",
-      "serviceCount": 6,
-      "officialServiceCount": 6
+      "serviceCount": 7,
+      "officialServiceCount": 7
     },
     {
       "name": "Imperatriz",
       "folder": "Imperatriz",
-      "serviceCount": 6,
-      "officialServiceCount": 6
+      "serviceCount": 7,
+      "officialServiceCount": 7
+    },
+    {
+      "name": "Paço do Lumiar",
+      "folder": "Paço do Lumiar",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "São José de Ribamar",
       "folder": "São José de Ribamar",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "São Luís",
       "folder": "São Luís",
-      "serviceCount": 16,
-      "officialServiceCount": 10
+      "serviceCount": 17,
+      "officialServiceCount": 11
     },
     {
       "name": "Timon",
       "folder": "Timon",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     }
   ],
   "updated": "2026-12-19"

@@ -1,0 +1,42 @@
+{
+  "uf": "DF",
+  "state": "Distrito Federal",
+  "city": "Águas Claras",
+  "services": [
+    {
+      "id": "cnes-7108923",
+      "name": "UBS 01 AGUAS CLARAS",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "DF",
+      "state": "Distrito Federal",
+      "city": "Águas Claras",
+      "cnes": "7108923",
+      "address": "QS 05 LOTE 24 AV AREAL, 24, AGUAS CLARAS, 72130077",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300107108923",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5300108",
+        "population": 141872,
+        "source": "https://pdad.ipe.df.gov.br/files/reports/%C3%A1guas_claras_eGY6fsa.pdf#page=15",
+        "type": "RA"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

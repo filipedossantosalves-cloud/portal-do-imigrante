@@ -2,8 +2,8 @@
   "uf": "SC",
   "state": "Santa Catarina",
   "city": "São José",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00535-sc-sao-jose-hospital-regional-de-sao-jose-homero-de-miranda-gomes",
@@ -28,6 +28,39 @@
         "Fonte não registrada"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2663589",
+      "name": "CENTRO DE SAUDE LUAR",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "SC",
+      "state": "Santa Catarina",
+      "city": "São José",
+      "cnes": "2663589",
+      "address": "ADUCI ARBUEIS DO NASCIMENTO, 34, SERRARIA, 88115190",
+      "map": "",
+      "phone": "(48) 3258-0300",
+      "phoneLabel": "(48) 3258-0300 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4216602663589",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4216602",
+        "population": 301218,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

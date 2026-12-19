@@ -1,328 +1,58 @@
 window.RESEARCH_DESK_DATA={
-  "generatedAt": "2026-12-19T03:13:54.170Z",
+  "generatedAt": "2026-12-19T15:37:00.881Z",
+  "territorialSummary": {
+    "scope": "territorial-initial",
+    "reviewedUnits": 27,
+    "pendingUnits": 0,
+    "totalUnits": 27,
+    "reviewedCities": 162,
+    "officialRecords": 557
+  },
   "totals": {
     "states": 27,
-    "cities": 170,
-    "services": 850,
-    "rawWorkspaceServices": 861,
+    "cities": 207,
+    "services": 1011,
+    "rawWorkspaceServices": 1022,
     "supersededLegacyRecords": 11,
-    "officialServices": 395,
-    "pendingStates": 11,
-    "publicServices": 878,
+    "officialServices": 557,
+    "pendingStates": 0,
+    "publicServices": 1039,
     "unassignedPublicServices": 28
   },
-  "recommendedNext": {
-    "uf": "PB",
-    "state": "Paraíba",
-    "folder": "Paraíba",
-    "serviceCount": 13,
-    "officialServiceCount": 6,
-    "targetOfficialServiceCount": 20,
-    "status": "in-progress",
-    "cityCount": 5,
-    "coverage": {
-      "partial": true,
-      "cities": [
-        "Cabedelo",
-        "Campina Grande",
-        "João Pessoa",
-        "Patos",
-        "Santa Rita"
-      ],
-      "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-      "records": 6,
-      "verified": "2026-12-19"
-    },
-    "cities": [
-      {
-        "name": "Cabedelo",
-        "folder": "Cabedelo",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 1,
-        "missingSourceCount": 0,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "wb-7c935bc2da7be37f572a",
-            "name": "Receita Federal — IRF Cabedelo",
-            "category": "outros",
-            "city": "Cabedelo",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04027",
-            "phone": "(83) 3228-3435",
-            "address": "Rua Presidente João Pessoa, nº 65, Centro",
-            "hours": "08h às 13h",
-            "priority": "Alta",
-            "verified": "19/12/2026"
-          }
-        ]
-      },
-      {
-        "name": "Campina Grande",
-        "folder": "Campina Grande",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 1,
-        "missingSourceCount": 0,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "wb-c7a7ed5730cb71404528",
-            "name": "Receita Federal — ARF Campina Grande",
-            "category": "outros",
-            "city": "Campina Grande",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04058",
-            "phone": "(83) 2102-2500",
-            "address": "Avenida Janúncio Ferreira, nº 680, Centro",
-            "hours": "08h às 12h",
-            "priority": "Alta",
-            "verified": "19/12/2026"
-          }
-        ]
-      },
-      {
-        "name": "João Pessoa",
-        "folder": "João Pessoa",
-        "serviceCount": 8,
-        "rawServiceCount": 8,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 2,
-        "missingSourceCount": 6,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00182-pb-joao-pessoa-cras-joao-pessoa",
-            "name": "CRAS João Pessoa",
-            "category": "assistencia",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Alta",
-            "verified": ""
-          },
-          {
-            "id": "svc-00183-pb-joao-pessoa-cras-mandacaru",
-            "name": "CRAS Mandacaru",
-            "category": "assistencia",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Alta",
-            "verified": ""
-          },
-          {
-            "id": "svc-00185-pb-joao-pessoa-hospital-de-trauma-de-joao-pessoa",
-            "name": "Hospital de Trauma de João Pessoa",
-            "category": "saude",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00184-pb-joao-pessoa-hospital-municipal-valentina",
-            "name": "Hospital Municipal Valentina",
-            "category": "saude",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00186-pb-joao-pessoa-rodoviaria-de-joao-pessoa",
-            "name": "Rodoviária de João Pessoa",
-            "category": "acolhimento",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00187-pb-joao-pessoa-upa-oceania",
-            "name": "UPA Oceania",
-            "category": "saude",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "wb-144cafa29e1bcc124297",
-            "name": "Sine-JP municipal",
-            "category": "trabalho",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://sites.joaopessoa.pb.gov.br/sine/",
-            "phone": "(83) 98654-8978",
-            "address": "João Suassuna, 49, primeiro casarão da Villa Sanhauá, Praça Antenor Navarro, Varadouro",
-            "hours": "Segunda a sexta, 8h às 14h",
-            "priority": "Alta",
-            "verified": "18/12/2026"
-          },
-          {
-            "id": "wb-ea51bd4700fcf3e70912",
-            "name": "Receita Federal — CAC João Pessoa",
-            "category": "outros",
-            "city": "João Pessoa",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04008",
-            "phone": "(83) 3216-4526",
-            "address": "Avenida Epitácio Pessoa, nº 1705, Térreo, dos Estados",
-            "hours": "08h às 12h",
-            "priority": "Alta",
-            "verified": "19/12/2026"
-          }
-        ]
-      },
-      {
-        "name": "Patos",
-        "folder": "Patos",
-        "serviceCount": 2,
-        "rawServiceCount": 2,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 1,
-        "missingSourceCount": 1,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00188-pb-patos-hospital-regional-de-patos",
-            "name": "Hospital Regional de Patos",
-            "category": "saude",
-            "city": "Patos",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "wb-68a1ffde5490835b8d5f",
-            "name": "Receita Federal — ARF Patos",
-            "category": "outros",
-            "city": "Patos",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04060",
-            "phone": "(83) 3421-2281",
-            "address": "Rua Peregrino Filho, nº 565, Brasília",
-            "hours": "08h às 12h",
-            "priority": "Alta",
-            "verified": "19/12/2026"
-          }
-        ]
-      },
-      {
-        "name": "Santa Rita",
-        "folder": "Santa Rita",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 1,
-        "missingSourceCount": 0,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "wb-8b41b0a9a1c1b0ed9391",
-            "name": "Receita Federal — ARF Santa Rita",
-            "category": "outros",
-            "city": "Santa Rita",
-            "state": "Paraíba",
-            "uf": "PB",
-            "sourceRegistered": true,
-            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04026",
-            "phone": "(83) 3229-1779",
-            "address": "Avenida Virgínio Veloso Borges, nº 252, Alto do Eucalípto",
-            "hours": "08h às 12h",
-            "priority": "Alta",
-            "verified": "19/12/2026"
-          }
-        ]
-      }
-    ]
-  },
+  "recommendedNext": null,
   "states": [
     {
       "uf": "AC",
       "state": "Acre",
       "folder": "Acre",
-      "serviceCount": 32,
-      "officialServiceCount": 12,
-      "targetOfficialServiceCount": 12,
+      "serviceCount": 38,
+      "officialServiceCount": 18,
+      "targetOfficialServiceCount": 18,
       "status": "reviewed",
       "cityCount": 10,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Rio Branco",
           "Cruzeiro do Sul",
           "Tarauacá",
           "Sena Madureira",
-          "Feijó"
+          "Feijó",
+          "Brasiléia"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 12,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2003031",
+          "4665627",
+          "3900975",
+          "2000873",
+          "3544915",
+          "3042553"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 18,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
@@ -357,10 +87,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Brasiléia",
           "folder": "Brasiléia",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -410,16 +140,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-3042553",
+              "name": "ESF JOSE MARIA DE SOUZA SANTOS",
+              "category": "saude",
+              "city": "Brasiléia",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200103042553",
+              "phone": "06835463041",
+              "address": "AV GENY ASSIS, 501, CENTRO, 69932000",
+              "hours": "seg–sex 07:00 às 12:00 / seg–sex 14:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "CRUZEIRO DO SUL",
           "folder": "Cruzeiro do Sul",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -469,16 +214,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-4665627",
+              "name": "UNIDADE BASICA DE SAUDE SANTA MARIA 307",
+              "category": "saude",
+              "city": "CRUZEIRO DO SUL",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200204665627",
+              "phone": "",
+              "address": "RAMAL BELO MONTE, 21280, SANTA MARIA, 69980000",
+              "hours": "seg–sex 07:00 às 13:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Feijó",
           "folder": "Feijó",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -543,6 +303,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 12h e das 14h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-3544915",
+              "name": "UNIDADE DE SAUDE DA FAMILIA DULCE DE ARAUJO ANDRADE SENA",
+              "category": "saude",
+              "city": "Feijó",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200303544915",
+              "phone": "(68)34633372",
+              "address": "RUA ANASTACIO BARROSO, S/N, CENTRO, 69960000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -637,10 +412,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "RIO BRANCO",
           "folder": "Rio Branco",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 8,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -765,16 +540,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2003031",
+              "name": "USF VITORIA",
+              "category": "saude",
+              "city": "RIO BRANCO",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200402003031",
+              "phone": "68 3223 9934",
+              "address": "TRAVESSA CAMPO VERDE, 2, SAO FRANCISCO, 69901875",
+              "hours": "seg–sex 07:00 às 12:00 / seg–sex 14:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sena Madureira",
           "folder": "Sena Madureira",
-          "serviceCount": 4,
-          "rawServiceCount": 5,
+          "serviceCount": 5,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -839,6 +629,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2000873",
+              "name": "UNIDADE BASICA DE SAUDE EDSON SALES",
+              "category": "saude",
+              "city": "Sena Madureira",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200502000873",
+              "phone": "68999615406",
+              "address": "RUA WALTER WILTON MAIA, 596, CRISTO LIBERTADOR, 69940000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -874,10 +679,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Tarauacá",
           "folder": "Tarauacá",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -942,6 +747,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 11h e das 13h às 17h",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-3900975",
+              "name": "USF MARIA FRANCISCA DA COSTA CABRAL",
+              "category": "saude",
+              "city": "Tarauacá",
+              "state": "Acre",
+              "uf": "AC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200603900975",
+              "phone": "6834621952",
+              "address": "RUA FLORIANO PEIXOTO, 243, CENTRO, 69970000",
+              "hours": "seg–sex 07:00 às 11:00 / seg, ter, qua, qui, sáb 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -951,32 +771,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "AL",
       "state": "Alagoas",
       "folder": "Alagoas",
-      "serviceCount": 31,
-      "officialServiceCount": 26,
-      "targetOfficialServiceCount": 26,
+      "serviceCount": 37,
+      "officialServiceCount": 32,
+      "targetOfficialServiceCount": 32,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Maceió",
           "Arapiraca",
           "Rio Largo",
           "Palmeira dos Índios",
-          "Marechal Deodoro"
+          "Marechal Deodoro",
+          "União dos Palmares"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 26,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2009714",
+          "2005921",
+          "2720248",
+          "2010569",
+          "2007800",
+          "3631044"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Arapiraca",
           "folder": "Arapiraca",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1071,16 +902,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2005921",
+              "name": "IV CENTRO DE SAUDE",
+              "category": "saude",
+              "city": "Arapiraca",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2700302005921",
+              "phone": "(82)05221613",
+              "address": "RUA NOSSA SENHORA DA SALETE, 1003, ITAPUA, 57312390",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Maceió",
           "folder": "Maceió",
-          "serviceCount": 12,
-          "rawServiceCount": 13,
+          "serviceCount": 13,
+          "rawServiceCount": 14,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 7,
+          "officialServiceCount": 8,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1265,16 +1111,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h30 às 11h30 e 14h às 16h30",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2009714",
+              "name": "PSF PESCARIA 8 DS",
+              "category": "saude",
+              "city": "Maceió",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2704302009714",
+              "phone": "(82)3312 5568",
+              "address": "RUA IRENE CAVALCANTE DA SILVA, 13, PESCARIA, 57039640",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Marechal Deodoro",
           "folder": "Marechal Deodoro",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1339,16 +1200,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2007800",
+              "name": "UNIDADE DE SAUDE DA FAMILIA DE MALHADAS",
+              "category": "saude",
+              "city": "Marechal Deodoro",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2704702007800",
+              "phone": "8299003724",
+              "address": "POVOADO MALHADAS, S/N, MALHADAS, 57160000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Palmeira dos Índios",
           "folder": "Palmeira dos Índios",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1428,16 +1304,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h",
               "priority": "Urgente",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2010569",
+              "name": "USF CENTRO",
+              "category": "saude",
+              "city": "Palmeira dos Índios",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2706302010569",
+              "phone": "",
+              "address": "RUA COSTA REGO, S/N, CENTRO, 57600130",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Rio Largo",
           "folder": "Rio Largo",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1502,6 +1393,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 9h às 17h, exceto feriados",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2720248",
+              "name": "USF AUDEIR DE A PEIXOTO",
+              "category": "saude",
+              "city": "Rio Largo",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2707702720248",
+              "phone": "(82) 3261 1701",
+              "address": "AV INTENDENTE JULIO CALHEIROS, 84, MATA DO ROLO, 57100000",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "União dos Palmares",
+          "folder": "União dos Palmares",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-3631044",
+              "name": "USF SANTA LUZIA",
+              "category": "saude",
+              "city": "União dos Palmares",
+              "state": "Alagoas",
+              "uf": "AL",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2709303631044",
+              "phone": "(82)32811239",
+              "address": "POVOADO MUQUEM, S/N, ZONA RURAL, 57800000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -1511,32 +1446,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "AP",
       "state": "Amapá",
       "folder": "Amapá",
-      "serviceCount": 34,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 40,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
-      "cityCount": 6,
+      "cityCount": 7,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Macapá",
           "Santana",
           "Laranjal do Jari",
           "Oiapoque",
-          "Mazagão"
+          "Mazagão",
+          "Porto Grande"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0454826",
+          "2020831",
+          "2020157",
+          "5312604",
+          "6057594",
+          "3039897"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Laranjal do Jari",
           "folder": "Laranjal do Jari",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1616,16 +1562,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Das 7h30 às 13h30; confirmar dias de atendimento",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2020157",
+              "name": "PMLJ UBS CENTRO VANEA SILVA",
+              "category": "saude",
+              "city": "Laranjal do Jari",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600272020157",
+              "phone": "(96)36211888",
+              "address": "RUA DA USINA, S/N, CENTRO, 68920000",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Macapá",
           "folder": "Macapá",
-          "serviceCount": 11,
-          "rawServiceCount": 11,
+          "serviceCount": 12,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 7,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1795,16 +1756,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0454826",
+              "name": "PMM U B S BR 210",
+              "category": "saude",
+              "city": "Macapá",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600300454826",
+              "phone": "96991300877",
+              "address": "RODOVIA BR 210, 4521, AMAZONAS, 68909788",
+              "hours": "seg, ter, qua, qui, sex, sáb 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Mazagão",
           "folder": "Mazagão",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -1869,6 +1845,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h30 às 13h30",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-6057594",
+              "name": "PM MZG UBS ADAUTO BASILIO",
+              "category": "saude",
+              "city": "Mazagão",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600406057594",
+              "phone": "9632711390",
+              "address": "RUA VEIGA CABRAL, S/N, BOM JESUS, 68940000",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -1964,10 +1955,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Oiapoque",
           "folder": "Oiapoque",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2032,16 +2023,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-5312604",
+              "name": "PMOPQ UBS DO INFRAERO",
+              "category": "saude",
+              "city": "Oiapoque",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600505312604",
+              "phone": "",
+              "address": "AV SANTA HELENA, 1304, INFRAERO, 68980000",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Porto Grande",
+          "folder": "Porto Grande",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-3039897",
+              "name": "PMPG UBS WENDER RODRIGUES DE SOUSA",
+              "category": "saude",
+              "city": "Porto Grande",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600533039897",
+              "phone": "96-3234 1898",
+              "address": "AV PRINCESA DAYANE, S/N, AEROPORTO, 68997000",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Santana",
           "folder": "Santana",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2121,6 +2156,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2020831",
+              "name": "PM STN UBS TRES IRMAOS",
+              "category": "saude",
+              "city": "Santana",
+              "state": "Amapá",
+              "uf": "AP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600602020831",
+              "phone": "96991759778",
+              "address": "CANAL DO RIO VILA NOVA, 01, VILA NOVA, 68926000",
+              "hours": "seg–sex 08:00 às 14:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -2130,23 +2180,34 @@ window.RESEARCH_DESK_DATA={
       "uf": "AM",
       "state": "Amazonas",
       "folder": "Amazonas",
-      "serviceCount": 35,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 41,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
-      "cityCount": 7,
+      "cityCount": 8,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Manaus",
           "Itacoatiara",
           "Manacapuru",
           "Parintins",
-          "Tefé"
+          "Tefé",
+          "Tabatinga"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 20,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2014424",
+          "2708825",
+          "2013169",
+          "3112845",
+          "3581748",
+          "6657206"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
@@ -2181,10 +2242,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Itacoatiara",
           "folder": "Itacoatiara",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2264,16 +2325,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2708825",
+              "name": "UNIDADE BASICA DE SAUDE JOSE RESK MAKLOUF",
+              "category": "saude",
+              "city": "Itacoatiara",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1301902708825",
+              "phone": "(92)35216503",
+              "address": "AV EDUARDO RIBEIRO, 2280, CENTRO, 69100081",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Manacapuru",
           "folder": "Manacapuru",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2338,16 +2414,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2013169",
+              "name": "UBS SAO FRANCISCO",
+              "category": "saude",
+              "city": "Manacapuru",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1302502013169",
+              "phone": "92 33611151",
+              "address": "RUA 31 DE MARCO, 1327, SAO FRANCISCO, 69400389",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Manaus",
           "folder": "Manaus",
-          "serviceCount": 12,
-          "rawServiceCount": 12,
+          "serviceCount": 13,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 8,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2532,6 +2623,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2014424",
+              "name": "USF S 07",
+              "category": "saude",
+              "city": "Manaus",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1302602014424",
+              "phone": "92988426517",
+              "address": "RUA XAVIER DE MENDONCA, 228, NOSSA SENHORA APAREC, 69010430",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -2612,10 +2718,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Parintins",
           "folder": "Parintins",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2695,16 +2801,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-3112845",
+              "name": "CENTRO DE SAUDE DENIZAL PEREIRA",
+              "category": "saude",
+              "city": "Parintins",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1303403112845",
+              "phone": "",
+              "address": "JOAO PEREIRA, 454, ZONA RURAL, 69151000",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Tabatinga",
+          "folder": "Tabatinga",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-6657206",
+              "name": "CENTRO DE SAUDE DO BAIRRO BRILHANTE",
+              "category": "saude",
+              "city": "Tabatinga",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1304066657206",
+              "phone": "973412 2327",
+              "address": "RUA GENERAL OSORIO, S/N, BRILHANTE, 69640000",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Tefé",
           "folder": "Tefé",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2769,6 +2919,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-3581748",
+              "name": "CENTRO DE SAUDE DE SAO MIGUEL",
+              "category": "saude",
+              "city": "Tefé",
+              "state": "Amazonas",
+              "uf": "AM",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1304203581748",
+              "phone": "(97)33436285",
+              "address": "RUA OLAVO BILAC, S/N, CENTRO, 69550005",
+              "hours": "seg–sex 07:00 às 21:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -2778,32 +2943,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "BA",
       "state": "Bahia",
       "folder": "Bahia",
-      "serviceCount": 33,
-      "officialServiceCount": 28,
-      "targetOfficialServiceCount": 28,
+      "serviceCount": 39,
+      "officialServiceCount": 34,
+      "targetOfficialServiceCount": 34,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Salvador",
           "Feira de Santana",
           "Vitória da Conquista",
           "Camaçari",
-          "Juazeiro"
+          "Juazeiro",
+          "Lauro de Freitas"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 28,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0004383",
+          "4025466",
+          "2487640",
+          "2647001",
+          "2770989",
+          "5555140"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 34,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Camaçari",
           "folder": "Camaçari",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2868,16 +3044,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 9h às 18h; sábado, das 9h às 13h",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2647001",
+              "name": "USF DO FICAM II",
+              "category": "saude",
+              "city": "Camaçari",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2905702647001",
+              "phone": "7136220363",
+              "address": "RUA PETROPOLIS, 12, FICAM II, 42803584",
+              "hours": "seg–sex 07:30 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Feira de Santana",
           "folder": "Feira de Santana",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2957,16 +3148,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-4025466",
+              "name": "UBS IRMA DULCE",
+              "category": "saude",
+              "city": "Feira de Santana",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2910804025466",
+              "phone": "(75)36225480",
+              "address": "RUA CUPERTINO LACERDA, 1749, CAPUCHINHOS, 44033095",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juazeiro",
           "folder": "Juazeiro",
-          "serviceCount": 7,
-          "rawServiceCount": 8,
+          "serviceCount": 8,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 7,
+          "officialServiceCount": 8,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3076,16 +3282,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2770989",
+              "name": "USF JOSE ARAUJO DE SOUZA",
+              "category": "saude",
+              "city": "Juazeiro",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2918402770989",
+              "phone": "743612-0491",
+              "address": "QUADRA 12 A, 41, JOAO PAULO II, 48914112",
+              "hours": "seg–sex 07:30 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Lauro de Freitas",
+          "folder": "Lauro de Freitas",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-5555140",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CIDADE NOVA",
+              "category": "saude",
+              "city": "Lauro de Freitas",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2919205555140",
+              "phone": "71 3252-6499",
+              "address": "RUA FLORIANO PEIXOTO, 46, ITINGA, 42739040",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Salvador",
           "folder": "Salvador",
-          "serviceCount": 11,
-          "rawServiceCount": 12,
+          "serviceCount": 12,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3255,16 +3505,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-0004383",
+              "name": "UBS 19 CENTRO DE SAUDE PELOURINHO",
+              "category": "saude",
+              "city": "Salvador",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2927400004383",
+              "phone": "(71) 3202-1581",
+              "address": "AVENIDA JOSE JOAQUIM SEABRA, 147, BAIXA DOS SAPATEIROS, 40020286",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Vitória da Conquista",
           "folder": "Vitória da Conquista",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3359,6 +3624,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2487640",
+              "name": "CS REGIS PACHECO",
+              "category": "saude",
+              "city": "Vitória da Conquista",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2933302487640",
+              "phone": "7734228119",
+              "address": "JOAO PESSOA, 129, CENTRO, 45000495",
+              "hours": "seg–sex 07:00 às 19:00 / sáb 08:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -3368,32 +3648,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "CE",
       "state": "Ceará",
       "folder": "Ceará",
-      "serviceCount": 35,
-      "officialServiceCount": 28,
-      "targetOfficialServiceCount": 28,
+      "serviceCount": 41,
+      "officialServiceCount": 34,
+      "targetOfficialServiceCount": 34,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Fortaleza",
           "Caucaia",
           "Juazeiro do Norte",
           "Maracanaú",
-          "Sobral"
+          "Sobral",
+          "Crato"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 28,
-        "verified": "2026-06-29"
+        "cnes": [
+          "5128439",
+          "2562618",
+          "4011473",
+          "3773043",
+          "2424282",
+          "2415097"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 34,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Caucaia",
           "folder": "Caucaia",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3473,16 +3764,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2562618",
+              "name": "UAPS AMETISTA OLIVEIRA",
+              "category": "saude",
+              "city": "Caucaia",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2303702562618",
+              "phone": "85-33428023",
+              "address": "RUA H, 59, P GUADALAJARA, 61648080",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Crato",
+          "folder": "Crato",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2415097",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CENTRO DE NUTRICAO DE CRATO",
+              "category": "saude",
+              "city": "Crato",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2304202415097",
+              "phone": "88 993075183",
+              "address": "RUA IMPERADOR D PEDRO I, 01, MUTIRAO, 63104260",
+              "hours": "seg–sex 07:30 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Fortaleza",
           "folder": "Fortaleza",
-          "serviceCount": 12,
-          "rawServiceCount": 12,
+          "serviceCount": 13,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3667,16 +4002,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h30 às 11h30 e 11h30 às 15h30",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-5128439",
+              "name": "UAPS 4 VARAS",
+              "category": "saude",
+              "city": "Fortaleza",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2304405128439",
+              "phone": "8532866041",
+              "address": "RUA PROFETA ISAIAS, 456, COLONIA, 60333760",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juazeiro do Norte",
           "folder": "Juazeiro do Norte",
-          "serviceCount": 7,
-          "rawServiceCount": 8,
+          "serviceCount": 8,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 7,
+          "officialServiceCount": 8,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3786,16 +4136,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-4011473",
+              "name": "UBS TIMBAUBA",
+              "category": "saude",
+              "city": "Juazeiro do Norte",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307304011473",
+              "phone": "88 35722179",
+              "address": "RUA ASSIS SOBREIRA, 169, TIMBAUBA, 63010000",
+              "hours": "seg–sex 07:30 às 19:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Maracanaú",
           "folder": "Maracanaú",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3890,16 +4255,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h (cadastro CNES)",
               "priority": "Urgente",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-3773043",
+              "name": "USF PARCEIROS DO BEM",
+              "category": "saude",
+              "city": "Maracanaú",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307653773043",
+              "phone": "(85)3392-8598",
+              "address": "RUA NOVO AMANHECER, 630, CIDADE NOVA, 61930470",
+              "hours": "seg–sex 08:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sobral",
           "folder": "Sobral",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3979,6 +4359,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 13h30 às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2424282",
+              "name": "CSF JORDAO",
+              "category": "saude",
+              "city": "Sobral",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2312902424282",
+              "phone": "(88) 3615 3069",
+              "address": "AVENIDA ONOFRE GOMES OLIVEIRA, 06, JORDAO, 62016100",
+              "hours": "dom, sáb 07:00 às 07:00 / seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -3988,26 +4383,65 @@ window.RESEARCH_DESK_DATA={
       "uf": "DF",
       "state": "Distrito Federal",
       "folder": "Distrito Federal",
-      "serviceCount": 73,
-      "officialServiceCount": 21,
-      "targetOfficialServiceCount": 21,
+      "serviceCount": 79,
+      "officialServiceCount": 27,
+      "targetOfficialServiceCount": 27,
       "status": "reviewed",
-      "cityCount": 12,
+      "cityCount": 13,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
+          "Plano Piloto",
           "Ceilândia",
           "Samambaia",
-          "Plano Piloto",
-          "Planaltina",
-          "Taguatinga"
+          "Taguatinga",
+          "Águas Claras",
+          "Gama"
         ],
-        "territorialUnit": "Regiões administrativas",
-        "selection": "Cinco regiões administrativas mais populosas na projeção oficial de 2025 do IPEDF",
-        "source": "https://www.ipe.df.gov.br/documents/d/ipedf/estudo-projecoes-populacionais-para-as-regioes-administrativas-do-distrito-federal-2020-2030-resultados-pdf",
-        "records": 21,
-        "verified": "2026-06-29"
+        "cnes": [
+          "0010723",
+          "0010995",
+          "7771479",
+          "0010952",
+          "7108923",
+          "0010863"
+        ],
+        "selection": "Plano Piloto e cinco outras RAs por população urbana da PDAD-A 2024",
+        "source": "https://pdad.ipe.df.gov.br/",
+        "records": 27,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
+        {
+          "name": "Águas Claras",
+          "folder": "Águas Claras",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-7108923",
+              "name": "UBS 01 AGUAS CLARAS",
+              "category": "saude",
+              "city": "Águas Claras",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300107108923",
+              "phone": "",
+              "address": "QS 05 LOTE 24 AV AREAL, 24, AGUAS CLARAS, 72130077",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
         {
           "name": "Brasília",
           "folder": "Brasília",
@@ -4699,10 +5133,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Ceilândia",
           "folder": "Ceilândia",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -4782,6 +5216,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0010995",
+              "name": "UBS 3 CEILANDIA",
+              "category": "saude",
+              "city": "Ceilândia",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010995",
+              "phone": "61 2017 2074",
+              "address": "QNM 15 LOTE D AREA ESPECIAL, 15, CEILANDIA SUL, 72215150",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -4817,10 +5266,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Gama",
           "folder": "Gama",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -4854,6 +5303,21 @@ window.RESEARCH_DESK_DATA={
               "address": "Área Especial 1, Setor Central, Gama/DF",
               "hours": "Pronto-socorro 24h",
               "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-0010863",
+              "name": "UBS 5 GAMA",
+              "category": "saude",
+              "city": "Gama",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010863",
+              "phone": "61 3449-7383",
+              "address": "QUADRA 38 AREA ESPECIAL LESTE SC, 38, GAMA, 72405380",
+              "hours": "seg–sex 07:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
               "verified": "19/12/2026"
             }
           ]
@@ -4964,10 +5428,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Plano Piloto",
           "folder": "Plano Piloto",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5032,6 +5496,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-0010723",
+              "name": "UBS 2 ASA NORTE",
+              "category": "saude",
+              "city": "Plano Piloto",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010723",
+              "phone": "6134494830",
+              "address": "EQN 114 115, 01, ASA NORTE, 70764400",
+              "hours": "seg–sex 07:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -5067,10 +5546,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Samambaia",
           "folder": "Samambaia",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5150,6 +5629,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-7771479",
+              "name": "UBS 11 SAMAMBAIA",
+              "category": "saude",
+              "city": "Samambaia",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300107771479",
+              "phone": "61 3359-5500",
+              "address": "QR 831 CONJUNTO 02 LOTE 01, 1, SAMAMBAIA NORTE, 72338712",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -5185,10 +5679,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Taguatinga",
           "folder": "Taguatinga",
-          "serviceCount": 5,
-          "rawServiceCount": 6,
+          "serviceCount": 6,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5268,6 +5762,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0010952",
+              "name": "UBS 06 TAGUATINGA",
+              "category": "saude",
+              "city": "Taguatinga",
+              "state": "Distrito Federal",
+              "uf": "DF",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010952",
+              "phone": "(61)3352-8508",
+              "address": "SETOR C SUL AE 01 TAGUATINGA SUL, 01, TAGUATINGA CENTRO, 72155000",
+              "hours": "seg–sex 07:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -5277,32 +5786,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "ES",
       "state": "Espírito Santo",
       "folder": "Espírito Santo",
-      "serviceCount": 32,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 38,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
-      "cityCount": 6,
+      "cityCount": 7,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
+          "Vitória",
           "Serra",
           "Vila Velha",
           "Cariacica",
-          "Vitória",
-          "Cachoeiro de Itapemirim"
+          "Cachoeiro de Itapemirim",
+          "Linhares"
         ],
-        "selection": "Cinco municípios mais populosos do Espírito Santo segundo panorama/estimativas oficiais do IBGE",
-        "source": "https://cidades.ibge.gov.br/brasil/es/panorama",
-        "records": 20,
-        "verified": "2026-06-29"
+        "cnes": [
+          "0012262",
+          "2522810",
+          "2358069",
+          "3182096",
+          "2547546",
+          "2465973"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Cachoeiro de Itapemirim",
           "folder": "Cachoeiro de Itapemirim",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5367,16 +5887,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-2547546",
+              "name": "UBSF DO PARAISO",
+              "category": "saude",
+              "city": "Cachoeiro de Itapemirim",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3201202547546",
+              "phone": "(28)3511-3845",
+              "address": "RUA GONCALVES COELHO, 02, PARAISO, 29304050",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Cariacica",
           "folder": "Cariacica",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5471,6 +6006,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta-feira, das 7h às 16h",
               "priority": "Baixa",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-3182096",
+              "name": "US ORIENTE",
+              "category": "saude",
+              "city": "Cariacica",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3201303182096",
+              "phone": "2733547024",
+              "address": "RUA SENADOR EURICO RESENDE, 208, ORIENTE, 29150545",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -5504,12 +6054,41 @@ window.RESEARCH_DESK_DATA={
           ]
         },
         {
+          "name": "Linhares",
+          "folder": "Linhares",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2465973",
+              "name": "UNIDADE DE SAUDE INTERLAGOS I",
+              "category": "saude",
+              "city": "Linhares",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3203202465973",
+              "phone": "(27)3372-2088",
+              "address": "AV VASCO FERNANDES COUTINHO, 1190, INTERLAGOS, 29903072",
+              "hours": "seg, ter, qui, sex 07:00 às 17:00 / qua 06:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
           "name": "Serra",
           "folder": "Serra",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5604,16 +6183,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2522810",
+              "name": "ESF DE SAO DIOGO",
+              "category": "saude",
+              "city": "Serra",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3205002522810",
+              "phone": "27 - 3241-2353",
+              "address": "RUA MANOEL BANDEIRA, 649, SAO DIOGO I, 29163278",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Vila Velha",
           "folder": "Vila Velha",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5723,16 +6317,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2358069",
+              "name": "UNIDADE DE SAUDE DA FAMILIA VILA NOVA",
+              "category": "saude",
+              "city": "Vila Velha",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3205202358069",
+              "phone": "(27)33891313",
+              "address": "AVENIDA JUNIOR MARAGONI, 001, VILA NOVA, 29105075",
+              "hours": "seg–sex 07:00 às 21:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Vitória",
           "folder": "Vitória",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5857,6 +6466,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0012262",
+              "name": "UNIDADE BASICA DE SAUDE VITORIA",
+              "category": "saude",
+              "city": "Vitória",
+              "state": "Espírito Santo",
+              "uf": "ES",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3205300012262",
+              "phone": "(27)31325103",
+              "address": "RUA CAIS DE SAO FRANCISCO, 54, CENTRO, 29010680",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -5866,32 +6490,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "GO",
       "state": "Goiás",
       "folder": "Goiás",
-      "serviceCount": 36,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 42,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
       "cityCount": 7,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Goiânia",
           "Aparecida de Goiânia",
           "Anápolis",
           "Águas Lindas de Goiás",
-          "Rio Verde"
+          "Rio Verde",
+          "Luziânia"
         ],
-        "selection": "Cinco municípios mais populosos de Goiás segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-06-29"
+        "cnes": [
+          "7381549",
+          "3927229",
+          "4070690",
+          "4070593",
+          "4165357",
+          "0085502"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Águas Lindas de Goiás",
           "folder": "Águas Lindas de Goiás",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -5956,16 +6591,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h",
               "priority": "Baixa",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-4070593",
+              "name": "UNIDADE BASICA DE SAUDE SETOR X",
+              "category": "saude",
+              "city": "Águas Lindas de Goiás",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5200254070593",
+              "phone": "(61)36171273",
+              "address": "QD 108 CONJ A LOTE, 31, SETOR 09, 72925123",
+              "hours": "seg–sex 08:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Anápolis",
           "folder": "Anápolis",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6075,16 +6725,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Funcionamento ininterrupto",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-4070690",
+              "name": "USF BRANAPOLIS",
+              "category": "saude",
+              "city": "Anápolis",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5201104070690",
+              "phone": "62 26040428",
+              "address": "RUA B, 102, BRANAPOLIS, 75020420",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Aparecida de Goiânia",
           "folder": "Aparecida de Goiânia",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6194,6 +6859,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-3927229",
+              "name": "UNIDADE BASICA DE SAUDE ROSA DOS VENTOS",
+              "category": "saude",
+              "city": "Aparecida de Goiânia",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5201403927229",
+              "phone": "(62) 3584-8214",
+              "address": "RUA DIMITRY NOVGORODCEV, número pendente, ROSA DOS VENTOS, 74980970",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -6229,10 +6909,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Goiânia",
           "folder": "Goiânia",
-          "serviceCount": 12,
-          "rawServiceCount": 12,
+          "serviceCount": 13,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 8,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6417,16 +7097,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-7381549",
+              "name": "CS CAMPUS SAMAMBAIA",
+              "category": "saude",
+              "city": "Goiânia",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5208707381549",
+              "phone": "62 - 35211868",
+              "address": "AVENIDA PAU BRASIL, 2, CAMPUS SAMAMBAIA, 74605901",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Luziânia",
           "folder": "Luziânia",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6446,16 +7141,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0085502",
+              "name": "UNIDADE BASICA DE SAUDE CIDADE OSFAYA",
+              "category": "saude",
+              "city": "Luziânia",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5212500085502",
+              "phone": "61 3906 5504",
+              "address": "AVENIDA OSFAYA QUADRA 11 LOTES 7 E 18, número pendente, CIDADE OSFAYA, 72800970",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Rio Verde",
           "folder": "Rio Verde",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6520,6 +7230,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 18h; confirmar atendimento assistencial no canal oficial",
               "priority": "Alta",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "cnes-4165357",
+              "name": "CLINICA DA FAMILIA VILA MARIANA",
+              "category": "saude",
+              "city": "Rio Verde",
+              "state": "Goiás",
+              "uf": "GO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5218804165357",
+              "phone": "64 3620-1133",
+              "address": "RUA JUNIOR HENRIQUE, 37, VILA MARIANA, 75906620",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -6529,32 +7254,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "MA",
       "state": "Maranhão",
       "folder": "Maranhão",
-      "serviceCount": 36,
-      "officialServiceCount": 30,
-      "targetOfficialServiceCount": 30,
+      "serviceCount": 42,
+      "officialServiceCount": 36,
+      "targetOfficialServiceCount": 36,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "São Luís",
           "Imperatriz",
           "São José de Ribamar",
           "Timon",
-          "Caxias"
+          "Caxias",
+          "Paço do Lumiar"
         ],
-        "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 30,
-        "verified": "2026-06-30"
+        "cnes": [
+          "2702878",
+          "3508722",
+          "2517264",
+          "2452022",
+          "5616778",
+          "2531054"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 36,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Caxias",
           "folder": "Caxias",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6649,16 +7385,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-5616778",
+              "name": "UBS VILA ARIAS",
+              "category": "saude",
+              "city": "Caxias",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2103005616778",
+              "phone": "(99) 3521-3965",
+              "address": "AVENIDA VILA ARIAS, 1015, MATADOURO NOVO, 65606450",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Imperatriz",
           "folder": "Imperatriz",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6753,16 +7504,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h e 12h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-3508722",
+              "name": "UNIDADE DE SAUDE DA FAMILIA REDENCAO",
+              "category": "saude",
+              "city": "Imperatriz",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2105303508722",
+              "phone": "(99)35249876",
+              "address": "RUA SALVIO DINO, 691, VILA REDENCAO II, 65910355",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Paço do Lumiar",
+          "folder": "Paço do Lumiar",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2531054",
+              "name": "UNIDADE BASICA DE SAUDE ITAPERA",
+              "category": "saude",
+              "city": "Paço do Lumiar",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2107502531054",
+              "phone": "(98)32650243",
+              "address": "AV PRINCIPAL, S/N, ITAPERA MOCAJITUBA, 65130000",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "São José de Ribamar",
           "folder": "São José de Ribamar",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6827,16 +7622,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 18h",
               "priority": "Alta",
               "verified": "30/06/2026"
+            },
+            {
+              "id": "cnes-2517264",
+              "name": "UNIDADE BASICA DE SAUDE DO SAO RAIMUNDO",
+              "category": "saude",
+              "city": "São José de Ribamar",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2111202517264",
+              "phone": "(09)82241495",
+              "address": "RUA SAO JUDAS TADEU, 17, SAO RAIMUNDO, 65113721",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "São Luís",
           "folder": "São Luís",
-          "serviceCount": 16,
-          "rawServiceCount": 16,
+          "serviceCount": 17,
+          "rawServiceCount": 17,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 10,
+          "officialServiceCount": 11,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7081,16 +7891,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h30 às 13h30 e 13h30 às 15h30",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2702878",
+              "name": "CENTRO DE SAUDE SANTA BARBARA",
+              "category": "saude",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2111302702878",
+              "phone": "(98)32573417",
+              "address": "RUA PRINCIPAL, 180, SANTA BARBARA, 65050000",
+              "hours": "seg–sex 07:00 às 18:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Timon",
           "folder": "Timon",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7155,6 +7980,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Alta",
               "verified": "30/06/2026"
+            },
+            {
+              "id": "cnes-2452022",
+              "name": "UBS CENTRO",
+              "category": "saude",
+              "city": "Timon",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2112202452022",
+              "phone": "",
+              "address": "RUA MIGUEL SIMAO, 550, CENTRO, 65630220",
+              "hours": "seg–sex 07:30 às 11:30 / seg–sex 13:30 às 17:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -7164,32 +8004,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "MT",
       "state": "Mato Grosso",
       "folder": "Mato Grosso",
-      "serviceCount": 35,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 41,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Cuiabá",
           "Várzea Grande",
           "Rondonópolis",
           "Sinop",
-          "Sorriso"
+          "Sorriso",
+          "Tangará da Serra"
         ],
-        "selection": "Cinco municípios mais populosos de Mato Grosso segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-07-02"
+        "cnes": [
+          "2470985",
+          "4626435",
+          "2767252",
+          "3491005",
+          "3513890",
+          "7781997"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Cuiabá",
           "folder": "Cuiabá",
-          "serviceCount": 12,
-          "rawServiceCount": 13,
+          "serviceCount": 13,
+          "rawServiceCount": 14,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 8,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7374,16 +8225,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2470985",
+              "name": "USF AREAO",
+              "category": "saude",
+              "city": "Cuiabá",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5103402470985",
+              "phone": "(65) 3617-1760",
+              "address": "AV DESEMBARGADOR ANTONIO QUIRINO DE ARAUJO, 00001, AREAO, 78010000",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Rondonópolis",
           "folder": "Rondonópolis",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7478,16 +8344,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 8h às 17h",
               "priority": "Alta",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-2767252",
+              "name": "ESF VILA IPE",
+              "category": "saude",
+              "city": "Rondonópolis",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5107602767252",
+              "phone": "(66) 34115178",
+              "address": "RUA DOS ARTISTAS, 1106, JD N SRA DA GLORIA, 78720030",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sinop",
           "folder": "Sinop",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7567,16 +8448,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia",
               "priority": "Alta",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-3491005",
+              "name": "UNIDADE BASICA DE SAUDE OLIVEIRAS",
+              "category": "saude",
+              "city": "Sinop",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5107903491005",
+              "phone": "66992294967",
+              "address": "RUA DAS OLIVEIRAS, 602, JARDIM DAS OLIVEIRAS, 78552373",
+              "hours": "seg–sex 07:00 às 11:00 / seg, ter, qui, sex 13:00 às 17:00 / qua 13:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sorriso",
           "folder": "Sorriso",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7656,16 +8552,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia, todos os dias",
               "priority": "Baixa",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-3513890",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CENTRO SUL USF XIII",
+              "category": "saude",
+              "city": "Sorriso",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5107923513890",
+              "phone": "66 3545-8046",
+              "address": "AVENIDA PERIMETRAL SUDOESTE, 635, CENTRO SUL, 78896052",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Tangará da Serra",
+          "folder": "Tangará da Serra",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-7781997",
+              "name": "UNIDADE BASICA DE SAUDE CENTRO II",
+              "category": "saude",
+              "city": "Tangará da Serra",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5107957781997",
+              "phone": "(65)3311-9625",
+              "address": "RUA BENEDITO P OLIVEIRA, 378, CENTRO, 78300098",
+              "hours": "seg–sex 07:00 às 11:00 / seg, ter, qua, qui 13:00 às 20:00 / sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Várzea Grande",
           "folder": "Várzea Grande",
-          "serviceCount": 7,
-          "rawServiceCount": 8,
+          "serviceCount": 8,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -7775,6 +8715,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-4626435",
+              "name": "USF PASTOR JOSE GERARDO DOS ANJOS MARINGA I",
+              "category": "saude",
+              "city": "Várzea Grande",
+              "state": "Mato Grosso",
+              "uf": "MT",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5108404626435",
+              "phone": "65 9 8475 7161",
+              "address": "RUA SOL NASCENTE, 17, JARDIM MARINGA, 78121010",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -7784,32 +8739,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "MS",
       "state": "Mato Grosso do Sul",
       "folder": "Mato Grosso do Sul",
-      "serviceCount": 36,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 42,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
       "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Campo Grande",
           "Dourados",
           "Três Lagoas",
+          "Ponta Porã",
           "Corumbá",
-          "Ponta Porã"
+          "Naviraí"
         ],
-        "selection": "Cinco municípios mais populosos de Mato Grosso do Sul segundo as Estimativas da População 2025 do IBGE/SIDRA",
-        "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
-        "verified": "2026-07-02"
+        "cnes": [
+          "3361837",
+          "2710897",
+          "2757087",
+          "9042849",
+          "3043770",
+          "9912835"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 26,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Campo Grande",
           "folder": "Campo Grande",
-          "serviceCount": 13,
-          "rawServiceCount": 14,
+          "serviceCount": 14,
+          "rawServiceCount": 15,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 9,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8009,16 +8975,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-3361837",
+              "name": "SESAU USF SAO BENEDITO",
+              "category": "saude",
+              "city": "Campo Grande",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5002703361837",
+              "phone": "67 - 2020 2045",
+              "address": "RUA DO SEMINARIO, 1712, PORTAL DO GRAMADO, 79118051",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Corumbá",
           "folder": "Corumbá",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8083,16 +9064,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia",
               "priority": "Baixa",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-3043770",
+              "name": "UNIDADE BASICA DE SAUDE JOAO FERNANDES",
+              "category": "saude",
+              "city": "Corumbá",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5003203043770",
+              "phone": "67-3232 0376",
+              "address": "RUA MARECHAL FLORIANO, 141, AEROPORTO, 79333120",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Dourados",
           "folder": "Dourados",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8202,16 +9198,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2710897",
+              "name": "UBS VILA ROSA",
+              "category": "saude",
+              "city": "Dourados",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5003702710897",
+              "phone": "(67) 2222-2051",
+              "address": "RUA HUMBERTO DE CAMPOS, 1610, VILA ROSA, 79804000",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Naviraí",
           "folder": "Naviraí",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8231,16 +9242,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-9912835",
+              "name": "ESF IPE",
+              "category": "saude",
+              "city": "Naviraí",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5005709912835",
+              "phone": "(067) 3461-4404",
+              "address": "RUA ODERCIO NUNES DE MATOS, 75, CONJUNTO HABITACIONA, 79947332",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Ponta Porã",
           "folder": "Ponta Porã",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8320,16 +9346,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 13h",
               "priority": "Baixa",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-9042849",
+              "name": "UNIDADE BASICA DE SAUDE DR JOSE ISSA",
+              "category": "saude",
+              "city": "Ponta Porã",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5006609042849",
+              "phone": "67 30100950",
+              "address": "JOSE LAURO ESPINDOLA SANCHES, 843, RESIDENCIAL P PORA I, 79902706",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 21:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Três Lagoas",
           "folder": "Três Lagoas",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8424,6 +9465,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia, todos os dias",
               "priority": "Baixa",
               "verified": "02/07/2026"
+            },
+            {
+              "id": "cnes-2757087",
+              "name": "UNIDADE DE SAUDE DA FAMILIA JUPIA",
+              "category": "saude",
+              "city": "Três Lagoas",
+              "state": "Mato Grosso do Sul",
+              "uf": "MS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5008302757087",
+              "phone": "(67) 99224-5979",
+              "address": "RUA ALFA, 855, JUPIA, 79601970",
+              "hours": "seg–sex 06:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -8433,32 +9489,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "MG",
       "state": "Minas Gerais",
       "folder": "Minas Gerais",
-      "serviceCount": 32,
-      "officialServiceCount": 26,
-      "targetOfficialServiceCount": 26,
+      "serviceCount": 38,
+      "officialServiceCount": 32,
+      "targetOfficialServiceCount": 32,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Belo Horizonte",
-          "Betim",
+          "Uberlândia",
           "Contagem",
           "Juiz de Fora",
-          "Uberlândia"
+          "Montes Claros",
+          "Betim"
         ],
-        "selection": "Cinco municipios usados na etapa revisada do Portal do Imigrante.",
-        "source": "",
-        "records": 26,
-        "verified": "2026-07-18"
+        "cnes": [
+          "0023795",
+          "3051617",
+          "2189968",
+          "2153327",
+          "7780621",
+          "2125900"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Belo Horizonte",
           "folder": "Belo Horizonte",
-          "serviceCount": 13,
-          "rawServiceCount": 13,
+          "serviceCount": 14,
+          "rawServiceCount": 14,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 11,
+          "officialServiceCount": 12,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8658,16 +9725,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-0023795",
+              "name": "CENTRO DE SAUDE TUPI",
+              "category": "saude",
+              "city": "Belo Horizonte",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3106200023795",
+              "phone": "(31)32776772",
+              "address": "RUA JORGE AMADO, 91, TUPI A, 31842310",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Betim",
           "folder": "Betim",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8777,16 +9859,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2125900",
+              "name": "UBS MARIMBA",
+              "category": "saude",
+              "city": "Betim",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3106702125900",
+              "phone": "(31)3596-2899",
+              "address": "RODOVIA MG 060, 3188, MARIMBA, 32623245",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Contagem",
           "folder": "Contagem",
-          "serviceCount": 9,
-          "rawServiceCount": 9,
+          "serviceCount": 10,
+          "rawServiceCount": 10,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 9,
+          "officialServiceCount": 10,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8926,16 +10023,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta-feira, das 8h às 17h",
               "priority": "Alta",
               "verified": "18/07/2026"
+            },
+            {
+              "id": "cnes-2189968",
+              "name": "UNIDADE BASICA DE SAUDE CENTRO",
+              "category": "saude",
+              "city": "Contagem",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3118602189968",
+              "phone": "(31)3398-4310",
+              "address": "AVENIDA PREFEITO GIL DINIZ, 401, CENTRO, 32013650",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juiz de Fora",
           "folder": "Juiz de Fora",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8955,16 +10067,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-2153327",
+              "name": "UBS BENFICA",
+              "category": "saude",
+              "city": "Juiz de Fora",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3136702153327",
+              "phone": "(32)3690 7809",
+              "address": "RUA GUARARAPES, 106, BENFICA, 36090370",
+              "hours": "seg, ter, qua, sex 07:00 às 19:00 / qui 07:00 às 13:00 / qui 15:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Montes Claros",
+          "folder": "Montes Claros",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-7780621",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CORAL",
+              "category": "saude",
+              "city": "Montes Claros",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3143307780621",
+              "phone": "3822114510",
+              "address": "RUA GUARANI, 377, MELO, 39401508",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Uberlândia",
           "folder": "Uberlândia",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8999,6 +10155,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-3051617",
+              "name": "UBSF AURORA",
+              "category": "saude",
+              "city": "Uberlândia",
+              "state": "Minas Gerais",
+              "uf": "MG",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3170203051617",
+              "phone": "(34)32176437",
+              "address": "RUA DA CRIANCA, 929, LARANJEIRAS, 38410486",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -9008,20 +10179,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "PA",
       "state": "Pará",
       "folder": "Pará",
-      "serviceCount": 15,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 6,
-      "coverage": null,
+      "serviceCount": 21,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 8,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Belém",
+          "Ananindeua",
+          "Santarém",
+          "Parauapebas",
+          "Marabá",
+          "Castanhal"
+        ],
+        "cnes": [
+          "5609739",
+          "2328593",
+          "3983285",
+          "7067186",
+          "2614898",
+          "3329593"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
         {
           "name": "Ananindeua",
           "folder": "Ananindeua",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9041,16 +10235,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-2328593",
+              "name": "CLINICA SAUDE DA FAMILIA COQUEIRINHO",
+              "category": "saude",
+              "city": "Ananindeua",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1500802328593",
+              "phone": "(91)980126881",
+              "address": "ESTRADA DO 40 HORAS RODOVIA TRANSCOQUEIRO, 170, COQUEIRO, 67140130",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Belém",
           "folder": "Belém",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9145,16 +10354,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-5609739",
+              "name": "UBS SAO BRAS",
+              "category": "saude",
+              "city": "Belém",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1501405609739",
+              "phone": "9131846115",
+              "address": "TRAVESSA 14 DE ABRIL, 1811, SAO BRAS, 66063005",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Castanhal",
+          "folder": "Castanhal",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-3329593",
+              "name": "USF THELRRAS DA COSTA CUNHA",
+              "category": "saude",
+              "city": "Castanhal",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1502403329593",
+              "phone": "(91)87572392",
+              "address": "RUA FRANCISCO PEREIRA ALVES DE MELO, S/N, JADERLANDIA, 68745000",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Marabá",
           "folder": "Marabá",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9174,6 +10427,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2614898",
+              "name": "UNIDADE DE SAUDE DA FAMILIA HIROSHI MATSUDA",
+              "category": "saude",
+              "city": "Marabá",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1504202614898",
+              "phone": "94984147473",
+              "address": "AVENIDA VP 7, 1648, NOVA MARABA, 68513561",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -9281,12 +10549,41 @@ window.RESEARCH_DESK_DATA={
           ]
         },
         {
+          "name": "Parauapebas",
+          "folder": "Parauapebas",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-7067186",
+              "name": "UNIDADE BASICA DE SAUDE DA PAZ",
+              "category": "saude",
+              "city": "Parauapebas",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1505537067186",
+              "phone": "94 3346 1739",
+              "address": "RUA SANTA MARIA LOTE ESPECIAL, 57911, BAIRRO DA PAZ, 68515000",
+              "hours": "seg–sex 07:00 às 17:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
           "name": "Santarém",
           "folder": "Santarém",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9321,6 +10618,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-3983285",
+              "name": "CENTRO DE SAUDE SANTA CLARA",
+              "category": "saude",
+              "city": "Santarém",
+              "state": "Pará",
+              "uf": "PA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1506803983285",
+              "phone": "93-2101-0100",
+              "address": "TRAVESSA DOM AMANDO, 1011, SANTA CLARA, 68005330",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -9330,32 +10642,72 @@ window.RESEARCH_DESK_DATA={
       "uf": "PB",
       "state": "Paraíba",
       "folder": "Paraíba",
-      "serviceCount": 13,
-      "officialServiceCount": 6,
-      "targetOfficialServiceCount": 20,
-      "status": "in-progress",
-      "cityCount": 5,
+      "serviceCount": 19,
+      "officialServiceCount": 12,
+      "targetOfficialServiceCount": 12,
+      "status": "reviewed",
+      "cityCount": 6,
       "coverage": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Cabedelo",
-          "Campina Grande",
           "João Pessoa",
+          "Campina Grande",
+          "Santa Rita",
           "Patos",
-          "Santa Rita"
+          "Bayeux",
+          "Cabedelo"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 6,
-        "verified": "2026-12-19"
+        "cnes": [
+          "3280268",
+          "5053188",
+          "2343312",
+          "3456404",
+          "2356902",
+          "2356724"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 12,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
-          "name": "Cabedelo",
-          "folder": "Cabedelo",
+          "name": "Bayeux",
+          "folder": "Bayeux",
           "serviceCount": 1,
           "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2356902",
+              "name": "UBS CENTRO I",
+              "category": "saude",
+              "city": "Bayeux",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2501802356902",
+              "phone": "(83)32534163",
+              "address": "AVENIDA ESTRELA, 122, CENTRO, 58110135",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Cabedelo",
+          "folder": "Cabedelo",
+          "serviceCount": 2,
+          "rawServiceCount": 2,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9375,16 +10727,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 13h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2356724",
+              "name": "USF CENTRO",
+              "category": "saude",
+              "city": "Cabedelo",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2503202356724",
+              "phone": "(83)32060405",
+              "address": "RUA MARIA NAZARE JORGE DE SENA, 67, CENTRO, 58100595",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Campina Grande",
           "folder": "Campina Grande",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9404,16 +10771,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-5053188",
+              "name": "UBS ARAXA",
+              "category": "saude",
+              "city": "Campina Grande",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2504005053188",
+              "phone": "(83)33106049",
+              "address": "RUA PROFESSOR EURIPEDES GOMES DA CRUZ, 140, JEREMIAS, 58404175",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "João Pessoa",
           "folder": "João Pessoa",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9538,16 +10920,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-3280268",
+              "name": "USF TORRE I",
+              "category": "saude",
+              "city": "João Pessoa",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2507503280268",
+              "phone": "( 83 ) 3211-6071",
+              "address": "RUA JOSE SEVERINO MASSA SPINELLI, 835, TORRE, 58040500",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Patos",
           "folder": "Patos",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9582,16 +10979,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-3456404",
+              "name": "UNIDADE DE SAUDE DA FAMILIA LEOMAR SILVA",
+              "category": "saude",
+              "city": "Patos",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2510803456404",
+              "phone": "(83) 3423-4321",
+              "address": "RUA ZECA VIEIRA, 249, LIBERDADE, 58703080",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Santa Rita",
           "folder": "Santa Rita",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9611,6 +11023,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2343312",
+              "name": "UNIDADE DE PSF LIVRAMENTO",
+              "category": "saude",
+              "city": "Santa Rita",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2513702343312",
+              "phone": "(83) 30499500",
+              "address": "TRAVESSA SAO JOSE, 40, LIVRAMENTO, 58309000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -9620,12 +11047,35 @@ window.RESEARCH_DESK_DATA={
       "uf": "PR",
       "state": "Paraná",
       "folder": "Paraná",
-      "serviceCount": 51,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 10,
-      "coverage": null,
+      "serviceCount": 57,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 11,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Curitiba",
+          "Londrina",
+          "Maringá",
+          "Ponta Grossa",
+          "Cascavel",
+          "São José dos Pinhais"
+        ],
+        "cnes": [
+          "2639440",
+          "2577895",
+          "2586282",
+          "2683512",
+          "7045107",
+          "0018864"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
         {
           "name": "Araucária",
@@ -9659,10 +11109,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Cascavel",
           "folder": "Cascavel",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9727,16 +11177,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-7045107",
+              "name": "USF CANADA",
+              "category": "saude",
+              "city": "Cascavel",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4104807045107",
+              "phone": "(45) 3902-2704",
+              "address": "RUA SALGADO FILHO, 4881, JARDIM CANADA, 85813740",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Curitiba",
           "folder": "Curitiba",
-          "serviceCount": 13,
-          "rawServiceCount": 13,
+          "serviceCount": 14,
+          "rawServiceCount": 14,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 13,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9936,6 +11401,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2639440",
+              "name": "UMS CAIUA",
+              "category": "saude",
+              "city": "Curitiba",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4106902639440",
+              "phone": "(41)33145204",
+              "address": "RUA ARNALD FERREIRA VELOZO, 200, CIC, 81260120",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10075,10 +11555,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Londrina",
           "folder": "Londrina",
-          "serviceCount": 12,
-          "rawServiceCount": 12,
+          "serviceCount": 13,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 12,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10263,16 +11743,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2577895",
+              "name": "UBS CSU CENTRO SOCIAL URBANO",
+              "category": "saude",
+              "city": "Londrina",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4113702577895",
+              "phone": "(43)33790878",
+              "address": "RUA ATILIO SCUDELER, 283, VL PORTUGUESA, 86025080",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Maringá",
           "folder": "Maringá",
-          "serviceCount": 11,
-          "rawServiceCount": 11,
+          "serviceCount": 12,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 11,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10442,6 +11937,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2586282",
+              "name": "UNIDADE BASICA DE SAUDE TUIUTI",
+              "category": "saude",
+              "city": "Maringá",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4115202586282",
+              "phone": "(44) 3127-4400",
+              "address": "RUA CARACAS, 1980, VILA MORANGUEIRA, 87043310",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10506,10 +12016,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Ponta Grossa",
           "folder": "Ponta Grossa",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10529,6 +12039,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2683512",
+              "name": "UNIDADE BASICA DE SAUDE LAURO MULLER",
+              "category": "saude",
+              "city": "Ponta Grossa",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4119902683512",
+              "phone": "42 32201000",
+              "address": "RUA TUCANO, 505, SANTA MARIA, 84043140",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "São José dos Pinhais",
+          "folder": "São José dos Pinhais",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-0018864",
+              "name": "UNIDADE DE SAUDE IPE",
+              "category": "saude",
+              "city": "São José dos Pinhais",
+              "state": "Paraná",
+              "uf": "PR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4125500018864",
+              "phone": "(41) 3385 - 2112",
+              "address": "RUA LAERTE FENELON, 1001, JARDIM IPE, 83055050",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -10538,32 +12092,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "PE",
       "state": "Pernambuco",
       "folder": "Pernambuco",
-      "serviceCount": 37,
-      "officialServiceCount": 30,
-      "targetOfficialServiceCount": 30,
+      "serviceCount": 43,
+      "officialServiceCount": 36,
+      "targetOfficialServiceCount": 36,
       "status": "reviewed",
       "cityCount": 7,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Recife",
           "Jaboatão dos Guararapes",
           "Petrolina",
           "Caruaru",
+          "Paulista",
           "Olinda"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 30,
-        "verified": "2026-06-28"
+        "cnes": [
+          "0022322",
+          "5273021",
+          "2429667",
+          "2345862",
+          "2349272",
+          "5367999"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 36,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Caruaru",
           "folder": "Caruaru",
-          "serviceCount": 5,
-          "rawServiceCount": 6,
+          "serviceCount": 6,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10643,6 +12208,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2345862",
+              "name": "UBS CAJA",
+              "category": "saude",
+              "city": "Caruaru",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2604102345862",
+              "phone": "(81)3101-0413",
+              "address": "RUA OSCAR LARANJEIRA, 88, VILA DO AEROPORTO, 55008000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10678,10 +12258,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Jaboatão dos Guararapes",
           "folder": "Jaboatão dos Guararapes",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10761,16 +12341,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-5273021",
+              "name": "USF RETIRO",
+              "category": "saude",
+              "city": "Jaboatão dos Guararapes",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2607905273021",
+              "phone": "81 3251-2017",
+              "address": "RUA MARECHAL HERMES FONSECA, 25, SUCUPIRA, 54310220",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Olinda",
           "folder": "Olinda",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10865,16 +12460,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 20h, e sábado, 8h às 13h30",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-5367999",
+              "name": "USF JATOBA",
+              "category": "saude",
+              "city": "Olinda",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2609605367999",
+              "phone": "8134392354",
+              "address": "RUA JOAO FIGUEIREDO MAIA, 97, JATOBA, 53370670",
+              "hours": "seg–sex 08:00 às 12:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Paulista",
           "folder": "Paulista",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10909,16 +12519,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2349272",
+              "name": "USF CONCEICAO",
+              "category": "saude",
+              "city": "Paulista",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2610702349272",
+              "phone": "(81)34363927",
+              "address": "RUA BELO HORIZONTE, 1080, JANGA, 53425620",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Petrolina",
           "folder": "Petrolina",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10998,16 +12623,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2429667",
+              "name": "UBS MIGUEL DE LIMA DURANDO",
+              "category": "saude",
+              "city": "Petrolina",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2611102429667",
+              "phone": "(87) 3864-4168",
+              "address": "RUA 24, 80, LOTEAMENTO RECIFE, 56320720",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Recife",
           "folder": "Recife",
-          "serviceCount": 13,
-          "rawServiceCount": 13,
+          "serviceCount": 14,
+          "rawServiceCount": 14,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 7,
+          "officialServiceCount": 8,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11207,6 +12847,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-0022322",
+              "name": "US 233 USF VIETNA",
+              "category": "saude",
+              "city": "Recife",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2611600022322",
+              "phone": "(81) 33556454",
+              "address": "RUA VINTE E UM DE ABRIL, 3677, TORROES, 50761120",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -11216,31 +12871,72 @@ window.RESEARCH_DESK_DATA={
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
-      "serviceCount": 15,
-      "officialServiceCount": 8,
-      "targetOfficialServiceCount": 20,
-      "status": "in-progress",
-      "cityCount": 4,
+      "serviceCount": 21,
+      "officialServiceCount": 14,
+      "targetOfficialServiceCount": 14,
+      "status": "reviewed",
+      "cityCount": 6,
       "coverage": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Floriano",
+          "Teresina",
           "Parnaíba",
           "Picos",
-          "Teresina"
+          "Piripiri",
+          "Floriano",
+          "Altos"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 8,
-        "verified": "2026-12-19"
+        "cnes": [
+          "2443988",
+          "2326345",
+          "7414757",
+          "6923372",
+          "2364697",
+          "2367556"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 14,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
-          "name": "Floriano",
-          "folder": "Floriano",
+          "name": "Altos",
+          "folder": "Altos",
           "serviceCount": 1,
           "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2367556",
+              "name": "CS DE ALTOS",
+              "category": "saude",
+              "city": "Altos",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2200402367556",
+              "phone": "",
+              "address": "RUA EPITACIO PESSOA, 2280, CENTRO, 64290000",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Floriano",
+          "folder": "Floriano",
+          "serviceCount": 2,
+          "rawServiceCount": 2,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11260,16 +12956,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "07h30 às 11h30",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2364697",
+              "name": "UBS RAIMUNDO FILHO",
+              "category": "saude",
+              "city": "Floriano",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2203902364697",
+              "phone": "(89)3515-1042",
+              "address": "RUA MAJOR CARLINDO NUNES, 271, CATUMBI, 64806315",
+              "hours": "seg–sex 07:30 às 17:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Parnaíba",
           "folder": "Parnaíba",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11319,16 +13030,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2326345",
+              "name": "UBS BOM CONSELHO",
+              "category": "saude",
+              "city": "Parnaíba",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2207702326345",
+              "phone": "(08)63231711",
+              "address": "RUA MORAES SOUZA, 190, CEARA, 64215115",
+              "hours": "seg–sex 07:00 às 13:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Picos",
           "folder": "Picos",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11378,16 +13104,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-7414757",
+              "name": "UNIDADE BASICA DE SAUDE BOA SORTE",
+              "category": "saude",
+              "city": "Picos",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2208007414757",
+              "phone": "(89) 3415-4252",
+              "address": "RUA FRANCISCO DANTAS, 845, BOA SORTE, 64607045",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Piripiri",
+          "folder": "Piripiri",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-6923372",
+              "name": "UBS 18 CENTRO",
+              "category": "saude",
+              "city": "Piripiri",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2208406923372",
+              "phone": "(86)32764665",
+              "address": "RUA LEONIDAS MELO, 551, CENTRO, 64260000",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Teresina",
           "folder": "Teresina",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 3,
+          "officialServiceCount": 4,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11512,6 +13282,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2443988",
+              "name": "UNIDADE BASICA DE SAUDE PICARREIRA",
+              "category": "saude",
+              "city": "Teresina",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2211002443988",
+              "phone": "(86) 3215-9216",
+              "address": "AV JOAO ANTONIO LEITAO, 4577, PICARREIRA I, 64025530",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -11521,12 +13306,35 @@ window.RESEARCH_DESK_DATA={
       "uf": "RJ",
       "state": "Rio de Janeiro",
       "folder": "Rio de Janeiro",
-      "serviceCount": 14,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 4,
-      "coverage": null,
+      "serviceCount": 20,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 9,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Rio de Janeiro",
+          "São Gonçalo",
+          "Duque de Caxias",
+          "Nova Iguaçu",
+          "Campos dos Goytacazes",
+          "Belford Roxo"
+        ],
+        "cnes": [
+          "7052049",
+          "2291614",
+          "2277603",
+          "3512649",
+          "2287064",
+          "2297884"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
         {
           "name": "Araruama",
@@ -11554,6 +13362,93 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            }
+          ]
+        },
+        {
+          "name": "Belford Roxo",
+          "folder": "Belford Roxo",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2297884",
+              "name": "USF VILA PAULINE I",
+              "category": "saude",
+              "city": "Belford Roxo",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3300452297884",
+              "phone": "(21)27622258",
+              "address": "RUA VILA BELA VISTA, 4, VILA PAULINE, 26165000",
+              "hours": "seg–sex 08:00 às 22:00 / sáb 08:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Campos dos Goytacazes",
+          "folder": "Campos dos Goytacazes",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2287064",
+              "name": "UNIDADE BASICA DE SAUDE IPS",
+              "category": "saude",
+              "city": "Campos dos Goytacazes",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3301002287064",
+              "phone": "022 27202251",
+              "address": "RUA DOS GOYTACAZES, 1185, IPS, 28026601",
+              "hours": "seg–sex 07:00 às 17:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Duque de Caxias",
+          "folder": "Duque de Caxias",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2277603",
+              "name": "CENTRO MUNICIPAL DE SAUDE DE DUQUE DE CAXIAS",
+              "category": "saude",
+              "city": "Duque de Caxias",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3301702277603",
+              "phone": "(21)2772-5030",
+              "address": "RUA DA REPUBLICA, 12, JD 25 DE AGOSTO, 25011500",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -11587,12 +13482,41 @@ window.RESEARCH_DESK_DATA={
           ]
         },
         {
+          "name": "Nova Iguaçu",
+          "folder": "Nova Iguaçu",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-3512649",
+              "name": "CLINICA DA FAMILIA RANCHO FUNDO",
+              "category": "saude",
+              "city": "Nova Iguaçu",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3303503512649",
+              "phone": "(21)37671924",
+              "address": "ESTRADA DE SANTA RITA, 2761, RANCHO FUNDO, 26051820",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
           "name": "Rio de Janeiro",
           "folder": "Rio de Janeiro",
-          "serviceCount": 11,
-          "rawServiceCount": 11,
+          "serviceCount": 12,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 11,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11762,6 +13686,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-7052049",
+              "name": "SMS CF CARIOCA AP 32",
+              "category": "saude",
+              "city": "Rio de Janeiro",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3304557052049",
+              "phone": "(21) 97092-0426",
+              "address": "RUA BERGAMO, 320, ROCHA, 20960045",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "São Gonçalo",
+          "folder": "São Gonçalo",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2291614",
+              "name": "USF ANA NERY",
+              "category": "saude",
+              "city": "São Gonçalo",
+              "state": "Rio de Janeiro",
+              "uf": "RJ",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3304902291614",
+              "phone": "(21)26159571",
+              "address": "RUA SILVIO VALLET, 18, GRADIM, 24430660",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -11800,31 +13768,72 @@ window.RESEARCH_DESK_DATA={
       "uf": "RN",
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
-      "serviceCount": 15,
-      "officialServiceCount": 8,
-      "targetOfficialServiceCount": 20,
-      "status": "in-progress",
-      "cityCount": 4,
+      "serviceCount": 21,
+      "officialServiceCount": 14,
+      "targetOfficialServiceCount": 14,
+      "status": "reviewed",
+      "cityCount": 6,
       "coverage": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
-          "Macaíba",
-          "Mossoró",
           "Natal",
-          "São Gonçalo do Amarante"
+          "Mossoró",
+          "Parnamirim",
+          "São Gonçalo do Amarante",
+          "Macaíba",
+          "Ceará-Mirim"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 8,
-        "verified": "2026-12-19"
+        "cnes": [
+          "7958021",
+          "0915211",
+          "2416778",
+          "9147012",
+          "7612699",
+          "2410567"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 14,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
-          "name": "Macaíba",
-          "folder": "Macaíba",
+          "name": "Ceará-Mirim",
+          "folder": "Ceará-Mirim",
           "serviceCount": 1,
           "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2410567",
+              "name": "UBS MURIU",
+              "category": "saude",
+              "city": "Ceará-Mirim",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2402602410567",
+              "phone": "(84)3228 2031",
+              "address": "AVENIDA ANTONIO BASILIO, 1541, MURIU, 59570000",
+              "hours": "seg–sex 07:00 às 12:00 / seg–sex 13:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Macaíba",
+          "folder": "Macaíba",
+          "serviceCount": 2,
+          "rawServiceCount": 2,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11844,16 +13853,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h (cadastro CNES)",
               "priority": "Urgente",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-7612699",
+              "name": "E S F VILAR",
+              "category": "saude",
+              "city": "Macaíba",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2407107612699",
+              "phone": "8432716547",
+              "address": "RUA VALERIO MESQUITA, 1, VILAR, 59285336",
+              "hours": "seg–sex 07:30 às 15:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Mossoró",
           "folder": "Mossoró",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 3,
+          "officialServiceCount": 4,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11933,16 +13957,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h (cadastro CNES)",
               "priority": "Urgente",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-0915211",
+              "name": "UBS DR RAIMUNDO CLODOVIL",
+              "category": "saude",
+              "city": "Mossoró",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408000915211",
+              "phone": "84 33154831",
+              "address": "RUA DIEGO MARTINS DA ROCHA BEZERRA, 01, SANTA DELMIRA, 59616540",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Natal",
           "folder": "Natal",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 3,
+          "officialServiceCount": 4,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12067,16 +14106,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "08h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-7958021",
+              "name": "UBS QUINTAS",
+              "category": "saude",
+              "city": "Natal",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408107958021",
+              "phone": "8432328320",
+              "address": "RUA DOS PAIATIS, 3, QUINTAS, 59035150",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Parnamirim",
+          "folder": "Parnamirim",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2416778",
+              "name": "USF EMAUS I PROF CLOVIS GONSALVES DOS SANTOS",
+              "category": "saude",
+              "city": "Parnamirim",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2403252416778",
+              "phone": "(84)36448191",
+              "address": "RUA DOM BOSCO, 642, EMAUS, 59148450",
+              "hours": "seg–sex 07:30 às 16:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "São Gonçalo do Amarante",
           "folder": "São Gonçalo do Amarante",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12096,6 +14179,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-9147012",
+              "name": "UBS PADRE SABINO GENTILI RESIDENCIAL RUY PEREIRA",
+              "category": "saude",
+              "city": "São Gonçalo do Amarante",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2412009147012",
+              "phone": "84988696340",
+              "address": "AV VICE PRESIDENTE JOSE DE ALENCAR GOMES DA SILVA, 423, SANTO ANTONIO DO POT, 59297565",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -12105,32 +14203,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "RS",
       "state": "Rio Grande do Sul",
       "folder": "Rio Grande do Sul",
-      "serviceCount": 19,
-      "officialServiceCount": 19,
-      "targetOfficialServiceCount": 19,
+      "serviceCount": 25,
+      "officialServiceCount": 25,
+      "targetOfficialServiceCount": 25,
       "status": "reviewed",
-      "cityCount": 5,
+      "cityCount": 6,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
           "Porto Alegre",
           "Caxias do Sul",
           "Canoas",
           "Pelotas",
-          "Santa Maria"
+          "Santa Maria",
+          "Gravataí"
         ],
-        "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 19,
-        "verified": "2026-06-28"
+        "cnes": [
+          "2264560",
+          "2223163",
+          "2230100",
+          "2254018",
+          "2242664",
+          "5099250"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 25,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Canoas",
           "folder": "Canoas",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12195,16 +14304,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2230100",
+              "name": "UNIDADE DE SAUDE UNIAO",
+              "category": "saude",
+              "city": "Canoas",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4304602230100",
+              "phone": "5132361654",
+              "address": "RUA SAO BORJA, 395, MATHIAS VELHO, 92330200",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Caxias do Sul",
           "folder": "Caxias do Sul",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12269,16 +14393,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2223163",
+              "name": "UBS CENTRO DE SAUDE",
+              "category": "saude",
+              "city": "Caxias do Sul",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4305102223163",
+              "phone": "(54)3901 1228",
+              "address": "RUA PINHEIRO MACHADO, 1258, CENTRO, 95020171",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Gravataí",
+          "folder": "Gravataí",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-5099250",
+              "name": "UBS CENTRO",
+              "category": "saude",
+              "city": "Gravataí",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4309205099250",
+              "phone": "5136007670",
+              "address": "RUA CARLOS LINCK, 75, CENTRO, 94035370",
+              "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Pelotas",
           "folder": "Pelotas",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12343,16 +14511,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2254018",
+              "name": "UBS DUNAS",
+              "category": "saude",
+              "city": "Pelotas",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4314402254018",
+              "phone": "(53) 32284666",
+              "address": "RUA UM, 100, DUNAS, 96081110",
+              "hours": "seg–sex 07:30 às 11:30 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Porto Alegre",
           "folder": "Porto Alegre",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12417,16 +14600,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Diariamente, das 11h às 14h30",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2264560",
+              "name": "UNIDADE DE SAUDE LAMI",
+              "category": "saude",
+              "city": "Porto Alegre",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4314902264560",
+              "phone": "51 3289-2687",
+              "address": "RUA NOVA OLINDA, 202, LAMI, 91787640",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Santa Maria",
           "folder": "Santa Maria",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 3,
+          "officialServiceCount": 4,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12476,6 +14674,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "cnes-2242664",
+              "name": "UNIDADE DE SAUDE CENTRO SOCIAL URBANO EAP",
+              "category": "saude",
+              "city": "Santa Maria",
+              "state": "Rio Grande do Sul",
+              "uf": "RS",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4316902242664",
+              "phone": "(55) 3212.1428",
+              "address": "RUA ERNESTO ALVES, 245, PASSO DA AREIA, 97010001",
+              "hours": "seg–sex 07:30 às 12:00 / seg–sex 13:30 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -12485,12 +14698,35 @@ window.RESEARCH_DESK_DATA={
       "uf": "RO",
       "state": "Rondônia",
       "folder": "Rondônia",
-      "serviceCount": 44,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 8,
-      "coverage": null,
+      "serviceCount": 50,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 9,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Porto Velho",
+          "Ji-Paraná",
+          "Vilhena",
+          "Ariquemes",
+          "Cacoal",
+          "Rolim de Moura"
+        ],
+        "cnes": [
+          "6670709",
+          "2495325",
+          "2789418",
+          "2494191",
+          "2496518",
+          "2495171"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
         {
           "name": "Alta Floresta",
@@ -12524,10 +14760,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Ariquemes",
           "folder": "Ariquemes",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12592,16 +14828,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2494191",
+              "name": "UNIDADE BASICA DE SAUDE DO SETOR 09",
+              "category": "saude",
+              "city": "Ariquemes",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100022494191",
+              "phone": "(69)35363102",
+              "address": "RUA PARANAVAI, 4726, SETOR 9, 76876336",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Cacoal",
           "folder": "Cacoal",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12621,16 +14872,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2496518",
+              "name": "UBS UNIDADE BASICA DE SAUDE NOVA ESPERANCA",
+              "category": "saude",
+              "city": "Cacoal",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100042496518",
+              "phone": "069-3907-4060",
+              "address": "RUA ANA LUCIA, 1868, NOVO CACOAL, 76962144",
+              "hours": "seg–sex 06:30 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Ji-Paraná",
           "folder": "Ji-Paraná",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -12725,6 +14991,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-2495325",
+              "name": "UNIDADE BASICA DE SAUDE KM 5",
+              "category": "saude",
+              "city": "Ji-Paraná",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100122495325",
+              "phone": "(69) 34164094",
+              "address": "RUA DOS CRAVOS, 2526, SANTIAGO, 76901179",
+              "hours": "seg, ter, qua, qui 07:30 às 17:30 / sex 07:30 às 13:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -12820,10 +15101,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Porto Velho",
           "folder": "Porto Velho",
-          "serviceCount": 23,
-          "rawServiceCount": 23,
+          "serviceCount": 24,
+          "rawServiceCount": 24,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 23,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13173,6 +15454,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-6670709",
+              "name": "CENTRO DE SAUDE MANOEL AMORIM DE MATOS",
+              "category": "saude",
+              "city": "Porto Velho",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100206670709",
+              "phone": "69 39012805",
+              "address": "RUA ANGICO, 5030, COHAB FLORESTA, 76808092",
+              "hours": "dom, seg, ter, qua, qui, sex, sáb 07:00 às 23:59 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Rolim de Moura",
+          "folder": "Rolim de Moura",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2495171",
+              "name": "UBS CENTRO NORTE",
+              "category": "saude",
+              "city": "Rolim de Moura",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100282495171",
+              "phone": "6934421045",
+              "address": "AV SAO LUIZ, 4217, CENTRO NORTE, 76940000",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -13208,10 +15533,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Vilhena",
           "folder": "Vilhena",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13261,6 +15586,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2789418",
+              "name": "UNIDADE BASICA DE SAUDE INDUSTRIAL",
+              "category": "saude",
+              "city": "Vilhena",
+              "state": "Rondônia",
+              "uf": "RO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100302789418",
+              "phone": "(69) 3322 9321",
+              "address": "AV TIRADENTES, 118, PARQUE INDUSTRIAL TA, 76988006",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -13270,20 +15610,72 @@ window.RESEARCH_DESK_DATA={
       "uf": "RR",
       "state": "Roraima",
       "folder": "Roraima",
-      "serviceCount": 10,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 3,
-      "coverage": null,
+      "serviceCount": 16,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 7,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "Boa Vista",
+          "Rorainópolis",
+          "Alto Alegre",
+          "Pacaraima",
+          "Caracaraí",
+          "Cantá"
+        ],
+        "cnes": [
+          "2744473",
+          "4462246",
+          "2319969",
+          "6890784",
+          "0078484",
+          "7271603"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
+        {
+          "name": "Alto Alegre",
+          "folder": "Alto Alegre",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2319969",
+              "name": "CENTRO DE SAUDE ANA PEREIRA",
+              "category": "saude",
+              "city": "Alto Alegre",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400052319969",
+              "phone": "",
+              "address": "RUA JOAO 23, S/N, CENTRO, 69350000",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
         {
           "name": "Boa Vista",
           "folder": "Boa Vista",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13378,6 +15770,79 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2744473",
+              "name": "UNIDADE BASICA DE SAUDE BURITIS",
+              "category": "saude",
+              "city": "Boa Vista",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400102744473",
+              "phone": "(95)3625 7454",
+              "address": "RUA RAIMUNDO FIGUEIRAS, 661, BURITIS, 69309182",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Cantá",
+          "folder": "Cantá",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-7271603",
+              "name": "CENTRO DE SAUDE JOSE EUCIO RODRIGUES",
+              "category": "saude",
+              "city": "Cantá",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400177271603",
+              "phone": "",
+              "address": "RUA VINICIUS DE MORAES, 122, SANTA CECILIA, 69390000",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Caracaraí",
+          "folder": "Caracaraí",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-0078484",
+              "name": "UNIDADE BASICA DE SAUDE NILZA DA SILVA SOUZA",
+              "category": "saude",
+              "city": "Caracaraí",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400200078484",
+              "phone": "",
+              "address": "AV AMOR PERFEITO, S/N, SANTO ANTONIO, 69360000",
+              "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -13441,12 +15906,41 @@ window.RESEARCH_DESK_DATA={
           ]
         },
         {
-          "name": "Rorainópolis",
-          "folder": "Rorainópolis",
+          "name": "Pacaraima",
+          "folder": "Pacaraima",
           "serviceCount": 1,
           "rawServiceCount": 1,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-6890784",
+              "name": "UNIDADE BASICA DE SAUDE TELMARIO GOUVEA COELHO",
+              "category": "saude",
+              "city": "Pacaraima",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400456890784",
+              "phone": "",
+              "address": "RUA PIAUI, S/N, SUAPI, 69345000",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Rorainópolis",
+          "folder": "Rorainópolis",
+          "serviceCount": 2,
+          "rawServiceCount": 2,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13466,6 +15960,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-4462246",
+              "name": "UNIDADE BASICA DE SAUDE CHICO REIS",
+              "category": "saude",
+              "city": "Rorainópolis",
+              "state": "Roraima",
+              "uf": "RR",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400474462246",
+              "phone": "9532381247",
+              "address": "RUA NOVA VITORIA, 155, NOVA VITORIA, 69373000",
+              "hours": "dom, sáb 07:30 às 17:30 / seg–sex 07:30 às 23:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -13475,23 +15984,34 @@ window.RESEARCH_DESK_DATA={
       "uf": "SC",
       "state": "Santa Catarina",
       "folder": "Santa Catarina",
-      "serviceCount": 56,
-      "officialServiceCount": 26,
-      "targetOfficialServiceCount": 26,
+      "serviceCount": 61,
+      "officialServiceCount": 32,
+      "targetOfficialServiceCount": 32,
       "status": "reviewed",
-      "cityCount": 9,
+      "cityCount": 10,
       "coverage": {
+        "scope": "territorial-initial",
         "cities": [
-          "Araranguá",
-          "Balneário Camboriú",
-          "Blumenau",
           "Florianópolis",
-          "Itajaí"
+          "Joinville",
+          "Blumenau",
+          "Itajaí",
+          "São José",
+          "Chapecó"
         ],
-        "selection": "Cinco municipios usados na etapa revisada do Portal do Imigrante.",
-        "source": "",
-        "records": 26,
-        "verified": "2026-07-18"
+        "cnes": [
+          "6359981",
+          "2511371",
+          "2660741",
+          "2514133",
+          "2663589",
+          "2537664"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 32,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
@@ -13555,10 +16075,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Blumenau",
           "folder": "Blumenau",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13653,6 +16173,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Média",
               "verified": ""
+            },
+            {
+              "id": "cnes-2660741",
+              "name": "ESF AFONSO RABE",
+              "category": "saude",
+              "city": "Blumenau",
+              "state": "Santa Catarina",
+              "uf": "SC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4202402660741",
+              "phone": "(47) 3381-6821",
+              "address": "RUA LUIZ ELEODORO DA SILVA, 417, PONTA AGUDA, 89050501",
+              "hours": "seg–sex 07:00 às 12:00 / seg–sex 13:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Chapecó",
+          "folder": "Chapecó",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2537664",
+              "name": "CENTRO DE SAUDE DA FAMILIA SAIC",
+              "category": "saude",
+              "city": "Chapecó",
+              "state": "Santa Catarina",
+              "uf": "SC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4204202537664",
+              "phone": "(49)2049-9093",
+              "address": "RUA JOAO XXIII, 74, SAIC, 89801000",
+              "hours": "seg–sex 07:30 às 11:30 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -13662,8 +16226,8 @@ window.RESEARCH_DESK_DATA={
           "serviceCount": 16,
           "rawServiceCount": 16,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
-          "missingSourceCount": 16,
+          "officialServiceCount": 1,
+          "missingSourceCount": 15,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
@@ -13865,18 +16429,18 @@ window.RESEARCH_DESK_DATA={
             },
             {
               "id": "svc-00486-sc-florianopolis-ubs-centro",
-              "name": "UBS Centro",
+              "name": "CS CENTRO",
               "category": "saude",
               "city": "Florianópolis",
               "state": "Santa Catarina",
               "uf": "SC",
-              "sourceRegistered": false,
-              "sourceUrl": "",
-              "phone": "",
-              "address": "",
-              "hours": "Confirmar no canal oficial",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4205406359981",
+              "phone": "(48) 39520123",
+              "address": "RUA SANTOS DUMONT, 52, CENTRO, 88015200",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
               "priority": "Média",
-              "verified": ""
+              "verified": "19/12/2026"
             },
             {
               "id": "svc-00487-sc-florianopolis-upa-24h-canasvieiras",
@@ -13913,10 +16477,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Itajaí",
           "folder": "Itajaí",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -13966,16 +16530,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Média",
               "verified": ""
+            },
+            {
+              "id": "cnes-2514133",
+              "name": "UNIDADE BASICA DE SAUDE CENTRO VILA",
+              "category": "saude",
+              "city": "Itajaí",
+              "state": "Santa Catarina",
+              "uf": "SC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4208202514133",
+              "phone": "47 32495500",
+              "address": "RUA ALBERTO WERNER, 333, VILA OPERARIA, 88304053",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Joinville",
           "folder": "Joinville",
-          "serviceCount": 26,
-          "rawServiceCount": 26,
+          "serviceCount": 27,
+          "rawServiceCount": 27,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 26,
+          "officialServiceCount": 27,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14370,6 +16949,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Horario nao informado na fonte oficial",
               "priority": "Urgente",
               "verified": "18/07/2026"
+            },
+            {
+              "id": "cnes-2511371",
+              "name": "UBSF KM 4",
+              "category": "saude",
+              "city": "Joinville",
+              "state": "Santa Catarina",
+              "uf": "SC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4209102511371",
+              "phone": "(47) 34541073",
+              "address": "RUA JOAO GOMES DE OLIVEIRA, 01, KM 4, 89233020",
+              "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14405,10 +16999,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "São José",
           "folder": "São José",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14428,6 +17022,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Média",
               "verified": ""
+            },
+            {
+              "id": "cnes-2663589",
+              "name": "CENTRO DE SAUDE LUAR",
+              "category": "saude",
+              "city": "São José",
+              "state": "Santa Catarina",
+              "uf": "SC",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4216602663589",
+              "phone": "(48) 3258-0300",
+              "address": "ADUCI ARBUEIS DO NASCIMENTO, 34, SERRARIA, 88115190",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14466,20 +17075,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "SP",
       "state": "São Paulo",
       "folder": "São Paulo",
-      "serviceCount": 15,
-      "officialServiceCount": 0,
-      "targetOfficialServiceCount": 20,
-      "status": "pending",
-      "cityCount": 5,
-      "coverage": null,
+      "serviceCount": 21,
+      "officialServiceCount": 6,
+      "targetOfficialServiceCount": 6,
+      "status": "reviewed",
+      "cityCount": 8,
+      "coverage": {
+        "scope": "territorial-initial",
+        "cities": [
+          "São Paulo",
+          "Guarulhos",
+          "Campinas",
+          "São Bernardo do Campo",
+          "Santo André",
+          "Sorocaba"
+        ],
+        "cnes": [
+          "5975220",
+          "2090570",
+          "6032419",
+          "2045338",
+          "0008958",
+          "2055139"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 6,
+        "verified": "2026-12-19",
+        "partial": false
+      },
       "cities": [
         {
           "name": "Campinas",
           "folder": "Campinas",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14529,6 +17161,79 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-6032419",
+              "name": "CENTRO DE SAUDE OZIEL",
+              "category": "saude",
+              "city": "Campinas",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3509506032419",
+              "phone": "(19) 3228-0432",
+              "address": "RUA CABO RUBENS ZIMMERMANN, 9, PARQUE OZIEL, 13049003",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Guarulhos",
+          "folder": "Guarulhos",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2090570",
+              "name": "UBS BAMBI",
+              "category": "saude",
+              "city": "Guarulhos",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3518802090570",
+              "phone": "1122796689",
+              "address": "RUA HIBISCO, 179, PQ RESIDENCIAL BAMBI, 07159740",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Santo André",
+          "folder": "Santo André",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-0008958",
+              "name": "UBS CENTRO",
+              "category": "saude",
+              "city": "Santo André",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3547800008958",
+              "phone": "(11) 4422-9519",
+              "address": "RUA XAVIER DE TOLEDO, 517, CENTRO, 09010130",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14577,12 +17282,41 @@ window.RESEARCH_DESK_DATA={
           ]
         },
         {
+          "name": "São Bernardo do Campo",
+          "folder": "São Bernardo do Campo",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2045338",
+              "name": "UBS IPE",
+              "category": "saude",
+              "city": "São Bernardo do Campo",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3548702045338",
+              "phone": "(11) 4342-3199",
+              "address": "RUA LAGO DA MANGUEIRA, 329, DOS CASA, 09840620",
+              "hours": "seg–sex 07:00 às 22:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
           "name": "São Paulo",
           "folder": "São Paulo",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 8,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14707,16 +17441,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-5975220",
+              "name": "UBS SE",
+              "category": "saude",
+              "city": "São Paulo",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3550305975220",
+              "phone": "(011) 4210-6124",
+              "address": "RUA FREDERICO ALVARENGA, 259, SE, 01020030",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Sorocaba",
           "folder": "Sorocaba",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -14736,6 +17485,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2055139",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CERRADO SOROCABA",
+              "category": "saude",
+              "city": "Sorocaba",
+              "state": "São Paulo",
+              "uf": "SP",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3552202055139",
+              "phone": "(15) 3221-7445",
+              "address": "RUA VISCONDE DO RIO BRANCO, 885, VIL JARDINI, 18044000",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -14774,30 +17538,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "SE",
       "state": "Sergipe",
       "folder": "Sergipe",
-      "serviceCount": 50,
-      "officialServiceCount": 4,
-      "targetOfficialServiceCount": 20,
-      "status": "in-progress",
-      "cityCount": 11,
+      "serviceCount": 56,
+      "officialServiceCount": 10,
+      "targetOfficialServiceCount": 10,
+      "status": "reviewed",
+      "cityCount": 12,
       "coverage": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
           "Aracaju",
-          "Estância",
-          "Itabaiana"
+          "Nossa Senhora do Socorro",
+          "São Cristóvão",
+          "Itabaiana",
+          "Lagarto",
+          "Estância"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 4,
-        "verified": "2026-12-19"
+        "cnes": [
+          "0003344",
+          "2421747",
+          "6966721",
+          "2611880",
+          "2680122",
+          "6986080"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 10,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Aracaju",
           "folder": "Aracaju",
-          "serviceCount": 30,
-          "rawServiceCount": 30,
+          "serviceCount": 31,
+          "rawServiceCount": 31,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 28,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15252,6 +18029,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 13h e 13h às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-0003344",
+              "name": "US PORTO DANTAS",
+              "category": "saude",
+              "city": "Aracaju",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2800300003344",
+              "phone": "(79) 3179-2419",
+              "address": "RUA ANTONIO DOS SANTOS, 468, PORTO DANTAS, 49067020",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -15316,10 +18108,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Estância",
           "folder": "Estância",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15399,16 +18191,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 12h e 13h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-6986080",
+              "name": "USF DR RAIMUNDO GOOD LIMA",
+              "category": "saude",
+              "city": "Estância",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2802106986080",
+              "phone": "(79)35222771",
+              "address": "RUA JOSE VENANCIO CRUZ, 116, SAO JORGE, 49200000",
+              "hours": "seg–sex 07:00 às 12:00 / seg–sex 13:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Itabaiana",
           "folder": "Itabaiana",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 4,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15488,16 +18295,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 12h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2611880",
+              "name": "CENTRO DE SAUDE DR JOSE SOUTO DINIZ",
+              "category": "saude",
+              "city": "Itabaiana",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2802902611880",
+              "phone": "(79)3431 4287",
+              "address": "AV OTONIEL DOREA, 534, CENTRO, 49500139",
+              "hours": "dom, sáb 07:00 às 17:00 / seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Lagarto",
           "folder": "Lagarto",
-          "serviceCount": 3,
-          "rawServiceCount": 3,
+          "serviceCount": 4,
+          "rawServiceCount": 4,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 3,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15547,6 +18369,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-2680122",
+              "name": "CLINICA DE SAUDE DR DAVI MARCOS DE LIMA",
+              "category": "saude",
+              "city": "Lagarto",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2803502680122",
+              "phone": "(79)36319620",
+              "address": "AV FRANCISCO ANTONIO DE FIGUEIREDO, 1052, SAO JOSE, 49404140",
+              "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -15611,10 +18448,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Nossa Senhora do Socorro",
           "folder": "Nossa Senhora do Socorro",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15634,6 +18471,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": ""
+            },
+            {
+              "id": "cnes-2421747",
+              "name": "US MUCIANO CABRAL",
+              "category": "saude",
+              "city": "Nossa Senhora do Socorro",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2804802421747",
+              "phone": "(79) 32534221",
+              "address": "AVENIDA PRINCIPAL, S/N, GUAJARA, 49163035",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -15694,6 +18546,35 @@ window.RESEARCH_DESK_DATA={
               "verified": ""
             }
           ]
+        },
+        {
+          "name": "São Cristóvão",
+          "folder": "São Cristóvão",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-6966721",
+              "name": "UBS SINVAL JOSE DE OLIVEIRA",
+              "category": "saude",
+              "city": "São Cristóvão",
+              "state": "Sergipe",
+              "uf": "SE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2806706966721",
+              "phone": "(079) 3261-4372",
+              "address": "RUA J LAURO ROCHA, 47, COLINA, 49100315",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
         }
       ]
     },
@@ -15701,29 +18582,43 @@ window.RESEARCH_DESK_DATA={
       "uf": "TO",
       "state": "Tocantins",
       "folder": "Tocantins",
-      "serviceCount": 16,
-      "officialServiceCount": 3,
-      "targetOfficialServiceCount": 20,
-      "status": "in-progress",
-      "cityCount": 5,
+      "serviceCount": 22,
+      "officialServiceCount": 9,
+      "targetOfficialServiceCount": 9,
+      "status": "reviewed",
+      "cityCount": 8,
       "coverage": {
-        "partial": true,
+        "scope": "territorial-initial",
         "cities": [
+          "Palmas",
           "Araguaína",
-          "Palmas"
+          "Gurupi",
+          "Porto Nacional",
+          "Paraíso do Tocantins",
+          "Colinas do Tocantins"
         ],
-        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 3,
-        "verified": "2026-12-19"
+        "cnes": [
+          "9140301",
+          "2467844",
+          "2546418",
+          "9901752",
+          "2469073",
+          "2649314"
+        ],
+        "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "records": 9,
+        "verified": "2026-12-19",
+        "partial": false
       },
       "cities": [
         {
           "name": "Araguaína",
           "folder": "Araguaína",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15758,16 +18653,60 @@ window.RESEARCH_DESK_DATA={
               "hours": "10h às 18h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "cnes-2467844",
+              "name": "UBS PALMEIRA DO NORTE",
+              "category": "saude",
+              "city": "Araguaína",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1702102467844",
+              "phone": "(63)3411 7102",
+              "address": "RUA DAS CAMELIAS, 1055, RODOVIARIO, 77818680",
+              "hours": "seg–sex 07:30 às 17:30 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Colinas do Tocantins",
+          "folder": "Colinas do Tocantins",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2649314",
+              "name": "UNIDADE DE SAUDE DA FAMILIA CENTRO E SOL NASCENTE COLINAS",
+              "category": "saude",
+              "city": "Colinas do Tocantins",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1705502649314",
+              "phone": "(63)34767011",
+              "address": "RUA GOIAS, 870, SOL NASCENTE, 77760000",
+              "hours": "seg–sex 07:00 às 11:00 / seg–sex 13:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Gurupi",
           "folder": "Gurupi",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -15787,6 +18726,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "cnes-2546418",
+              "name": "UNIDADE DE SAUDE VILA IRIS",
+              "category": "saude",
+              "city": "Gurupi",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1709502546418",
+              "phone": "(63) 3315-0112",
+              "address": "RUA 48, 266, PARQUE RES NOVA FRON, 77415330",
+              "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -15896,10 +18850,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Palmas",
           "folder": "Palmas",
-          "serviceCount": 8,
-          "rawServiceCount": 8,
+          "serviceCount": 9,
+          "rawServiceCount": 9,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -16024,6 +18978,79 @@ window.RESEARCH_DESK_DATA={
               "hours": "10h às 18h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "cnes-9140301",
+              "name": "UNIDADE DE SAUDE DA FAMILIA ARNO 44",
+              "category": "saude",
+              "city": "Palmas",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1721009140301",
+              "phone": "63 32127958",
+              "address": "ARNO 44 AL 14 APM 08, S/N, CENTRO, 77002021",
+              "hours": "seg–sex 07:00 às 23:59 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Paraíso do Tocantins",
+          "folder": "Paraíso do Tocantins",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-2469073",
+              "name": "UNIDADE BASICA DE SAUDE ARACI AIRES PARENTE PARAISO",
+              "category": "saude",
+              "city": "Paraíso do Tocantins",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1716102469073",
+              "phone": "(63)3602 2994",
+              "address": "RUA SANTOS DUMONT, 209, OESTE, 77545162",
+              "hours": "seg–sex 06:00 às 18:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Porto Nacional",
+          "folder": "Porto Nacional",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "cnes-9901752",
+              "name": "UBS JARDIM DO PORTO",
+              "category": "saude",
+              "city": "Porto Nacional",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1718209901752",
+              "phone": "",
+              "address": "RODOVIA TO 080, S/N, JARDIM DO PORTO, 77515172",
+              "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+              "priority": "Média",
+              "verified": "19/12/2026"
             }
           ]
         }

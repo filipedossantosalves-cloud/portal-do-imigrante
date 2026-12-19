@@ -26,8 +26,41 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "cnes-7612699",
+      "name": "E S F VILAR",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Macaíba",
+      "cnes": "7612699",
+      "address": "RUA VALERIO MESQUITA, 1, VILAR, 59285336",
+      "map": "",
+      "phone": "8432716547",
+      "phoneLabel": "8432716547 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 15:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2407107612699",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2407104",
+        "population": 87634,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ],
-  "serviceCount": 1,
-  "officialServiceCount": 1
+  "serviceCount": 2,
+  "officialServiceCount": 2
 }

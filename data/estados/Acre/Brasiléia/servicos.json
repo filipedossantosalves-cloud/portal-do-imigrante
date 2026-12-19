@@ -2,8 +2,8 @@
   "uf": "AC",
   "state": "Acre",
   "city": "Brasiléia",
-  "serviceCount": 3,
-  "officialServiceCount": 0,
+  "serviceCount": 4,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00002-ac-brasileia-cras-brasileia",
@@ -79,6 +79,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-3042553",
+      "name": "ESF JOSE MARIA DE SOUZA SANTOS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AC",
+      "state": "Acre",
+      "city": "Brasiléia",
+      "cnes": "3042553",
+      "address": "AV GENY ASSIS, 501, CENTRO, 69932000",
+      "map": "",
+      "phone": "06835463041",
+      "phoneLabel": "06835463041 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 12:00 / seg–sex 14:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200103042553",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1200104",
+        "population": 28198,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

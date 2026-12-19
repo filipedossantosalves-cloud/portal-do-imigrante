@@ -2,40 +2,68 @@
   "uf": "PB",
   "state": "Paraíba",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 5,
-  "serviceCount": 13,
-  "officialServiceCount": 6,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "João Pessoa",
+      "Campina Grande",
+      "Santa Rita",
+      "Patos",
+      "Bayeux",
+      "Cabedelo"
+    ],
+    "cnes": [
+      "3280268",
+      "5053188",
+      "2343312",
+      "3456404",
+      "2356902",
+      "2356724"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 12,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 6,
+  "serviceCount": 19,
+  "officialServiceCount": 12,
   "cities": [
+    {
+      "name": "Bayeux",
+      "folder": "Bayeux",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Cabedelo",
       "folder": "Cabedelo",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     },
     {
       "name": "Campina Grande",
       "folder": "Campina Grande",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     },
     {
       "name": "João Pessoa",
       "folder": "João Pessoa",
-      "serviceCount": 8,
-      "officialServiceCount": 2
+      "serviceCount": 9,
+      "officialServiceCount": 3
     },
     {
       "name": "Patos",
       "folder": "Patos",
-      "serviceCount": 2,
-      "officialServiceCount": 1
+      "serviceCount": 3,
+      "officialServiceCount": 2
     },
     {
       "name": "Santa Rita",
       "folder": "Santa Rita",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     }
   ],
   "updated": "2026-12-19"

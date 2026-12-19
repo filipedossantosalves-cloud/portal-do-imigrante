@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Juazeiro do Norte",
-  "serviceCount": 8,
-  "officialServiceCount": 7,
+  "serviceCount": 9,
+  "officialServiceCount": 8,
   "services": [
     {
       "id": "ce-curated-juazeiro-centro-pop",
@@ -203,6 +203,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-4011473",
+      "name": "UBS TIMBAUBA",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Juazeiro do Norte",
+      "cnes": "4011473",
+      "address": "RUA ASSIS SOBREIRA, 169, TIMBAUBA, 63010000",
+      "map": "",
+      "phone": "88 35722179",
+      "phoneLabel": "88 35722179 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 19:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307304011473",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2307304",
+        "population": 307928,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

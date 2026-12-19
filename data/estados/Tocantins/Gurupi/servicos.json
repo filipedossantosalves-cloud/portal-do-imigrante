@@ -2,8 +2,8 @@
   "uf": "TO",
   "state": "Tocantins",
   "city": "Gurupi",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00142-to-gurupi-hospital-regional-de-gurupi",
@@ -29,6 +29,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2546418",
+      "name": "UNIDADE DE SAUDE VILA IRIS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "TO",
+      "state": "Tocantins",
+      "city": "Gurupi",
+      "cnes": "2546418",
+      "address": "RUA 48, 266, PARQUE RES NOVA FRON, 77415330",
+      "map": "",
+      "phone": "(63) 3315-0112",
+      "phoneLabel": "(63) 3315-0112 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1709502546418",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1709500",
+        "population": 90818,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

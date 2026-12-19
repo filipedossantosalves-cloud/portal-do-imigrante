@@ -2,16 +2,50 @@
   "uf": "SP",
   "state": "São Paulo",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 5,
-  "serviceCount": 15,
-  "officialServiceCount": 0,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "São Paulo",
+      "Guarulhos",
+      "Campinas",
+      "São Bernardo do Campo",
+      "Santo André",
+      "Sorocaba"
+    ],
+    "cnes": [
+      "5975220",
+      "2090570",
+      "6032419",
+      "2045338",
+      "0008958",
+      "2055139"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 6,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 8,
+  "serviceCount": 21,
+  "officialServiceCount": 6,
   "cities": [
     {
       "name": "Campinas",
       "folder": "Campinas",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Guarulhos",
+      "folder": "Guarulhos",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Santo André",
+      "folder": "Santo André",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Santos",
@@ -20,16 +54,22 @@
       "officialServiceCount": 0
     },
     {
+      "name": "São Bernardo do Campo",
+      "folder": "São Bernardo do Campo",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "São Paulo",
       "folder": "São Paulo",
-      "serviceCount": 8,
-      "officialServiceCount": 0
+      "serviceCount": 9,
+      "officialServiceCount": 1
     },
     {
       "name": "Sorocaba",
       "folder": "Sorocaba",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Taubaté",
@@ -37,5 +77,6 @@
       "serviceCount": 1,
       "officialServiceCount": 0
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

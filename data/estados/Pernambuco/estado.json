@@ -3,27 +3,37 @@
   "state": "Pernambuco",
   "coverageKey": "pernambuco",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Recife",
       "Jaboatão dos Guararapes",
       "Petrolina",
       "Caruaru",
+      "Paulista",
       "Olinda"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 30,
-    "verified": "2026-06-28"
+    "cnes": [
+      "0022322",
+      "5273021",
+      "2429667",
+      "2345862",
+      "2349272",
+      "5367999"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 36,
+    "verified": "2026-12-19"
   },
   "cityCount": 7,
-  "serviceCount": 38,
-  "officialServiceCount": 30,
+  "serviceCount": 44,
+  "officialServiceCount": 36,
   "cities": [
     {
       "name": "Caruaru",
       "folder": "Caruaru",
-      "serviceCount": 6,
-      "officialServiceCount": 5
+      "serviceCount": 7,
+      "officialServiceCount": 6
     },
     {
       "name": "Jaboatão",
@@ -34,32 +44,32 @@
     {
       "name": "Jaboatão dos Guararapes",
       "folder": "Jaboatão dos Guararapes",
-      "serviceCount": 5,
-      "officialServiceCount": 5
-    },
-    {
-      "name": "Olinda",
-      "folder": "Olinda",
       "serviceCount": 6,
       "officialServiceCount": 6
     },
     {
+      "name": "Olinda",
+      "folder": "Olinda",
+      "serviceCount": 7,
+      "officialServiceCount": 7
+    },
+    {
       "name": "Paulista",
       "folder": "Paulista",
-      "serviceCount": 2,
-      "officialServiceCount": 2
+      "serviceCount": 3,
+      "officialServiceCount": 3
     },
     {
       "name": "Petrolina",
       "folder": "Petrolina",
-      "serviceCount": 5,
-      "officialServiceCount": 5
+      "serviceCount": 6,
+      "officialServiceCount": 6
     },
     {
       "name": "Recife",
       "folder": "Recife",
-      "serviceCount": 13,
-      "officialServiceCount": 7
+      "serviceCount": 14,
+      "officialServiceCount": 8
     }
   ],
   "updated": "2026-12-19"

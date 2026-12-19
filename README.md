@@ -10,17 +10,17 @@ Projeto independente criado por **Filipe dos Santos Alves** para a **OpenAI Buil
 
 ## Até onde vai a cobertura
 
-Em 19/12/2026, a base pública reunia **878 registros**, dos quais **395 tinham fonte oficial registrada**. As fichas representam referências de serviço. A contagem não mede pessoas atendidas, vagas ou unidades abertas neste momento.
+Em 19/12/2026, a base pública reunia **1.039 registros**, dos quais **557 tinham fonte oficial registrada**. As fichas representam referências de serviço. A contagem não mede pessoas atendidas, vagas ou unidades abertas neste momento.
 
 | Indicador | Total |
 | --- | ---: |
-| Registros modulares antes da consolidação | 889 |
+| Registros modulares antes da consolidação | 1.050 |
 | Registros antigos substituídos na consolidação | 11 |
-| Fichas vinculadas a uma UF | 850 |
+| Fichas vinculadas a uma UF | 1.011 |
 | Fichas históricas sem UF | 28 |
-| UFs com revisão inicial concluída | 16 de 27 |
+| UFs com revisão territorial inicial | 27 de 27 |
 
-A cobertura por cidade é parcial. Uma ficha confirmada por si só não conclui a revisão estadual. Nas 483 referências sem fonte oficial registrada, o portal omite telefone, endereço, mapa e horário operacional. Confira a fonte antes de sair. [Ver dados e metodologia](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/data/).
+A [revisão territorial inicial](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/data/#territorios) identificou uma referência de atenção básica em cada um de 156 municípios e seis regiões administrativas do DF. A cobertura por cidade é parcial. Uma ficha confirmada por si só não conclui a revisão estadual. Nas 482 referências sem fonte oficial registrada, o portal omite telefone, endereço, mapa e horário operacional. Confira a fonte antes de sair. [Ver dados e metodologia](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/data/).
 
 ## Como colaborar
 

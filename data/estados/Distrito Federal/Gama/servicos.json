@@ -2,8 +2,8 @@
   "uf": "DF",
   "state": "Distrito Federal",
   "city": "Gama",
-  "serviceCount": 2,
-  "officialServiceCount": 1,
+  "serviceCount": 3,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00304-df-gama-upa-gama",
@@ -56,6 +56,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Na emergência, abra a ficha. A clínica médica faz classificação de risco. A disponibilidade de especialidades pode variar."
+    },
+    {
+      "id": "cnes-0010863",
+      "name": "UBS 5 GAMA",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "DF",
+      "state": "Distrito Federal",
+      "city": "Gama",
+      "cnes": "0010863",
+      "address": "QUADRA 38 AREA ESPECIAL LESTE SC, 38, GAMA, 72405380",
+      "map": "",
+      "phone": "61 3449-7383",
+      "phoneLabel": "61 3449-7383 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010863",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5300108",
+        "population": 133948,
+        "source": "https://pdad.ipe.df.gov.br/files/reports/gama_LwMBTtb.pdf#page=15",
+        "type": "RA"
+      }
     }
   ]
 }

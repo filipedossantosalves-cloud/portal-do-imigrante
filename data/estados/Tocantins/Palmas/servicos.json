@@ -2,8 +2,8 @@
   "uf": "TO",
   "state": "Tocantins",
   "city": "Palmas",
-  "serviceCount": 8,
-  "officialServiceCount": 2,
+  "serviceCount": 9,
+  "officialServiceCount": 3,
   "services": [
     {
       "id": "svc-00148-to-palmas-cras-407-norte",
@@ -202,6 +202,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme dia e agendamento com o NRE ou com a central migracao.srto@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "cnes-9140301",
+      "name": "UNIDADE DE SAUDE DA FAMILIA ARNO 44",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "TO",
+      "state": "Tocantins",
+      "city": "Palmas",
+      "cnes": "9140301",
+      "address": "ARNO 44 AL 14 APM 08, S/N, CENTRO, 77002021",
+      "map": "",
+      "phone": "63 32127958",
+      "phoneLabel": "63 32127958 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 23:59 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1721009140301",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1721000",
+        "population": 333154,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

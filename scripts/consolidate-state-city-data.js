@@ -138,7 +138,7 @@ function uniqueOrdered(values) {
 }
 
 function collectOfficialCoverage(baseCoverage, services, stateInfoByName, verifiedDate) {
-  const coverage = { ...baseCoverage };
+  const coverage = Object.fromEntries(Object.entries(baseCoverage).filter(([, v]) => v.scope !== "territorial-initial"));
   const officialByState = new Map();
 
   for (const service of services) {
@@ -160,6 +160,16 @@ function collectOfficialCoverage(baseCoverage, services, stateInfoByName, verifi
     const stateInfo = stateInfoByName.get(stateName) || {};
     const stateMeta = stateInfo.stateMeta || {};
     const key = stateMeta.coverageKey || toCoverageKey(stateName);
+    const plan = stateMeta.coverage;
+    if (plan?.scope === "territorial-initial") {
+      const units = services.filter(s => s.state === stateName && s.territory && s.sourceRegistered);
+      const cities = plan.cities.filter((city, i) => units.some(s =>
+        normalizeKey(s.city) === normalizeKey(city) && s.cnes === plan.cnes[i] &&
+        s.address && s.hours && s.verified && s.sourceUrl.endsWith(s.territory.ibge.slice(0, 6) + s.cnes)
+      ));
+      coverage[key] = { ...plan, cities, partial: cities.length !== 6, records: item.records };
+      continue;
+    }
     const existing = coverage[key] || {};
     // An isolated verified facility does not complete a state review.
     if (!coverage[key] || existing.partial) {
@@ -287,7 +297,7 @@ for (const service of portal.services) {
   }
 }
 
-const reviewedCoverage = Object.values(coverage).filter((item) => !item.partial);
+const reviewedCoverage = Object.values(coverage).filter((item) => item.scope === "territorial-initial" && !item.partial);
 const reviewedUnits = reviewedCoverage.length;
 const officialRecords = portal.services.filter((service) => service.sourceRegistered).length;
 const declaredOfficialRecords = Object.values(coverage).reduce(
@@ -296,7 +306,7 @@ const declaredOfficialRecords = Object.values(coverage).reduce(
 );
 
 for (const [key, item] of Object.entries(coverage)) {
-  if (!Array.isArray(item.cities) || (item.partial ? !item.cities.length : item.cities.length !== 5)) {
+  if (!Array.isArray(item.cities) || (item.partial ? !item.cities.length : item.cities.length !== (item.scope === "territorial-initial" ? 6 : 5))) {
     errors.push(`${key}: quantidade de cidades incompatível com a cobertura`);
   }
 }
@@ -315,14 +325,11 @@ if (errors.length) {
 portal.meta.updated = consolidated;
 portal.meta.consolidated = consolidated;
 portal.meta.coverageSummary = {
+  scope: "territorial-initial",
   reviewedUnits,
   pendingUnits: totalUnits - reviewedUnits,
   totalUnits,
-  reviewedCities: unique(
-    reviewedCoverage.flatMap((item) =>
-      item.cities.map((city) => city.toLocaleLowerCase("pt-BR")),
-    ),
-  ),
+  reviewedCities: reviewedCoverage.reduce((n, item) => n + item.cities.length, 0),
   officialRecords,
 };
 

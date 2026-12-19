@@ -2,10 +2,32 @@
   "uf": "RO",
   "state": "Rondônia",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 8,
-  "serviceCount": 44,
-  "officialServiceCount": 0,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Porto Velho",
+      "Ji-Paraná",
+      "Vilhena",
+      "Ariquemes",
+      "Cacoal",
+      "Rolim de Moura"
+    ],
+    "cnes": [
+      "6670709",
+      "2495325",
+      "2789418",
+      "2494191",
+      "2496518",
+      "2495171"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 6,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 9,
+  "serviceCount": 50,
+  "officialServiceCount": 6,
   "cities": [
     {
       "name": "Alta Floresta",
@@ -16,20 +38,20 @@
     {
       "name": "Ariquemes",
       "folder": "Ariquemes",
-      "serviceCount": 4,
-      "officialServiceCount": 0
+      "serviceCount": 5,
+      "officialServiceCount": 1
     },
     {
       "name": "Cacoal",
       "folder": "Cacoal",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Ji-Paraná",
       "folder": "Ji-Paraná",
-      "serviceCount": 6,
-      "officialServiceCount": 0
+      "serviceCount": 7,
+      "officialServiceCount": 1
     },
     {
       "name": "Não informado",
@@ -40,8 +62,14 @@
     {
       "name": "Porto Velho",
       "folder": "Porto Velho",
-      "serviceCount": 23,
-      "officialServiceCount": 0
+      "serviceCount": 24,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Rolim de Moura",
+      "folder": "Rolim de Moura",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "São Francisco do Guaporé",
@@ -52,8 +80,9 @@
     {
       "name": "Vilhena",
       "folder": "Vilhena",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

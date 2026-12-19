@@ -2,8 +2,8 @@
   "uf": "MS",
   "state": "Mato Grosso do Sul",
   "city": "Corumbá",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ms-curated-corumba-casa-trabalhador",
@@ -102,6 +102,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 02/07/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-3043770",
+      "name": "UNIDADE BASICA DE SAUDE JOAO FERNANDES",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "MS",
+      "state": "Mato Grosso do Sul",
+      "city": "Corumbá",
+      "cnes": "3043770",
+      "address": "RUA MARECHAL FLORIANO, 141, AEROPORTO, 79333120",
+      "map": "",
+      "phone": "67-3232 0376",
+      "phoneLabel": "67-3232 0376 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5003203043770",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5003207",
+        "population": 96334,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

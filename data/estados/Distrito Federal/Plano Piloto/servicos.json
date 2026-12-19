@@ -2,8 +2,8 @@
   "uf": "DF",
   "state": "Distrito Federal",
   "city": "Plano Piloto",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "df-curated-plano-piloto-agencia-trabalhador",
@@ -104,6 +104,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 29/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-0010723",
+      "name": "UBS 2 ASA NORTE",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "DF",
+      "state": "Distrito Federal",
+      "city": "Plano Piloto",
+      "cnes": "0010723",
+      "address": "EQN 114 115, 01, ASA NORTE, 70764400",
+      "map": "",
+      "phone": "6134494830",
+      "phoneLabel": "6134494830 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5300100010723",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5300108",
+        "population": 207996,
+        "source": "https://pdad.ipe.df.gov.br/files/reports/plano_piloto_eobnOtj.pdf#page=16",
+        "type": "RA"
+      }
     }
   ]
 }

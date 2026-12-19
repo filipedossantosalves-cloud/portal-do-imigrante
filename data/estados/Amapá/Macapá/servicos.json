@@ -2,8 +2,8 @@
   "uf": "AP",
   "state": "Amapá",
   "city": "Macapá",
-  "serviceCount": 11,
-  "officialServiceCount": 4,
+  "serviceCount": 12,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ap-curated-macapa-cram",
@@ -287,6 +287,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-0454826",
+      "name": "PMM U B S BR 210",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AP",
+      "state": "Amapá",
+      "city": "Macapá",
+      "cnes": "0454826",
+      "address": "RODOVIA BR 210, 4521, AMAZONAS, 68909788",
+      "map": "",
+      "phone": "96991300877",
+      "phoneLabel": "96991300877 (cadastro CNES)",
+      "hours": "seg, ter, qua, qui, sex, sáb 08:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600300454826",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1600303",
+        "population": 491987,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

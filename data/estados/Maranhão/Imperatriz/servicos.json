@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "Imperatriz",
-  "serviceCount": 6,
-  "officialServiceCount": 6,
+  "serviceCount": 7,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "ma-curated-imperatriz-cras-bacuri",
@@ -155,6 +155,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir. O diretório informa telefone com DDD 98."
+    },
+    {
+      "id": "cnes-3508722",
+      "name": "UNIDADE DE SAUDE DA FAMILIA REDENCAO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "Imperatriz",
+      "cnes": "3508722",
+      "address": "RUA SALVIO DINO, 691, VILA REDENCAO II, 65910355",
+      "map": "",
+      "phone": "(99)35249876",
+      "phoneLabel": "(99)35249876 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2105303508722",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2105302",
+        "population": 286383,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

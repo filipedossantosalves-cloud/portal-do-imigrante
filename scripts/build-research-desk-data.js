@@ -128,7 +128,7 @@ for (const state of index.states.filter((item) => item.uf)) {
   const officialServiceCount = cities.reduce((total, city) => total + city.officialServiceCount, 0);
   const targetOfficialServiceCount = Number((!coverage?.partial && coverage?.records) || 20);
   const status =
-    !coverage?.partial && officialServiceCount >= targetOfficialServiceCount
+    coverage?.scope === "territorial-initial" && !coverage.partial && coverage.cities.length === 6
       ? "reviewed"
       : officialServiceCount > 0
         ? "in-progress"
@@ -151,6 +151,7 @@ for (const state of index.states.filter((item) => item.uf)) {
 const pendingStates = states.filter((state) => state.status !== "reviewed");
 const payload = {
   generatedAt: new Date().toISOString(),
+  territorialSummary: portalMeta.coverageSummary,
   totals: {
     states: states.length,
     cities: states.reduce((total, state) => total + state.cities.length, 0),

@@ -2,8 +2,8 @@
   "uf": "RO",
   "state": "Rondônia",
   "city": "Porto Velho",
-  "serviceCount": 23,
-  "officialServiceCount": 0,
+  "serviceCount": 24,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00104-ro-porto-velho-albergue-municipal",
@@ -586,6 +586,39 @@
         "Endereço a confirmar"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-6670709",
+      "name": "CENTRO DE SAUDE MANOEL AMORIM DE MATOS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "RO",
+      "state": "Rondônia",
+      "city": "Porto Velho",
+      "cnes": "6670709",
+      "address": "RUA ANGICO, 5030, COHAB FLORESTA, 76808092",
+      "map": "",
+      "phone": "69 39012805",
+      "phoneLabel": "69 39012805 (cadastro CNES)",
+      "hours": "dom, seg, ter, qua, qui, sex, sáb 07:00 às 23:59 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100206670709",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1100205",
+        "population": 520379,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

@@ -3,51 +3,68 @@
   "state": "Mato Grosso",
   "coverageKey": "matoGrosso",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Cuiabá",
       "Várzea Grande",
       "Rondonópolis",
       "Sinop",
-      "Sorriso"
+      "Sorriso",
+      "Tangará da Serra"
     ],
-    "selection": "Cinco municípios mais populosos de Mato Grosso segundo as Estimativas da População 2025 do IBGE/SIDRA",
-    "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 20,
-    "verified": "2026-07-02"
+    "cnes": [
+      "2470985",
+      "4626435",
+      "2767252",
+      "3491005",
+      "3513890",
+      "7781997"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
-  "cityCount": 5,
-  "serviceCount": 37,
-  "officialServiceCount": 20,
+  "cityCount": 6,
+  "serviceCount": 43,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Cuiabá",
       "folder": "Cuiabá",
-      "serviceCount": 13,
-      "officialServiceCount": 4
+      "serviceCount": 14,
+      "officialServiceCount": 5
     },
     {
       "name": "Rondonópolis",
       "folder": "Rondonópolis",
-      "serviceCount": 6,
-      "officialServiceCount": 4
+      "serviceCount": 7,
+      "officialServiceCount": 5
     },
     {
       "name": "Sinop",
       "folder": "Sinop",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Sorriso",
       "folder": "Sorriso",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
+    },
+    {
+      "name": "Tangará da Serra",
+      "folder": "Tangará da Serra",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Várzea Grande",
       "folder": "Várzea Grande",
-      "serviceCount": 8,
-      "officialServiceCount": 4
+      "serviceCount": 9,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

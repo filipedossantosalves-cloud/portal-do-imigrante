@@ -2,8 +2,8 @@
   "uf": "AC",
   "state": "Acre",
   "city": "Sena Madureira",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ac-curated-sena-madureira-caps",
@@ -125,6 +125,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2000873",
+      "name": "UNIDADE BASICA DE SAUDE EDSON SALES",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AC",
+      "state": "Acre",
+      "city": "Sena Madureira",
+      "cnes": "2000873",
+      "address": "RUA WALTER WILTON MAIA, 596, CRISTO LIBERTADOR, 69940000",
+      "map": "",
+      "phone": "68999615406",
+      "phoneLabel": "68999615406 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1200502000873",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1200500",
+        "population": 44170,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

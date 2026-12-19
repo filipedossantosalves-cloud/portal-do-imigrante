@@ -2,8 +2,8 @@
   "uf": "AP",
   "state": "Amapá",
   "city": "Santana",
-  "serviceCount": 5,
-  "officialServiceCount": 4,
+  "serviceCount": 6,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ap-curated-santana-camuf",
@@ -136,6 +136,39 @@
         "Horário a confirmar"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2020831",
+      "name": "PM STN UBS TRES IRMAOS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AP",
+      "state": "Amapá",
+      "city": "Santana",
+      "cnes": "2020831",
+      "address": "CANAL DO RIO VILA NOVA, 01, VILA NOVA, 68926000",
+      "map": "",
+      "phone": "96991759778",
+      "phoneLabel": "96991759778 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 14:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1600602020831",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1600600",
+        "population": 119224,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

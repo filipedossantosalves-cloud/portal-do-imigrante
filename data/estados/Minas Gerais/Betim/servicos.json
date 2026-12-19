@@ -2,8 +2,8 @@
   "uf": "MG",
   "state": "Minas Gerais",
   "city": "Betim",
-  "serviceCount": 7,
-  "officialServiceCount": 6,
+  "serviceCount": 8,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "mg-betim-centro-pop",
@@ -177,6 +177,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2125900",
+      "name": "UBS MARIMBA",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "MG",
+      "state": "Minas Gerais",
+      "city": "Betim",
+      "cnes": "2125900",
+      "address": "RODOVIA MG 060, 3188, MARIMBA, 32623245",
+      "map": "",
+      "phone": "(31)3596-2899",
+      "phoneLabel": "(31)3596-2899 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3106702125900",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3106705",
+        "population": 433902,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ],
   "updated": "2026-07-18"

@@ -2,34 +2,68 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 4,
-  "serviceCount": 15,
-  "officialServiceCount": 8,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Natal",
+      "Mossoró",
+      "Parnamirim",
+      "São Gonçalo do Amarante",
+      "Macaíba",
+      "Ceará-Mirim"
+    ],
+    "cnes": [
+      "7958021",
+      "0915211",
+      "2416778",
+      "9147012",
+      "7612699",
+      "2410567"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 14,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 6,
+  "serviceCount": 21,
+  "officialServiceCount": 14,
   "cities": [
+    {
+      "name": "Ceará-Mirim",
+      "folder": "Ceará-Mirim",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Macaíba",
       "folder": "Macaíba",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     },
     {
       "name": "Mossoró",
       "folder": "Mossoró",
-      "serviceCount": 5,
-      "officialServiceCount": 3
+      "serviceCount": 6,
+      "officialServiceCount": 4
     },
     {
       "name": "Natal",
       "folder": "Natal",
-      "serviceCount": 8,
-      "officialServiceCount": 3
+      "serviceCount": 9,
+      "officialServiceCount": 4
+    },
+    {
+      "name": "Parnamirim",
+      "folder": "Parnamirim",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "São Gonçalo do Amarante",
       "folder": "São Gonçalo do Amarante",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     }
   ],
   "updated": "2026-12-19"

@@ -1,0 +1,42 @@
+{
+  "uf": "RJ",
+  "state": "Rio de Janeiro",
+  "city": "São Gonçalo",
+  "services": [
+    {
+      "id": "cnes-2291614",
+      "name": "USF ANA NERY",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "RJ",
+      "state": "Rio de Janeiro",
+      "city": "São Gonçalo",
+      "cnes": "2291614",
+      "address": "RUA SILVIO VALLET, 18, GRADIM, 24430660",
+      "map": "",
+      "phone": "(21)26159571",
+      "phoneLabel": "(21)26159571 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 18:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3304902291614",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3304904",
+        "population": 959977,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

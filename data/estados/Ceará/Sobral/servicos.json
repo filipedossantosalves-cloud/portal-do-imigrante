@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Sobral",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ce-curated-sobral-centro-pop",
@@ -130,6 +130,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. protocolo.sob.ce@pf.gov.br"
+    },
+    {
+      "id": "cnes-2424282",
+      "name": "CSF JORDAO",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Sobral",
+      "cnes": "2424282",
+      "address": "AVENIDA ONOFRE GOMES OLIVEIRA, 06, JORDAO, 62016100",
+      "map": "",
+      "phone": "(88) 3615 3069",
+      "phoneLabel": "(88) 3615 3069 (cadastro CNES)",
+      "hours": "dom, sáb 07:00 às 07:00 / seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2312902424282",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2312908",
+        "population": 217690,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

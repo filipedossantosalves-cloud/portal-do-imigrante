@@ -3,21 +3,31 @@
   "state": "Acre",
   "coverageKey": "acre",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Rio Branco",
       "Cruzeiro do Sul",
       "Tarauacá",
       "Sena Madureira",
-      "Feijó"
+      "Feijó",
+      "Brasiléia"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 12,
-    "verified": "2026-06-28"
+    "cnes": [
+      "2003031",
+      "4665627",
+      "3900975",
+      "2000873",
+      "3544915",
+      "3042553"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 18,
+    "verified": "2026-12-19"
   },
   "cityCount": 10,
-  "serviceCount": 33,
-  "officialServiceCount": 12,
+  "serviceCount": 39,
+  "officialServiceCount": 18,
   "cities": [
     {
       "name": "Acrelândia",
@@ -28,20 +38,20 @@
     {
       "name": "Brasiléia",
       "folder": "Brasiléia",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
     },
     {
       "name": "CRUZEIRO DO SUL",
       "folder": "Cruzeiro do Sul",
-      "serviceCount": 3,
-      "officialServiceCount": 0
+      "serviceCount": 4,
+      "officialServiceCount": 1
     },
     {
       "name": "Feijó",
       "folder": "Feijó",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Não informado",
@@ -58,14 +68,14 @@
     {
       "name": "RIO BRANCO",
       "folder": "Rio Branco",
-      "serviceCount": 8,
-      "officialServiceCount": 0
+      "serviceCount": 9,
+      "officialServiceCount": 1
     },
     {
       "name": "Sena Madureira",
       "folder": "Sena Madureira",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Senador Guiomard",
@@ -76,9 +86,9 @@
     {
       "name": "Tarauacá",
       "folder": "Tarauacá",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     }
   ],
-  "updated": "2026-07-18"
+  "updated": "2026-12-19"
 }

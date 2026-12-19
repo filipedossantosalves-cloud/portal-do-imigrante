@@ -2,8 +2,8 @@
   "uf": "SP",
   "state": "São Paulo",
   "city": "São Paulo",
-  "serviceCount": 8,
-  "officialServiceCount": 0,
+  "serviceCount": 9,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00405-sp-sao-paulo-cras-centro",
@@ -204,6 +204,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-5975220",
+      "name": "UBS SE",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "SP",
+      "state": "São Paulo",
+      "city": "São Paulo",
+      "cnes": "5975220",
+      "address": "RUA FREDERICO ALVARENGA, 259, SE, 01020030",
+      "map": "",
+      "phone": "(011) 4210-6124",
+      "phoneLabel": "(011) 4210-6124 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3550305975220",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3550308",
+        "population": 11911337,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

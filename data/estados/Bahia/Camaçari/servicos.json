@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Camaçari",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ba-curated-camacari-cram-yolanda-pires",
@@ -109,6 +109,39 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-2647001",
+      "name": "USF DO FICAM II",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Camaçari",
+      "cnes": "2647001",
+      "address": "RUA PETROPOLIS, 12, FICAM II, 42803584",
+      "map": "",
+      "phone": "7136220363",
+      "phoneLabel": "7136220363 (cadastro CNES)",
+      "hours": "seg–sex 07:30 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2905702647001",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2905701",
+        "population": 323676,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

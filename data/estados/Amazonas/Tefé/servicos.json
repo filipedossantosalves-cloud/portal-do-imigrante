@@ -2,8 +2,8 @@
   "uf": "AM",
   "state": "Amazonas",
   "city": "Tefé",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "am-curated-tefe-defensoria",
@@ -102,6 +102,39 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "cnes-3581748",
+      "name": "CENTRO DE SAUDE DE SAO MIGUEL",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "AM",
+      "state": "Amazonas",
+      "city": "Tefé",
+      "cnes": "3581748",
+      "address": "RUA OLAVO BILAC, S/N, CENTRO, 69550005",
+      "map": "",
+      "phone": "(97)33436285",
+      "phoneLabel": "(97)33436285 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 21:00 / sáb 07:00 às 12:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1304203581748",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1304203",
+        "population": 81046,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

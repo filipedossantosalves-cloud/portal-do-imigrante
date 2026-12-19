@@ -2,8 +2,8 @@
   "uf": "AL",
   "state": "Alagoas",
   "city": "Maceió",
-  "serviceCount": 13,
-  "officialServiceCount": 7,
+  "serviceCount": 14,
+  "officialServiceCount": 8,
   "services": [
     {
       "id": "al-curated-maceio-centro-pop-jaragua",
@@ -324,6 +324,39 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Agende previamente pelo site da PF. Confirme o local de atendimento do NRE na superintendência. delemig.drex.sral@pf.gov.br"
+    },
+    {
+      "id": "cnes-2009714",
+      "name": "PSF PESCARIA 8 DS",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "AL",
+      "state": "Alagoas",
+      "city": "Maceió",
+      "cnes": "2009714",
+      "address": "RUA IRENE CAVALCANTE DA SILVA, 13, PESCARIA, 57039640",
+      "map": "",
+      "phone": "(82)3312 5568",
+      "phoneLabel": "(82)3312 5568 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 16:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2704302009714",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2704302",
+        "population": 995134,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

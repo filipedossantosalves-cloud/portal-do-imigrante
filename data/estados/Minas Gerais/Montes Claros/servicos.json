@@ -1,0 +1,42 @@
+{
+  "uf": "MG",
+  "state": "Minas Gerais",
+  "city": "Montes Claros",
+  "services": [
+    {
+      "id": "cnes-7780621",
+      "name": "UNIDADE DE SAUDE DA FAMILIA CORAL",
+      "category": "saude",
+      "region": "Sudeste",
+      "uf": "MG",
+      "state": "Minas Gerais",
+      "city": "Montes Claros",
+      "cnes": "7780621",
+      "address": "RUA GUARANI, 377, MELO, 39401508",
+      "map": "",
+      "phone": "3822114510",
+      "phoneLabel": "3822114510 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=3143307780621",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "3143302",
+        "population": 440700,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

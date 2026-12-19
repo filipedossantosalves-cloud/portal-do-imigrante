@@ -2,8 +2,8 @@
   "uf": "MT",
   "state": "Mato Grosso",
   "city": "Cuiabá",
-  "serviceCount": 13,
-  "officialServiceCount": 4,
+  "serviceCount": 14,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "svc-00328-mt-cuiaba-cras-getulio-vargas",
@@ -330,6 +330,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2470985",
+      "name": "USF AREAO",
+      "category": "saude",
+      "region": "Centro-Oeste",
+      "uf": "MT",
+      "state": "Mato Grosso",
+      "city": "Cuiabá",
+      "cnes": "2470985",
+      "address": "AV DESEMBARGADOR ANTONIO QUIRINO DE ARAUJO, 00001, AREAO, 78010000",
+      "map": "",
+      "phone": "(65) 3617-1760",
+      "phoneLabel": "(65) 3617-1760 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=5103402470985",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "5103403",
+        "population": 698917,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

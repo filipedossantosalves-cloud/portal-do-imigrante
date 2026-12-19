@@ -1,0 +1,42 @@
+{
+  "uf": "TO",
+  "state": "Tocantins",
+  "city": "Porto Nacional",
+  "services": [
+    {
+      "id": "cnes-9901752",
+      "name": "UBS JARDIM DO PORTO",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "TO",
+      "state": "Tocantins",
+      "city": "Porto Nacional",
+      "cnes": "9901752",
+      "address": "RODOVIA TO 080, S/N, JARDIM DO PORTO, 77515172",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1718209901752",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1718204",
+        "population": 70507,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

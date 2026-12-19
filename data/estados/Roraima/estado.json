@@ -2,16 +2,56 @@
   "uf": "RR",
   "state": "Roraima",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 3,
-  "serviceCount": 10,
-  "officialServiceCount": 0,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Boa Vista",
+      "Rorainópolis",
+      "Alto Alegre",
+      "Pacaraima",
+      "Caracaraí",
+      "Cantá"
+    ],
+    "cnes": [
+      "2744473",
+      "4462246",
+      "2319969",
+      "6890784",
+      "0078484",
+      "7271603"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 6,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 7,
+  "serviceCount": 16,
+  "officialServiceCount": 6,
   "cities": [
+    {
+      "name": "Alto Alegre",
+      "folder": "Alto Alegre",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Boa Vista",
       "folder": "Boa Vista",
-      "serviceCount": 6,
-      "officialServiceCount": 0
+      "serviceCount": 7,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Cantá",
+      "folder": "Cantá",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Caracaraí",
+      "folder": "Caracaraí",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Não informado",
@@ -20,10 +60,17 @@
       "officialServiceCount": 0
     },
     {
+      "name": "Pacaraima",
+      "folder": "Pacaraima",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "Rorainópolis",
       "folder": "Rorainópolis",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

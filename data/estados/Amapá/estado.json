@@ -3,39 +3,49 @@
   "state": "Amapá",
   "coverageKey": "amapa",
   "coverage": {
+    "scope": "territorial-initial",
     "cities": [
       "Macapá",
       "Santana",
       "Laranjal do Jari",
       "Oiapoque",
-      "Mazagão"
+      "Mazagão",
+      "Porto Grande"
     ],
-    "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
-    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 20,
-    "verified": "2026-06-28"
+    "cnes": [
+      "0454826",
+      "2020831",
+      "2020157",
+      "5312604",
+      "6057594",
+      "3039897"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 26,
+    "verified": "2026-12-19"
   },
-  "cityCount": 6,
-  "serviceCount": 34,
-  "officialServiceCount": 20,
+  "cityCount": 7,
+  "serviceCount": 40,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Laranjal do Jari",
       "folder": "Laranjal do Jari",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Macapá",
       "folder": "Macapá",
-      "serviceCount": 11,
-      "officialServiceCount": 4
+      "serviceCount": 12,
+      "officialServiceCount": 5
     },
     {
       "name": "Mazagão",
       "folder": "Mazagão",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Não informado",
@@ -46,14 +56,21 @@
     {
       "name": "Oiapoque",
       "folder": "Oiapoque",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
+    },
+    {
+      "name": "Porto Grande",
+      "folder": "Porto Grande",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Santana",
       "folder": "Santana",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }

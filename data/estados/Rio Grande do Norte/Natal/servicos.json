@@ -2,8 +2,8 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "city": "Natal",
-  "serviceCount": 8,
-  "officialServiceCount": 3,
+  "serviceCount": 9,
+  "officialServiceCount": 4,
   "services": [
     {
       "id": "svc-00206-rn-natal-cras-alecrim",
@@ -203,6 +203,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    },
+    {
+      "id": "cnes-7958021",
+      "name": "UBS QUINTAS",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Natal",
+      "cnes": "7958021",
+      "address": "RUA DOS PAIATIS, 3, QUINTAS, 59035150",
+      "map": "",
+      "phone": "8432328320",
+      "phoneLabel": "8432328320 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2408107958021",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2408102",
+        "population": 783196,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

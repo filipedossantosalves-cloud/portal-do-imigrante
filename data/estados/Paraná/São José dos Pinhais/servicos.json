@@ -1,0 +1,42 @@
+{
+  "uf": "PR",
+  "state": "Paraná",
+  "city": "São José dos Pinhais",
+  "services": [
+    {
+      "id": "cnes-0018864",
+      "name": "UNIDADE DE SAUDE IPE",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "PR",
+      "state": "Paraná",
+      "city": "São José dos Pinhais",
+      "cnes": "0018864",
+      "address": "RUA LAERTE FENELON, 1001, JARDIM IPE, 83055050",
+      "map": "",
+      "phone": "(41) 3385 - 2112",
+      "phoneLabel": "(41) 3385 - 2112 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4125500018864",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4125506",
+        "population": 353874,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

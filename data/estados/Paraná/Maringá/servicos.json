@@ -2,8 +2,8 @@
   "uf": "PR",
   "state": "Paraná",
   "city": "Maringá",
-  "serviceCount": 11,
-  "officialServiceCount": 0,
+  "serviceCount": 12,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00451-pr-maringa-abrigo-municipal",
@@ -279,6 +279,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2586282",
+      "name": "UNIDADE BASICA DE SAUDE TUIUTI",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "PR",
+      "state": "Paraná",
+      "city": "Maringá",
+      "cnes": "2586282",
+      "address": "RUA CARACAS, 1980, VILA MORANGUEIRA, 87043310",
+      "map": "",
+      "phone": "(44) 3127-4400",
+      "phoneLabel": "(44) 3127-4400 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4115202586282",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4115200",
+        "population": 432635,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

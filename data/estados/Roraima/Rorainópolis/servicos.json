@@ -2,8 +2,8 @@
   "uf": "RR",
   "state": "Roraima",
   "city": "Rorainópolis",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00140-rr-rorainopolis-hospital-regional-de-rorainopolis",
@@ -29,6 +29,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-4462246",
+      "name": "UNIDADE BASICA DE SAUDE CHICO REIS",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "RR",
+      "state": "Roraima",
+      "city": "Rorainópolis",
+      "cnes": "4462246",
+      "address": "RUA NOVA VITORIA, 155, NOVA VITORIA, 69373000",
+      "map": "",
+      "phone": "9532381247",
+      "phoneLabel": "9532381247 (cadastro CNES)",
+      "hours": "dom, sáb 07:30 às 17:30 / seg–sex 07:30 às 23:30 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1400474462246",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1400472",
+        "population": 38840,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

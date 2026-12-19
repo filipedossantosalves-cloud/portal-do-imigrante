@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Maracanaú",
-  "serviceCount": 6,
-  "officialServiceCount": 5,
+  "serviceCount": 7,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ce-curated-maracanau-centro-pop",
@@ -156,6 +156,39 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "cnes-3773043",
+      "name": "USF PARCEIROS DO BEM",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Maracanaú",
+      "cnes": "3773043",
+      "address": "RUA NOVO AMANHECER, 630, CIDADE NOVA, 61930470",
+      "map": "",
+      "phone": "(85)3392-8598",
+      "phoneLabel": "(85)3392-8598 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 16:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=2307653773043",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "2307650",
+        "population": 253442,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

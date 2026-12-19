@@ -2,8 +2,8 @@
   "uf": "RO",
   "state": "Rondônia",
   "city": "Ariquemes",
-  "serviceCount": 4,
-  "officialServiceCount": 0,
+  "serviceCount": 5,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00088-ro-ariquemes-cras-ariquemes",
@@ -104,6 +104,39 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "cnes-2494191",
+      "name": "UNIDADE BASICA DE SAUDE DO SETOR 09",
+      "category": "saude",
+      "region": "Norte",
+      "uf": "RO",
+      "state": "Rondônia",
+      "city": "Ariquemes",
+      "cnes": "2494191",
+      "address": "RUA PARANAVAI, 4726, SETOR 9, 76876336",
+      "map": "",
+      "phone": "(69)35363102",
+      "phoneLabel": "(69)35363102 (cadastro CNES)",
+      "hours": "seg–sex 07:00 às 19:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=1100022494191",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "1100023",
+        "population": 109731,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

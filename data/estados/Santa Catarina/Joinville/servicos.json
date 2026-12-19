@@ -3,8 +3,8 @@
   "uf": "SC",
   "city": "Joinville",
   "updated": "2026-07-18",
-  "serviceCount": 26,
-  "officialServiceCount": 26,
+  "serviceCount": 27,
+  "officialServiceCount": 27,
   "services": [
     {
       "id": "sc-joinville-rede-atendimento-migrante",
@@ -687,6 +687,39 @@
         "Horario nao informado na fonte oficial"
       ],
       "notice": "Por seguranca, o endereco e sigiloso. Busque orientacao pela rede oficial antes de deslocamento."
+    },
+    {
+      "id": "cnes-2511371",
+      "name": "UBSF KM 4",
+      "category": "saude",
+      "region": "Sul",
+      "uf": "SC",
+      "state": "Santa Catarina",
+      "city": "Joinville",
+      "cnes": "2511371",
+      "address": "RUA JOAO GOMES DE OLIVEIRA, 01, KM 4, 89233020",
+      "map": "",
+      "phone": "(47) 34541073",
+      "phoneLabel": "(47) 34541073 (cadastro CNES)",
+      "hours": "seg–sex 08:00 às 17:00 (cadastro CNES)",
+      "source": "Ministério da Saúde · CNES",
+      "sourceUrl": "https://cnes2.datasus.gov.br/Mod_Conjunto.asp?VCo_Unidade=4209102511371",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Média",
+      "reasons": [
+        "Confirme a equipe do seu território e a agenda"
+      ],
+      "notice": "Atenção básica. Horário de cadastro. Confirme a recepção, os documentos e o agendamento antes de ir.",
+      "territory": {
+        "ibge": "4209102",
+        "population": 673980,
+        "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+        "type": "município"
+      }
     }
   ]
 }

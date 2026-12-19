@@ -2,28 +2,56 @@
   "uf": "PA",
   "state": "Pará",
   "coverageKey": null,
-  "coverage": null,
-  "cityCount": 6,
-  "serviceCount": 15,
-  "officialServiceCount": 0,
+  "coverage": {
+    "scope": "territorial-initial",
+    "cities": [
+      "Belém",
+      "Ananindeua",
+      "Santarém",
+      "Parauapebas",
+      "Marabá",
+      "Castanhal"
+    ],
+    "cnes": [
+      "5609739",
+      "2328593",
+      "3983285",
+      "7067186",
+      "2614898",
+      "3329593"
+    ],
+    "selection": "Capital e cinco maiores municípios fora da capital, IBGE 2026, revisão de outubro",
+    "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.xlsx",
+    "records": 6,
+    "verified": "2026-12-19"
+  },
+  "cityCount": 8,
+  "serviceCount": 21,
+  "officialServiceCount": 6,
   "cities": [
     {
       "name": "Ananindeua",
       "folder": "Ananindeua",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Belém",
       "folder": "Belém",
-      "serviceCount": 6,
-      "officialServiceCount": 0
+      "serviceCount": 7,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Castanhal",
+      "folder": "Castanhal",
+      "serviceCount": 1,
+      "officialServiceCount": 1
     },
     {
       "name": "Marabá",
       "folder": "Marabá",
-      "serviceCount": 1,
-      "officialServiceCount": 0
+      "serviceCount": 2,
+      "officialServiceCount": 1
     },
     {
       "name": "Não informado",
@@ -38,10 +66,17 @@
       "officialServiceCount": 0
     },
     {
+      "name": "Parauapebas",
+      "folder": "Parauapebas",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
       "name": "Santarém",
       "folder": "Santarém",
-      "serviceCount": 2,
-      "officialServiceCount": 0
+      "serviceCount": 3,
+      "officialServiceCount": 1
     }
-  ]
+  ],
+  "updated": "2026-12-19"
 }
