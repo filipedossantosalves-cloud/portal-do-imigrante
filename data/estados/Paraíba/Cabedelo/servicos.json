@@ -1,0 +1,33 @@
+{
+  "uf": "PB",
+  "state": "Paraíba",
+  "city": "Cabedelo",
+  "services": [
+    {
+      "id": "wb-7c935bc2da7be37f572a",
+      "name": "Receita Federal — IRF Cabedelo",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "Cabedelo",
+      "address": "Rua Presidente João Pessoa, nº 65, Centro",
+      "map": "",
+      "phone": "(83) 3228-3435",
+      "phoneLabel": "(83) 3228-3435",
+      "hours": "08h às 13h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04027",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

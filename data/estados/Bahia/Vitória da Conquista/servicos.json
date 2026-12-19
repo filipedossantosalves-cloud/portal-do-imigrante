@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Vitória da Conquista",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ba-curated-vitoria-crav-albertina",
@@ -133,6 +133,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. Consulte o posto por telefone."
+    },
+    {
+      "id": "wb-efdb07150cf191e06622",
+      "name": "Receita Federal — CAC Vitória da Conquista",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Vitória da Conquista",
+      "address": "Praça Virgilio Ferraz, nº 32, Centro",
+      "map": "",
+      "phone": "(77) 2102-9701",
+      "phoneLabel": "(77) 2102-9701",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05008",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

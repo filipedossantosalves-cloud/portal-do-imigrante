@@ -2,8 +2,8 @@
   "uf": "PB",
   "state": "Paraíba",
   "city": "João Pessoa",
-  "serviceCount": 7,
-  "officialServiceCount": 1,
+  "serviceCount": 8,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00182-pb-joao-pessoa-cras-joao-pessoa",
@@ -178,6 +178,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Intermediação gratuita presencial. Leve RG ou CNH, CPF, carteira de trabalho física ou digital, comprovante de residência recente, currículo e número do PIS, Pasep ou NIT. Confirme a aceitação de documentos migratórios."
+    },
+    {
+      "id": "wb-ea51bd4700fcf3e70912",
+      "name": "Receita Federal — CAC João Pessoa",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "João Pessoa",
+      "address": "Avenida Epitácio Pessoa, nº 1705, Térreo, dos Estados",
+      "map": "",
+      "phone": "(83) 3216-4526",
+      "phoneLabel": "(83) 3216-4526",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04008",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

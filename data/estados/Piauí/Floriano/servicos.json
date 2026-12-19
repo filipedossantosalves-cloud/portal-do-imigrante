@@ -1,0 +1,33 @@
+{
+  "uf": "PI",
+  "state": "Piauí",
+  "city": "Floriano",
+  "services": [
+    {
+      "id": "wb-893fbb40d41bbd38b661",
+      "name": "Receita Federal — ARF Floriano",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Floriano",
+      "address": "Rua Fernando Drumod, S/N, Centro",
+      "map": "",
+      "phone": "(89) 98107-1099",
+      "phoneLabel": "(89) 98107-1099",
+      "hours": "07h30 às 11h30",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03048",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

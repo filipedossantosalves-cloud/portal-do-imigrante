@@ -1,42 +1,104 @@
 window.RESEARCH_DESK_DATA={
-  "generatedAt": "2026-12-19T03:09:52.653Z",
+  "generatedAt": "2026-12-19T03:13:54.170Z",
   "totals": {
     "states": 27,
-    "cities": 166,
-    "services": 825,
-    "rawWorkspaceServices": 836,
+    "cities": 170,
+    "services": 850,
+    "rawWorkspaceServices": 861,
     "supersededLegacyRecords": 11,
-    "officialServices": 370,
+    "officialServices": 395,
     "pendingStates": 11,
-    "publicServices": 853,
+    "publicServices": 878,
     "unassignedPublicServices": 28
   },
   "recommendedNext": {
     "uf": "PB",
     "state": "Paraíba",
     "folder": "Paraíba",
-    "serviceCount": 8,
-    "officialServiceCount": 1,
+    "serviceCount": 13,
+    "officialServiceCount": 6,
     "targetOfficialServiceCount": 20,
     "status": "in-progress",
-    "cityCount": 2,
+    "cityCount": 5,
     "coverage": {
       "partial": true,
       "cities": [
-        "João Pessoa"
+        "Cabedelo",
+        "Campina Grande",
+        "João Pessoa",
+        "Patos",
+        "Santa Rita"
       ],
       "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-      "records": 1,
+      "records": 6,
       "verified": "2026-12-19"
     },
     "cities": [
       {
-        "name": "João Pessoa",
-        "folder": "João Pessoa",
-        "serviceCount": 7,
-        "rawServiceCount": 7,
+        "name": "Cabedelo",
+        "folder": "Cabedelo",
+        "serviceCount": 1,
+        "rawServiceCount": 1,
         "supersededLegacyCount": 0,
         "officialServiceCount": 1,
+        "missingSourceCount": 0,
+        "hasResearchPacket": false,
+        "draftServiceCount": 0,
+        "draftOfficialServiceCount": 0,
+        "services": [
+          {
+            "id": "wb-7c935bc2da7be37f572a",
+            "name": "Receita Federal — IRF Cabedelo",
+            "category": "outros",
+            "city": "Cabedelo",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04027",
+            "phone": "(83) 3228-3435",
+            "address": "Rua Presidente João Pessoa, nº 65, Centro",
+            "hours": "08h às 13h",
+            "priority": "Alta",
+            "verified": "19/12/2026"
+          }
+        ]
+      },
+      {
+        "name": "Campina Grande",
+        "folder": "Campina Grande",
+        "serviceCount": 1,
+        "rawServiceCount": 1,
+        "supersededLegacyCount": 0,
+        "officialServiceCount": 1,
+        "missingSourceCount": 0,
+        "hasResearchPacket": false,
+        "draftServiceCount": 0,
+        "draftOfficialServiceCount": 0,
+        "services": [
+          {
+            "id": "wb-c7a7ed5730cb71404528",
+            "name": "Receita Federal — ARF Campina Grande",
+            "category": "outros",
+            "city": "Campina Grande",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04058",
+            "phone": "(83) 2102-2500",
+            "address": "Avenida Janúncio Ferreira, nº 680, Centro",
+            "hours": "08h às 12h",
+            "priority": "Alta",
+            "verified": "19/12/2026"
+          }
+        ]
+      },
+      {
+        "name": "João Pessoa",
+        "folder": "João Pessoa",
+        "serviceCount": 8,
+        "rawServiceCount": 8,
+        "supersededLegacyCount": 0,
+        "officialServiceCount": 2,
         "missingSourceCount": 6,
         "hasResearchPacket": false,
         "draftServiceCount": 0,
@@ -146,16 +208,31 @@ window.RESEARCH_DESK_DATA={
             "hours": "Segunda a sexta, 8h às 14h",
             "priority": "Alta",
             "verified": "18/12/2026"
+          },
+          {
+            "id": "wb-ea51bd4700fcf3e70912",
+            "name": "Receita Federal — CAC João Pessoa",
+            "category": "outros",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04008",
+            "phone": "(83) 3216-4526",
+            "address": "Avenida Epitácio Pessoa, nº 1705, Térreo, dos Estados",
+            "hours": "08h às 12h",
+            "priority": "Alta",
+            "verified": "19/12/2026"
           }
         ]
       },
       {
         "name": "Patos",
         "folder": "Patos",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
+        "serviceCount": 2,
+        "rawServiceCount": 2,
         "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
+        "officialServiceCount": 1,
         "missingSourceCount": 1,
         "hasResearchPacket": false,
         "draftServiceCount": 0,
@@ -175,6 +252,50 @@ window.RESEARCH_DESK_DATA={
             "hours": "Confirmar no canal oficial",
             "priority": "Urgente",
             "verified": ""
+          },
+          {
+            "id": "wb-68a1ffde5490835b8d5f",
+            "name": "Receita Federal — ARF Patos",
+            "category": "outros",
+            "city": "Patos",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04060",
+            "phone": "(83) 3421-2281",
+            "address": "Rua Peregrino Filho, nº 565, Brasília",
+            "hours": "08h às 12h",
+            "priority": "Alta",
+            "verified": "19/12/2026"
+          }
+        ]
+      },
+      {
+        "name": "Santa Rita",
+        "folder": "Santa Rita",
+        "serviceCount": 1,
+        "rawServiceCount": 1,
+        "supersededLegacyCount": 0,
+        "officialServiceCount": 1,
+        "missingSourceCount": 0,
+        "hasResearchPacket": false,
+        "draftServiceCount": 0,
+        "draftOfficialServiceCount": 0,
+        "services": [
+          {
+            "id": "wb-8b41b0a9a1c1b0ed9391",
+            "name": "Receita Federal — ARF Santa Rita",
+            "category": "outros",
+            "city": "Santa Rita",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04026",
+            "phone": "(83) 3229-1779",
+            "address": "Avenida Virgínio Veloso Borges, nº 252, Alto do Eucalípto",
+            "hours": "08h às 12h",
+            "priority": "Alta",
+            "verified": "19/12/2026"
           }
         ]
       }
@@ -2657,9 +2778,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "BA",
       "state": "Bahia",
       "folder": "Bahia",
-      "serviceCount": 29,
-      "officialServiceCount": 24,
-      "targetOfficialServiceCount": 24,
+      "serviceCount": 33,
+      "officialServiceCount": 28,
+      "targetOfficialServiceCount": 28,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -2672,7 +2793,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 24,
+        "records": 28,
         "verified": "2026-06-28"
       },
       "cities": [
@@ -2753,10 +2874,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Feira de Santana",
           "folder": "Feira de Santana",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2821,16 +2942,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, das 7h às 13h",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-ca7558ea3be26d326068",
+              "name": "Receita Federal — CAC Feira de Santana",
+              "category": "outros",
+              "city": "Feira de Santana",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05007",
+              "phone": "(75) 2102-8805",
+              "address": "Avenida Getúlio Vargas, nº 195, Térreo, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juazeiro",
           "folder": "Juazeiro",
-          "serviceCount": 6,
-          "rawServiceCount": 7,
+          "serviceCount": 7,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -2925,16 +3061,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "8h às 12h e 14h às 17h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-51b6a4568128dd922388",
+              "name": "Receita Federal — ARF Juazeiro",
+              "category": "outros",
+              "city": "Juazeiro",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05020",
+              "phone": "(74) 3611-7255",
+              "address": "Praça da Bandeira, nº 48, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Salvador",
           "folder": "Salvador",
-          "serviceCount": 10,
-          "rawServiceCount": 11,
+          "serviceCount": 11,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3089,16 +3240,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, dias úteis, 9h às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-19e15f5577e9a1273fa3",
+              "name": "Receita Federal — CAC Salvador",
+              "category": "outros",
+              "city": "Salvador",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05001",
+              "phone": "",
+              "address": "Avenida Luis Viana Filho, nº 3329, Térreo, Paralela",
+              "hours": "07h às 15h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Vitória da Conquista",
           "folder": "Vitória da Conquista",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3178,6 +3344,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, dias úteis, 9h às 12h e 13h às 18h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-efdb07150cf191e06622",
+              "name": "Receita Federal — CAC Vitória da Conquista",
+              "category": "outros",
+              "city": "Vitória da Conquista",
+              "state": "Bahia",
+              "uf": "BA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05008",
+              "phone": "(77) 2102-9701",
+              "address": "Praça Virgilio Ferraz, nº 32, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -3187,9 +3368,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "CE",
       "state": "Ceará",
       "folder": "Ceará",
-      "serviceCount": 32,
-      "officialServiceCount": 25,
-      "targetOfficialServiceCount": 25,
+      "serviceCount": 35,
+      "officialServiceCount": 28,
+      "targetOfficialServiceCount": 28,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -3202,17 +3383,17 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 25,
+        "records": 28,
         "verified": "2026-06-29"
       },
       "cities": [
         {
           "name": "Caucaia",
           "folder": "Caucaia",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3277,16 +3458,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "29/06/2026"
+            },
+            {
+              "id": "wb-a7d887940edf6393fc7d",
+              "name": "Receita Federal — ARF Caucaia",
+              "category": "outros",
+              "city": "Caucaia",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03041",
+              "phone": "(85) 98141-5900",
+              "address": "Rua Jose Emídio da Rocha, nº 39, Grilo",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Fortaleza",
           "folder": "Fortaleza",
-          "serviceCount": 11,
-          "rawServiceCount": 11,
+          "serviceCount": 12,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3456,16 +3652,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 7h às 14h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-c0dfcc4be043883898ce",
+              "name": "Receita Federal — CAC Fortaleza",
+              "category": "outros",
+              "city": "Fortaleza",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03010",
+              "phone": "(85) 3878-3200",
+              "address": "Rua Barão de Aracati, nº 909, 1ª Sobreloja, Aldeota",
+              "hours": "07h30 às 11h30 e 11h30 às 15h30",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Juazeiro do Norte",
           "folder": "Juazeiro do Norte",
-          "serviceCount": 6,
-          "rawServiceCount": 7,
+          "serviceCount": 7,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -3558,6 +3769,21 @@ window.RESEARCH_DESK_DATA={
               "phone": "(88) 3311-3211",
               "address": "Av. Castelo Branco, 400, CEP 63050-480",
               "hours": "Segunda a sexta, 8h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-00347f4ab14c5b390c31",
+              "name": "Receita Federal — CAC Juazeiro do Norte",
+              "category": "outros",
+              "city": "Juazeiro do Norte",
+              "state": "Ceará",
+              "uf": "CE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03001",
+              "phone": "(88) 98183-4094",
+              "address": "Rua José Andrade de Lavor, nº 2001, Santa Tereza",
+              "hours": "07h às 15h",
               "priority": "Alta",
               "verified": "19/12/2026"
             }
@@ -6303,9 +6529,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "MA",
       "state": "Maranhão",
       "folder": "Maranhão",
-      "serviceCount": 33,
-      "officialServiceCount": 27,
-      "targetOfficialServiceCount": 27,
+      "serviceCount": 36,
+      "officialServiceCount": 30,
+      "targetOfficialServiceCount": 30,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -6318,17 +6544,17 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 27,
+        "records": 30,
         "verified": "2026-06-30"
       },
       "cities": [
         {
           "name": "Caxias",
           "folder": "Caxias",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6408,16 +6634,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Retirada em dias úteis de segunda a sexta, 8h às 11h e 14h às 16h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-e66c949f9aad05c25eb2",
+              "name": "Receita Federal — ARF Caxias",
+              "category": "outros",
+              "city": "Caxias",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03008",
+              "phone": "(99) 3521-3892",
+              "address": "Rua Aarão Reis, nº 809, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Imperatriz",
           "folder": "Imperatriz",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 5,
+          "officialServiceCount": 6,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6497,6 +6738,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas, todos os dias",
               "priority": "Urgente",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-7c82d9053ad5226f93d0",
+              "name": "Receita Federal — ARF Imperatriz",
+              "category": "outros",
+              "city": "Imperatriz",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03053",
+              "phone": "(98) 3218-7017",
+              "address": "RUA RUI BARBOSA, nº 302, Centro",
+              "hours": "08h às 12h e 12h às 15h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -6577,10 +6833,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "São Luís",
           "folder": "São Luís",
-          "serviceCount": 15,
-          "rawServiceCount": 15,
+          "serviceCount": 16,
+          "rawServiceCount": 16,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 9,
+          "officialServiceCount": 10,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6810,6 +7066,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "9h às 17h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-02fd5744c2b8bdad1e05",
+              "name": "Receita Federal — CAC São Luís",
+              "category": "outros",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03009",
+              "phone": "(98) 3218-7117",
+              "address": "Rua Osvaldo Cruz, nº 1618, Canto Fabril",
+              "hours": "07h30 às 13h30 e 13h30 às 15h30",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -9059,28 +9330,90 @@ window.RESEARCH_DESK_DATA={
       "uf": "PB",
       "state": "Paraíba",
       "folder": "Paraíba",
-      "serviceCount": 8,
-      "officialServiceCount": 1,
+      "serviceCount": 13,
+      "officialServiceCount": 6,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
-      "cityCount": 2,
+      "cityCount": 5,
       "coverage": {
         "partial": true,
         "cities": [
-          "João Pessoa"
+          "Cabedelo",
+          "Campina Grande",
+          "João Pessoa",
+          "Patos",
+          "Santa Rita"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 1,
+        "records": 6,
         "verified": "2026-12-19"
       },
       "cities": [
         {
-          "name": "João Pessoa",
-          "folder": "João Pessoa",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "name": "Cabedelo",
+          "folder": "Cabedelo",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-7c935bc2da7be37f572a",
+              "name": "Receita Federal — IRF Cabedelo",
+              "category": "outros",
+              "city": "Cabedelo",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04027",
+              "phone": "(83) 3228-3435",
+              "address": "Rua Presidente João Pessoa, nº 65, Centro",
+              "hours": "08h às 13h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Campina Grande",
+          "folder": "Campina Grande",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-c7a7ed5730cb71404528",
+              "name": "Receita Federal — ARF Campina Grande",
+              "category": "outros",
+              "city": "Campina Grande",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04058",
+              "phone": "(83) 2102-2500",
+              "address": "Avenida Janúncio Ferreira, nº 680, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "João Pessoa",
+          "folder": "João Pessoa",
+          "serviceCount": 8,
+          "rawServiceCount": 8,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9190,16 +9523,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 14h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-ea51bd4700fcf3e70912",
+              "name": "Receita Federal — CAC João Pessoa",
+              "category": "outros",
+              "city": "João Pessoa",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04008",
+              "phone": "(83) 3216-4526",
+              "address": "Avenida Epitácio Pessoa, nº 1705, Térreo, dos Estados",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Patos",
           "folder": "Patos",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -9219,6 +9567,50 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-68a1ffde5490835b8d5f",
+              "name": "Receita Federal — ARF Patos",
+              "category": "outros",
+              "city": "Patos",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04060",
+              "phone": "(83) 3421-2281",
+              "address": "Rua Peregrino Filho, nº 565, Brasília",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Santa Rita",
+          "folder": "Santa Rita",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-8b41b0a9a1c1b0ed9391",
+              "name": "Receita Federal — ARF Santa Rita",
+              "category": "outros",
+              "city": "Santa Rita",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04026",
+              "phone": "(83) 3229-1779",
+              "address": "Avenida Virgínio Veloso Borges, nº 252, Alto do Eucalípto",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -10146,9 +10538,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "PE",
       "state": "Pernambuco",
       "folder": "Pernambuco",
-      "serviceCount": 32,
-      "officialServiceCount": 25,
-      "targetOfficialServiceCount": 25,
+      "serviceCount": 37,
+      "officialServiceCount": 30,
+      "targetOfficialServiceCount": 30,
       "status": "reviewed",
       "cityCount": 7,
       "coverage": {
@@ -10161,17 +10553,17 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 25,
+        "records": 30,
         "verified": "2026-06-28"
       },
       "cities": [
         {
           "name": "Caruaru",
           "folder": "Caruaru",
-          "serviceCount": 4,
-          "rawServiceCount": 5,
+          "serviceCount": 5,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 1,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10236,6 +10628,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-7f27d5f87020ef257930",
+              "name": "Receita Federal — CAC Caruaru",
+              "category": "outros",
+              "city": "Caruaru",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04013",
+              "phone": "(81) 2103-3577",
+              "address": "Rua Frei Caneca, nº 152, Maurício de Nassau",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10271,10 +10678,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Jaboatão dos Guararapes",
           "folder": "Jaboatão dos Guararapes",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10339,6 +10746,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Baixa",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-7e21890870fb9ad92a74",
+              "name": "Receita Federal — ARF Jaboatão dos Guararapes",
+              "category": "outros",
+              "city": "Jaboatão dos Guararapes",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04003",
+              "phone": "(81) 3468-1233",
+              "address": "Avenida Bernardo Vieira de Melo, nº 209, galeria The Garden, Piedade",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
@@ -10449,10 +10871,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Paulista",
           "folder": "Paulista",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10472,16 +10894,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 17h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-f893e81588a4e6bfed2a",
+              "name": "Receita Federal — ARF Paulista",
+              "category": "outros",
+              "city": "Paulista",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04005",
+              "phone": "",
+              "address": "Praça João Pessoa, nº 25, 1º andar - B. Brasil, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Petrolina",
           "folder": "Petrolina",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10546,16 +10983,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, 8h às 17h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-c08624c01452ea263295",
+              "name": "Receita Federal — ARF Petrolina",
+              "category": "outros",
+              "city": "Petrolina",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04064",
+              "phone": "(87) 3142-0397",
+              "address": "Avenida Dr Fernando Goes, nº 165, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Recife",
           "folder": "Recife",
-          "serviceCount": 12,
-          "rawServiceCount": 12,
+          "serviceCount": 13,
+          "rawServiceCount": 13,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 6,
+          "officialServiceCount": 7,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10740,6 +11192,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas, todos os dias",
               "priority": "Urgente",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-d03b091bf318b7d9786d",
+              "name": "Receita Federal — CAC Recife - Centro",
+              "category": "outros",
+              "city": "Recife",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04002",
+              "phone": "(81) 3797-5204",
+              "address": "Av. Alfredo Lisboa, nº 1152, Térreo, Recife Antigo",
+              "hours": "07h às 15h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         }
@@ -10749,30 +11216,60 @@ window.RESEARCH_DESK_DATA={
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
-      "serviceCount": 11,
-      "officialServiceCount": 4,
+      "serviceCount": 15,
+      "officialServiceCount": 8,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
-      "cityCount": 3,
+      "cityCount": 4,
       "coverage": {
         "partial": true,
         "cities": [
+          "Floriano",
           "Parnaíba",
           "Picos",
           "Teresina"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 4,
+        "records": 8,
         "verified": "2026-12-19"
       },
       "cities": [
         {
-          "name": "Parnaíba",
-          "folder": "Parnaíba",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "name": "Floriano",
+          "folder": "Floriano",
+          "serviceCount": 1,
+          "rawServiceCount": 1,
           "supersededLegacyCount": 0,
           "officialServiceCount": 1,
+          "missingSourceCount": 0,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
+          "services": [
+            {
+              "id": "wb-893fbb40d41bbd38b661",
+              "name": "Receita Federal — ARF Floriano",
+              "category": "outros",
+              "city": "Floriano",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03048",
+              "phone": "(89) 98107-1099",
+              "address": "Rua Fernando Drumod, S/N, Centro",
+              "hours": "07h30 às 11h30",
+              "priority": "Alta",
+              "verified": "19/12/2026"
+            }
+          ]
+        },
+        {
+          "name": "Parnaíba",
+          "folder": "Parnaíba",
+          "serviceCount": 3,
+          "rawServiceCount": 3,
+          "supersededLegacyCount": 0,
+          "officialServiceCount": 2,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10807,16 +11304,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Segunda a sexta, dias úteis, 8h às 11h e 14h às 17h",
               "priority": "Alta",
               "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-a36abd850eb488f4c184",
+              "name": "Receita Federal — ARF Parnaíba",
+              "category": "outros",
+              "city": "Parnaíba",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03036",
+              "phone": "",
+              "address": "PRAÇA DA GRAÇA, nº 807, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Picos",
           "folder": "Picos",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 1,
+          "officialServiceCount": 2,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10851,16 +11363,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Dias úteis, 9h às 12h e 14h às 17h",
               "priority": "Alta",
               "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-881bfb94386d2cf7e37c",
+              "name": "Receita Federal — ARF Picos",
+              "category": "outros",
+              "city": "Picos",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03049",
+              "phone": "",
+              "address": "Avenida Senador Helvídio Nunes, nº 1782, Catavento",
+              "hours": "08h às 12h",
+              "priority": "Alta",
+              "verified": "19/12/2026"
             }
           ]
         },
         {
           "name": "Teresina",
           "folder": "Teresina",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10969,6 +11496,21 @@ window.RESEARCH_DESK_DATA={
               "address": "Rua Saturno, 4281, Satélite",
               "hours": "24h (cadastro CNES)",
               "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-9c8043a955dfa2118eaa",
+              "name": "Receita Federal — CAC Teresina",
+              "category": "outros",
+              "city": "Teresina",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03011",
+              "phone": "",
+              "address": "Praça Marechal Deodoro, s/n, Centro",
+              "hours": "08h às 12h",
+              "priority": "Alta",
               "verified": "19/12/2026"
             }
           ]
@@ -11258,8 +11800,8 @@ window.RESEARCH_DESK_DATA={
       "uf": "RN",
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
-      "serviceCount": 14,
-      "officialServiceCount": 7,
+      "serviceCount": 15,
+      "officialServiceCount": 8,
       "targetOfficialServiceCount": 20,
       "status": "in-progress",
       "cityCount": 4,
@@ -11272,7 +11814,7 @@ window.RESEARCH_DESK_DATA={
           "São Gonçalo do Amarante"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 7,
+        "records": 8,
         "verified": "2026-12-19"
       },
       "cities": [
@@ -11397,10 +11939,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Natal",
           "folder": "Natal",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 2,
+          "officialServiceCount": 3,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11509,6 +12051,21 @@ window.RESEARCH_DESK_DATA={
               "address": "Av. Senhor do Bomfim, s/n, Potengi",
               "hours": "24h (cadastro CNES)",
               "priority": "Urgente",
+              "verified": "19/12/2026"
+            },
+            {
+              "id": "wb-effd62bcec43af4524ad",
+              "name": "Receita Federal — CAC Natal",
+              "category": "outros",
+              "city": "Natal",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04051",
+              "phone": "",
+              "address": "Av Engenheiro Roberto Freire, nº 3132, Praia Shopping, Ponta Negra",
+              "hours": "08h às 12h",
+              "priority": "Alta",
               "verified": "19/12/2026"
             }
           ]

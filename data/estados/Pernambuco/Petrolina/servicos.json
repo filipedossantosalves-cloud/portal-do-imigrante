@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Petrolina",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "pe-petrolina-abrigo-municipal",
@@ -100,6 +100,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: petrolina@sedepe.pe.gov.br"
+    },
+    {
+      "id": "wb-c08624c01452ea263295",
+      "name": "Receita Federal — ARF Petrolina",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Petrolina",
+      "address": "Avenida Dr Fernando Goes, nº 165, Centro",
+      "map": "",
+      "phone": "(87) 3142-0397",
+      "phoneLabel": "(87) 3142-0397",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04064",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

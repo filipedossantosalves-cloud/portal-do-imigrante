@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Juazeiro",
-  "serviceCount": 7,
-  "officialServiceCount": 6,
+  "serviceCount": 8,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "ba-curated-juazeiro-ciam",
@@ -182,6 +182,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. umig.jzo.ba@pf.gov.br"
+    },
+    {
+      "id": "wb-51b6a4568128dd922388",
+      "name": "Receita Federal — ARF Juazeiro",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Juazeiro",
+      "address": "Praça da Bandeira, nº 48, Centro",
+      "map": "",
+      "phone": "(74) 3611-7255",
+      "phoneLabel": "(74) 3611-7255",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05020",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

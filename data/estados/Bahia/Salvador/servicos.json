@@ -2,8 +2,8 @@
   "uf": "BA",
   "state": "Bahia",
   "city": "Salvador",
-  "serviceCount": 11,
-  "officialServiceCount": 5,
+  "serviceCount": 12,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ba-curated-salvador-cram-loreta-valadares",
@@ -283,6 +283,32 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. migracao.srba@pf.gov.br"
+    },
+    {
+      "id": "wb-19e15f5577e9a1273fa3",
+      "name": "Receita Federal — CAC Salvador",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "BA",
+      "state": "Bahia",
+      "city": "Salvador",
+      "address": "Avenida Luis Viana Filho, nº 3329, Térreo, Paralela",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "07h às 15h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=05001",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

@@ -3,22 +3,40 @@
   "state": "Paraíba",
   "coverageKey": null,
   "coverage": null,
-  "cityCount": 2,
-  "serviceCount": 8,
-  "officialServiceCount": 1,
+  "cityCount": 5,
+  "serviceCount": 13,
+  "officialServiceCount": 6,
   "cities": [
+    {
+      "name": "Cabedelo",
+      "folder": "Cabedelo",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Campina Grande",
+      "folder": "Campina Grande",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "João Pessoa",
       "folder": "João Pessoa",
-      "serviceCount": 7,
-      "officialServiceCount": 1
+      "serviceCount": 8,
+      "officialServiceCount": 2
     },
     {
       "name": "Patos",
       "folder": "Patos",
+      "serviceCount": 2,
+      "officialServiceCount": 1
+    },
+    {
+      "name": "Santa Rita",
+      "folder": "Santa Rita",
       "serviceCount": 1,
-      "officialServiceCount": 0
+      "officialServiceCount": 1
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }

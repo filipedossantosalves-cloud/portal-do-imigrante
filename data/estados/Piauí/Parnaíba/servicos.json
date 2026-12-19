@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Parnaíba",
-  "serviceCount": 2,
-  "officialServiceCount": 1,
+  "serviceCount": 3,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00197-pi-parnaiba-hospital-regional-de-parnaiba",
@@ -53,6 +53,32 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Agendamento obrigatório na página do serviço da PF. Dúvidas em umig.phb.pi@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "wb-a36abd850eb488f4c184",
+      "name": "Receita Federal — ARF Parnaíba",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Parnaíba",
+      "address": "PRAÇA DA GRAÇA, nº 807, Centro",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03036",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

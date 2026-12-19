@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Fortaleza",
-  "serviceCount": 11,
-  "officialServiceCount": 5,
+  "serviceCount": 12,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ce-curated-fortaleza-centro-pop-benfica",
@@ -280,6 +280,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Agende previamente pelo site da PF. ure.drex.srce@pf.gov.br"
+    },
+    {
+      "id": "wb-c0dfcc4be043883898ce",
+      "name": "Receita Federal — CAC Fortaleza",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Fortaleza",
+      "address": "Rua Barão de Aracati, nº 909, 1ª Sobreloja, Aldeota",
+      "map": "",
+      "phone": "(85) 3878-3200",
+      "phoneLabel": "(85) 3878-3200",
+      "hours": "07h30 às 11h30 e 11h30 às 15h30",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03010",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

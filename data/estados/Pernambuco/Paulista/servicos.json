@@ -26,8 +26,34 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Consulte a unidade sobre vagas do Sine, documentos e requisitos de cada seleção. E-mail: paulista@sedepe.pe.gov.br"
+    },
+    {
+      "id": "wb-f893e81588a4e6bfed2a",
+      "name": "Receita Federal — ARF Paulista",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Paulista",
+      "address": "Praça João Pessoa, nº 25, 1º andar - B. Brasil, Centro",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04005",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ],
-  "serviceCount": 1,
-  "officialServiceCount": 1
+  "serviceCount": 2,
+  "officialServiceCount": 2
 }

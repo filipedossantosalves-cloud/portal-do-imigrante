@@ -4,8 +4,8 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 4,
-  "serviceCount": 14,
-  "officialServiceCount": 7,
+  "serviceCount": 15,
+  "officialServiceCount": 8,
   "cities": [
     {
       "name": "Macaíba",
@@ -22,8 +22,8 @@
     {
       "name": "Natal",
       "folder": "Natal",
-      "serviceCount": 7,
-      "officialServiceCount": 2
+      "serviceCount": 8,
+      "officialServiceCount": 3
     },
     {
       "name": "São Gonçalo do Amarante",

@@ -12,18 +12,18 @@
     ],
     "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
     "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-    "records": 25,
+    "records": 30,
     "verified": "2026-06-28"
   },
   "cityCount": 7,
-  "serviceCount": 33,
-  "officialServiceCount": 25,
+  "serviceCount": 38,
+  "officialServiceCount": 30,
   "cities": [
     {
       "name": "Caruaru",
       "folder": "Caruaru",
-      "serviceCount": 5,
-      "officialServiceCount": 4
+      "serviceCount": 6,
+      "officialServiceCount": 5
     },
     {
       "name": "Jaboatão",
@@ -34,8 +34,8 @@
     {
       "name": "Jaboatão dos Guararapes",
       "folder": "Jaboatão dos Guararapes",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Olinda",
@@ -46,20 +46,20 @@
     {
       "name": "Paulista",
       "folder": "Paulista",
-      "serviceCount": 1,
-      "officialServiceCount": 1
+      "serviceCount": 2,
+      "officialServiceCount": 2
     },
     {
       "name": "Petrolina",
       "folder": "Petrolina",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "Recife",
       "folder": "Recife",
-      "serviceCount": 12,
-      "officialServiceCount": 6
+      "serviceCount": 13,
+      "officialServiceCount": 7
     }
   ],
   "updated": "2026-12-19"

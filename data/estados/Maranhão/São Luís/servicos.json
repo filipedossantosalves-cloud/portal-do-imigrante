@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "São Luís",
-  "serviceCount": 15,
-  "officialServiceCount": 9,
+  "serviceCount": 16,
+  "officialServiceCount": 10,
   "services": [
     {
       "id": "svc-00176-ma-sao-luis-cras-anjo-da-guarda",
@@ -375,6 +375,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme dia e agendamento pelo WhatsApp (98) 3131-5400 ou em delemig.drex.srma@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "wb-02fd5744c2b8bdad1e05",
+      "name": "Receita Federal — CAC São Luís",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "São Luís",
+      "address": "Rua Osvaldo Cruz, nº 1618, Canto Fabril",
+      "map": "",
+      "phone": "(98) 3218-7117",
+      "phoneLabel": "(98) 3218-7117",
+      "hours": "07h30 às 13h30 e 13h30 às 15h30",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03009",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

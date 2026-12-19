@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Teresina",
-  "serviceCount": 7,
-  "officialServiceCount": 2,
+  "serviceCount": 8,
+  "officialServiceCount": 3,
   "services": [
     {
       "id": "svc-00199-pi-teresina-cras-centro",
@@ -177,6 +177,32 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "wb-9c8043a955dfa2118eaa",
+      "name": "Receita Federal — CAC Teresina",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Teresina",
+      "address": "Praça Marechal Deodoro, s/n, Centro",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03011",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

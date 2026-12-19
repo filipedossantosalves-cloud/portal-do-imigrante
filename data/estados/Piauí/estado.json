@@ -3,27 +3,33 @@
   "state": "Piauí",
   "coverageKey": null,
   "coverage": null,
-  "cityCount": 3,
-  "serviceCount": 11,
-  "officialServiceCount": 4,
+  "cityCount": 4,
+  "serviceCount": 15,
+  "officialServiceCount": 8,
   "cities": [
+    {
+      "name": "Floriano",
+      "folder": "Floriano",
+      "serviceCount": 1,
+      "officialServiceCount": 1
+    },
     {
       "name": "Parnaíba",
       "folder": "Parnaíba",
-      "serviceCount": 2,
-      "officialServiceCount": 1
+      "serviceCount": 3,
+      "officialServiceCount": 2
     },
     {
       "name": "Picos",
       "folder": "Picos",
-      "serviceCount": 2,
-      "officialServiceCount": 1
+      "serviceCount": 3,
+      "officialServiceCount": 2
     },
     {
       "name": "Teresina",
       "folder": "Teresina",
-      "serviceCount": 7,
-      "officialServiceCount": 2
+      "serviceCount": 8,
+      "officialServiceCount": 3
     }
   ],
   "updated": "2026-12-19"

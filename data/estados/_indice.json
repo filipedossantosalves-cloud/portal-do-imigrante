@@ -2,9 +2,9 @@
   "totalFolders": 28,
   "totalStatesWithUf": 27,
   "totalWithoutUf": 1,
-  "totalCities": 167,
-  "totalServices": 864,
-  "totalOfficialServices": 370,
+  "totalCities": 171,
+  "totalServices": 889,
+  "totalOfficialServices": 395,
   "states": [
     {
       "uf": "AC",
@@ -43,16 +43,16 @@
       "state": "Bahia",
       "folder": "Bahia",
       "cityCount": 5,
-      "serviceCount": 31,
-      "officialServiceCount": 24
+      "serviceCount": 35,
+      "officialServiceCount": 28
     },
     {
       "uf": "CE",
       "state": "Ceará",
       "folder": "Ceará",
       "cityCount": 5,
-      "serviceCount": 33,
-      "officialServiceCount": 25
+      "serviceCount": 36,
+      "officialServiceCount": 28
     },
     {
       "uf": "DF",
@@ -83,8 +83,8 @@
       "state": "Maranhão",
       "folder": "Maranhão",
       "cityCount": 5,
-      "serviceCount": 33,
-      "officialServiceCount": 27
+      "serviceCount": 36,
+      "officialServiceCount": 30
     },
     {
       "uf": "MT",
@@ -130,9 +130,9 @@
       "uf": "PB",
       "state": "Paraíba",
       "folder": "Paraíba",
-      "cityCount": 2,
-      "serviceCount": 8,
-      "officialServiceCount": 1
+      "cityCount": 5,
+      "serviceCount": 13,
+      "officialServiceCount": 6
     },
     {
       "uf": "PR",
@@ -147,16 +147,16 @@
       "state": "Pernambuco",
       "folder": "Pernambuco",
       "cityCount": 7,
-      "serviceCount": 33,
-      "officialServiceCount": 25
+      "serviceCount": 38,
+      "officialServiceCount": 30
     },
     {
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
-      "cityCount": 3,
-      "serviceCount": 11,
-      "officialServiceCount": 4
+      "cityCount": 4,
+      "serviceCount": 15,
+      "officialServiceCount": 8
     },
     {
       "uf": "RJ",
@@ -171,8 +171,8 @@
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
       "cityCount": 4,
-      "serviceCount": 14,
-      "officialServiceCount": 7
+      "serviceCount": 15,
+      "officialServiceCount": 8
     },
     {
       "uf": "RS",

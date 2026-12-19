@@ -2,8 +2,8 @@
   "uf": "CE",
   "state": "Ceará",
   "city": "Juazeiro do Norte",
-  "serviceCount": 7,
-  "officialServiceCount": 6,
+  "serviceCount": 8,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "ce-curated-juazeiro-centro-pop",
@@ -179,6 +179,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Endereço da delegacia. Confirme os dias, o agendamento e os documentos do seu procedimento antes de ir. nad.jne.ce@pf.gov.br"
+    },
+    {
+      "id": "wb-00347f4ab14c5b390c31",
+      "name": "Receita Federal — CAC Juazeiro do Norte",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "CE",
+      "state": "Ceará",
+      "city": "Juazeiro do Norte",
+      "address": "Rua José Andrade de Lavor, nº 2001, Santa Tereza",
+      "map": "",
+      "phone": "(88) 98183-4094",
+      "phoneLabel": "(88) 98183-4094",
+      "hours": "07h às 15h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03001",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

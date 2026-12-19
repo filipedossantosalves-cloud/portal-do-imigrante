@@ -4,14 +4,14 @@
     "updated": "2026-12-19",
     "disclaimer": "Base informativa em validação. Confirme todos os dados antes do deslocamento.",
     "stats": {
-      "total": 853,
-      "rawWorkspaceRecords": 864,
+      "total": 878,
+      "rawWorkspaceRecords": 889,
       "supersededLegacyRecords": 11,
-      "withPhone": 283,
-      "withSource": 370,
+      "withPhone": 302,
+      "withSource": 395,
       "urgent": 370,
       "states": 27,
-      "cities": 167,
+      "cities": 171,
       "updated": "2026-12-19"
     },
     "coverage": {
@@ -38,7 +38,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 25,
+        "records": 30,
         "verified": "2026-06-28"
       },
       "acre": {
@@ -103,7 +103,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 24,
+        "records": 28,
         "verified": "2026-06-28"
       },
       "ceara": {
@@ -116,7 +116,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 25,
+        "records": 28,
         "verified": "2026-06-29"
       },
       "distritoFederal": {
@@ -169,7 +169,7 @@
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 27,
+        "records": 30,
         "verified": "2026-06-30"
       },
       "matoGrosso": {
@@ -227,12 +227,13 @@
       "piaui": {
         "partial": true,
         "cities": [
+          "Floriano",
           "Parnaíba",
           "Picos",
           "Teresina"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 4,
+        "records": 8,
         "verified": "2026-12-19"
       },
       "tocantins": {
@@ -248,10 +249,14 @@
       "paraiba": {
         "partial": true,
         "cities": [
-          "João Pessoa"
+          "Cabedelo",
+          "Campina Grande",
+          "João Pessoa",
+          "Patos",
+          "Santa Rita"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 1,
+        "records": 6,
         "verified": "2026-12-19"
       },
       "rioGrandeDoNorte": {
@@ -263,7 +268,7 @@
           "São Gonçalo do Amarante"
         ],
         "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
-        "records": 7,
+        "records": 8,
         "verified": "2026-12-19"
       },
       "sergipe": {
@@ -284,7 +289,7 @@
       "pendingUnits": 11,
       "totalUnits": 27,
       "reviewedCities": 80,
-      "officialRecords": 370
+      "officialRecords": 395
     }
   },
   "exportedFrom": "data/services.json",

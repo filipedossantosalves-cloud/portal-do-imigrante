@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Picos",
-  "serviceCount": 2,
-  "officialServiceCount": 1,
+  "serviceCount": 3,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00198-pi-picos-hospital-municipal-de-picos",
@@ -53,6 +53,32 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Confirme a competência para o seu município e o tipo de registro antes de ir. pa.pcs.srpi@pf.gov.br"
+    },
+    {
+      "id": "wb-881bfb94386d2cf7e37c",
+      "name": "Receita Federal — ARF Picos",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Picos",
+      "address": "Avenida Senador Helvídio Nunes, nº 1782, Catavento",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03049",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

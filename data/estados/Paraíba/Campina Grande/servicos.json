@@ -1,0 +1,33 @@
+{
+  "uf": "PB",
+  "state": "Paraíba",
+  "city": "Campina Grande",
+  "services": [
+    {
+      "id": "wb-c7a7ed5730cb71404528",
+      "name": "Receita Federal — ARF Campina Grande",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "Campina Grande",
+      "address": "Avenida Janúncio Ferreira, nº 680, Centro",
+      "map": "",
+      "phone": "(83) 2102-2500",
+      "phoneLabel": "(83) 2102-2500",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04058",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

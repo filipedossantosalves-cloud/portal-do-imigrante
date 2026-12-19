@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Jaboatão dos Guararapes",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "pe-jaboatao-agencia-centro",
@@ -100,6 +100,30 @@
       "priority": "Baixa",
       "reasons": [],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-7e21890870fb9ad92a74",
+      "name": "Receita Federal — ARF Jaboatão dos Guararapes",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Jaboatão dos Guararapes",
+      "address": "Avenida Bernardo Vieira de Melo, nº 209, galeria The Garden, Piedade",
+      "map": "",
+      "phone": "(81) 3468-1233",
+      "phoneLabel": "(81) 3468-1233",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04003",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

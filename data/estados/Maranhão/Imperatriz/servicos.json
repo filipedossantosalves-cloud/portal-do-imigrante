@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "Imperatriz",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ma-curated-imperatriz-cras-bacuri",
@@ -131,6 +131,30 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Urgência clínica e pediátrica. Atendimento por classificação de risco."
+    },
+    {
+      "id": "wb-7c82d9053ad5226f93d0",
+      "name": "Receita Federal — ARF Imperatriz",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "Imperatriz",
+      "address": "RUA RUI BARBOSA, nº 302, Centro",
+      "map": "",
+      "phone": "(98) 3218-7017",
+      "phoneLabel": "(98) 3218-7017",
+      "hours": "08h às 12h e 12h às 15h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03053",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir. O diretório informa telefone com DDD 98."
     }
   ]
 }

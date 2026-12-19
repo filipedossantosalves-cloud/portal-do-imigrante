@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Recife",
-  "serviceCount": 12,
-  "officialServiceCount": 6,
+  "serviceCount": 13,
+  "officialServiceCount": 7,
   "services": [
     {
       "id": "pe-recife-casa-trabalhador",
@@ -302,6 +302,30 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Urgência clínica e pediátrica por demanda espontânea. Prioridade por classificação de risco."
+    },
+    {
+      "id": "wb-d03b091bf318b7d9786d",
+      "name": "Receita Federal — CAC Recife - Centro",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Recife",
+      "address": "Av. Alfredo Lisboa, nº 1152, Térreo, Recife Antigo",
+      "map": "",
+      "phone": "(81) 3797-5204",
+      "phoneLabel": "(81) 3797-5204",
+      "hours": "07h às 15h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04002",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

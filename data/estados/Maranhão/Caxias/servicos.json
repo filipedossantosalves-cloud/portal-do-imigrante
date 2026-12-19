@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "Caxias",
-  "serviceCount": 5,
-  "officialServiceCount": 5,
+  "serviceCount": 6,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "ma-curated-caxias-cras-bacuri",
@@ -134,6 +134,30 @@
       "priority": "Alta",
       "reasons": [],
       "notice": "Retirada de Carteira de Registro Nacional Migratório sem agendamento. Para outros serviços, consulte o setor por telefone."
+    },
+    {
+      "id": "wb-e66c949f9aad05c25eb2",
+      "name": "Receita Federal — ARF Caxias",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "Caxias",
+      "address": "Rua Aarão Reis, nº 809, Centro",
+      "map": "",
+      "phone": "(99) 3521-3892",
+      "phoneLabel": "(99) 3521-3892",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=03008",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

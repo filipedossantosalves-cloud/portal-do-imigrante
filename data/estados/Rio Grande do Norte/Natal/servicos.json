@@ -2,8 +2,8 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "city": "Natal",
-  "serviceCount": 7,
-  "officialServiceCount": 2,
+  "serviceCount": 8,
+  "officialServiceCount": 3,
   "services": [
     {
       "id": "svc-00206-rn-natal-cras-alecrim",
@@ -177,6 +177,32 @@
       "priority": "Urgente",
       "reasons": [],
       "notice": "Procure a UPA em caso de urgência. A prioridade é definida pela gravidade do caso. Horário e telefone cadastrais. Confirme a escala da unidade."
+    },
+    {
+      "id": "wb-effd62bcec43af4524ad",
+      "name": "Receita Federal — CAC Natal",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Natal",
+      "address": "Av Engenheiro Roberto Freire, nº 3132, Praia Shopping, Ponta Negra",
+      "map": "",
+      "phone": "",
+      "phoneLabel": "Não confirmado",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04051",
+      "verified": "19/12/2026",
+      "contactConfirmed": false,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [
+        "Telefone não confirmado"
+      ],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "uf": "PB",
+  "state": "Paraíba",
+  "city": "Santa Rita",
+  "services": [
+    {
+      "id": "wb-8b41b0a9a1c1b0ed9391",
+      "name": "Receita Federal — ARF Santa Rita",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "Santa Rita",
+      "address": "Avenida Virgínio Veloso Borges, nº 252, Alto do Eucalípto",
+      "map": "",
+      "phone": "(83) 3229-1779",
+      "phoneLabel": "(83) 3229-1779",
+      "hours": "08h às 12h",
+      "source": "Receita Federal do Brasil",
+      "sourceUrl": "https://servicos.receita.fazenda.gov.br/Servicos/saga/unidadesatendimento/Unidades/InformacoesDasUnidades.aspx?unidade=04026",
+      "verified": "19/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Atos cadastrais de pessoa física. Prefira agendar. A distribuição de senhas depende de vagas e capacidade. Confirme os dias, os documentos e o canal para o primeiro CPF antes de ir."
+    }
+  ],
+  "serviceCount": 1,
+  "officialServiceCount": 1
+}

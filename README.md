@@ -10,13 +10,13 @@ Projeto independente criado por **Filipe dos Santos Alves** para a **OpenAI Buil
 
 ## Até onde vai a cobertura
 
-Em 19/12/2026, a base pública reunia **853 registros**, dos quais **370 tinham fonte oficial registrada**. As fichas representam referências de serviço. A contagem não mede pessoas atendidas, vagas ou unidades abertas neste momento.
+Em 19/12/2026, a base pública reunia **878 registros**, dos quais **395 tinham fonte oficial registrada**. As fichas representam referências de serviço. A contagem não mede pessoas atendidas, vagas ou unidades abertas neste momento.
 
 | Indicador | Total |
 | --- | ---: |
-| Registros modulares antes da consolidação | 864 |
+| Registros modulares antes da consolidação | 889 |
 | Registros antigos substituídos na consolidação | 11 |
-| Fichas vinculadas a uma UF | 825 |
+| Fichas vinculadas a uma UF | 850 |
 | Fichas históricas sem UF | 28 |
 | UFs com revisão inicial concluída | 16 de 27 |
 
