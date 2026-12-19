@@ -1,18 +1,22 @@
-# Copyright and attribution notice
+# Direitos e atribuição
 
-Copyright (c) 2026 Filipe dos Santos Alves. All rights reserved.
+Copyright (c) 2026 Filipe dos Santos Alves
 
-Portal do Imigrante is an independent project created by Filipe dos Santos
-Alves. The project's source code, interface, visual identity, original texts,
-research workflow, validation methodology, and organization of the dataset
-are protected under the terms in `LICENSE`.
+## Código sob MIT
 
-Public-service facts, laws, government records, institutional names, and
-third-party materials remain attributed to and governed by their original
-sources. Inclusion in this project does not transfer ownership of those
-materials and does not imply endorsement by a government agency or by the
-organizations referenced.
+A licença MIT em [LICENSE](LICENSE) cobre o código original do Portal do Imigrante. Inclui a lógica JavaScript da aplicação, o service worker, os scripts de construção, validação e testes, a marcação funcional HTML, as regras CSS e os comentários técnicos associados. Mantenha os avisos de autoria e de permissão nas cópias ou partes substanciais do software.
 
-Earlier versions distributed under a different license remain governed by
-the license attached to those versions. This notice applies to this version
-and future versions unless the copyright holder states otherwise in writing.
+## Materiais fora da licença MIT
+
+Filipe dos Santos Alves reserva os direitos que detém sobre os seguintes materiais. Seu uso além das permissões legais requer autorização ou licença própria.
+
+- Marca, nome como sinal distintivo, logotipos, identidade visual e artes. A reutilização do código não autoriza apresentar uma cópia como o Portal oficial.
+- Bases de dados, seleção e organização dos registros, planilhas, inclusive a base pública e as compilações distribuídas em JSON ou JavaScript. Exemplos incluem `data/estados/`, `data/services.json`, `data/services.js` e `research-desk/data.js`.
+- Planilha mestre, dados privados, materiais internos e rascunhos. Estes não fazem parte da distribuição pública.
+- Textos editoriais, traduções, guias, proposta e demais conteúdos originais sem licença específica, inclusive quando incorporados em arquivos de código.
+
+O formato de arquivo não altera o escopo. A mera publicação no GitHub não estende a licença MIT aos materiais acima.
+
+## Fontes originais / Original sources
+
+Fatos e informações públicas não são reivindicados como propriedade exclusiva. Leis, atos públicos e materiais de terceiros permanecem sujeitos às regras e licenças aplicáveis, com atribuição às fontes originais. A referência a uma instituição não implica parceria, aprovação ou endosso. Versões anteriores permanecem sujeitas às licenças sob as quais foram distribuídas.

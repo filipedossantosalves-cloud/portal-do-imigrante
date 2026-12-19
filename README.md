@@ -1,100 +1,56 @@
 # Portal do Imigrante
 
-<img src="assets/logo.png" alt="Portal do Imigrante logo" width="120">
+<img src="assets/logo.png" alt="Portal do Imigrante" width="120">
 
-Portal estatico e Research Desk para mapear, validar e publicar servicos publicos e redes de apoio para migrantes e refugiados no Brasil.
+**[Acessar o Portal](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/)** · [Conhecer a proposta e o plano de expansão](PROPOSTA.md) · [Consultar o guia de direitos e documentos](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/guia/)
 
-Created by Filipe dos Santos Alves for OpenAI Build Week 2026.
+Onde levar uma criança para atendimento? Como pedir uma vaga na escola? Qual posto atende quem precisa regularizar documentos? O Portal ajuda migrantes, refugiados e equipes de acolhimento a procurar serviços no Brasil por cidade e necessidade.
 
-## Hackathon pitch
+Projeto independente criado por **Filipe dos Santos Alves** para a **OpenAI Build Week 2026**. A primeira versão combina uma busca em português, inglês e espanhol com um painel de revisão de fontes, o Research Desk. O Portal não representa o governo e não presta atendimento de emergência.
 
-Migrants and refugees often need urgent access to shelter, health care, documentation, social assistance, work services, and trusted local support. The hard part is not only listing services; it is keeping public information traceable, conservative, and safe enough to use.
+## Até onde vai a cobertura
 
-Portal do Imigrante combines a public service portal with an internal Research Desk. The Research Desk organizes work by state and city, keeps drafts separate from published records, checks official-source evidence, and rebuilds the public dataset only after validation.
+Em 19/12/2026, a base pública reunia **853 registros**, dos quais **370 tinham fonte oficial registrada**. As fichas representam referências de serviço. A contagem não mede pessoas atendidas, vagas ou unidades abertas neste momento.
 
-## Current status
+| Indicador | Total |
+| --- | ---: |
+| Registros modulares antes da consolidação | 864 |
+| Registros antigos substituídos na consolidação | 11 |
+| Fichas vinculadas a uma UF | 825 |
+| Fichas históricas sem UF | 28 |
+| UFs com revisão inicial concluída | 16 de 27 |
 
-Consolidated on 2026-12-18:
+A cobertura por cidade é parcial. Uma ficha confirmada por si só não conclui a revisão estadual. Nas 483 referências sem fonte oficial registrada, o portal omite telefone, endereço, mapa e horário operacional. Confira a fonte antes de sair. [Ver dados e metodologia](https://filipedossantosalves-cloud.github.io/portal-do-imigrante/data/).
 
-- 822 records in the safer public export.
-- 833 raw records in the modular research workspace.
-- 11 superseded legacy records removed from the public export.
-- 338 records with official-source evidence.
-- 16 of 27 Brazilian federative units reviewed.
-- 11 federative units still pending.
-- Minas Gerais pilot: 32 services, 26 official-source records, 5 cities organized.
-- Santa Catarina review: 56 services, 26 official-source records, Joinville rebuilt with official municipal evidence.
-- Recommended next state: Paraíba.
+## Como colaborar
 
-The public portal keeps 28 historical records without UF in `data/estados/Nao informado/`. The Research Desk contains 794 deduplicated UF-linked records and focuses on the 27 states with UF.
+- **Corrigir uma ficha.** Abra uma [issue](https://github.com/filipedossantosalves-cloud/portal-do-imigrante/issues) com município, unidade, informação divergente, URL pública da instituição e data da consulta. Não inclua documentos, dados pessoais ou endereços protegidos.
+- **Melhorar o código.** Envie um pull request pequeno, com instruções para reproduzir o problema e resultados de testes em celular e computador. Traduções, acessibilidade e funcionamento em conexões limitadas são prioridades.
+- **Propor um piloto ou patrocínio.** Consulte a [proposta](PROPOSTA.md) e apresente a ideia institucional em uma issue, sem contato pessoal. O piloto no Recife depende de autorizações locais.
+- **Relatar uma vulnerabilidade.** Siga [SECURITY.md](SECURITY.md). Evite publicar detalhes sensíveis.
 
-Google Maps may be kept as a candidate-discovery aid in the research workspace, but it is not treated as official evidence. Records without an official source are exported without operational phone, address, route, or opening-hour details.
+## Executar localmente
 
-## How to open
+O site é estático e usa HTML, CSS e JavaScript. Os scripts utilizam Node.js, sem instalação de dependências. Na raiz do repositório, execute `node scripts/serve-static.js` e abra [127.0.0.1:4173](http://127.0.0.1:4173/). Mantenha a estrutura de pastas ao testar. O arquivo HTML isolado depende dos estilos, imagens, scripts e dados relativos.
 
-Open the public portal directly:
+| Caminho | Função |
+| --- | --- |
+| `index.html`, `app.js`, `styles.css`, `steps.css` | Busca, filtros, seis passos, idiomas e favoritos |
+| `sw.js` | Cache local do site |
+| `guia/` | Orientações nacionais e documentos, separados das fichas locais |
+| `data/index.html` | Indicadores e metodologia |
+| `research-desk/index.html` | Revisão por UF e município, inclusive referências do guia |
+| `data/estados/<estado>/<cidade>/servicos.json` | Fonte modular das fichas publicadas |
+| `data/services.json`, `data/services.js`, `research-desk/data.js` | Arquivos gerados pelos scripts |
 
-`index.html`
+## Revisar e consolidar dados
 
-Open the multilingual rights and documents guide:
+1. Use `node scripts/create-research-packet.js "<estado>" "<cidade>"` para preparar uma pesquisa local. Mantenha `fontes-encontradas.json`, `servicos.rascunho.json` e `relatorio-validacao.md` fora do Git.
+2. Confira a fonte oficial, a unidade, o público, o endereço, os contatos, o horário e o acesso. Registre nome da instituição, URL HTTPS e data válida. Google Maps auxilia na localização, mas uma busca não comprova a entrada. Diferencie encaminhamento de posto local e triagem de vaga disponível.
+3. Revise manualmente os registros, preservando IDs e conferindo duplicações. Use `node scripts/promote-city-drafts.js "<estado>" "<cidade>"` apenas com rascunhos revisados. Recalcule cada estado afetado com `node scripts/update-state-summary.js "<estado>"`.
+4. Confira a data de consolidação em `PORTAL_CONSOLIDATED_DATE` no formato AAAA-MM-DD. Gere os arquivos e examine o diff antes de publicar.
 
-`guia/index.html`
-
-Open the research and validation dashboard:
-
-`research-desk/index.html`
-
-Open the public data and methodology page:
-
-`data/index.html`
-
-A local server is optional because the portal uses `data/services.js` and the Research Desk uses `research-desk/data.js`.
-
-## Project structure
-
-- `index.html`: public Portal do Imigrante interface.
-- `styles.css`: public portal layout and responsive design.
-- `steps.css`: expandable explanations for the six-step checklist.
-- `app.js`: public portal search, filters, checklist, favorites, and language support.
-- `guia/`: multilingual guide to rights, documents, and current official channels.
-- `research-desk/`: internal research and validation dashboard.
-- The Research Desk also tracks the official sources behind the national rights and documents guide without mixing them into city service records.
-- `data/services.json`: consolidated public dataset.
-- `data/services.js`: browser-ready copy of the public dataset.
-- `data/estados/`: modular state/city workspace.
-- `scripts/export-state-city-data.js`: recreates `data/estados/` from the consolidated dataset.
-- `scripts/consolidate-state-city-data.js`: validates and rebuilds `data/services.json` and `data/services.js`.
-- `scripts/build-research-desk-data.js`: generates `research-desk/data.js`.
-- `scripts/create-research-packet.js`: creates safe city research files without overwriting existing work.
-- `scripts/promote-city-drafts.js`: promotes reviewed drafts into city service files.
-- `scripts/update-state-summary.js`: recalculates state summaries and the global index.
-
-## Research workflow
-
-New research should be saved in:
-
-`data/estados/<state>/<city>/`
-
-Each city can contain:
-
-- `fontes-encontradas.json`: official and candidate sources found during research.
-- `servicos.rascunho.json`: draft records not yet published.
-- `relatorio-validacao.md`: validation notes, risks, and blocked records.
-- `servicos.json`: records already published for that city.
-
-The main rule is conservative:
-
-`No official source, no validation badge.`
-
-Missing phone numbers, addresses, and opening hours are marked as missing. They are not guessed.
-
-Human review remains the publication gate. Official-source status requires a named source, an HTTPS source URL, and a valid verification date.
-
-## Validation commands
-
-Use the bundled or system Node executable:
-
-```bash
+```sh
 node --check app.js
 node --check sw.js
 node --check research-desk/app.js
@@ -105,58 +61,16 @@ node scripts/clean-promoted-drafts.js
 node scripts/audit-project.js
 ```
 
-`clean-promoted-drafts.js` runs in dry-run mode by default. Use `--write` only after reviewing the listed exact matches.
+A limpeza apenas simula as alterações por padrão. Use `--write` somente depois de conferir as correspondências exatas. Teste também a busca, o guia, o painel e o cache no subcaminho do GitHub Pages. Veja [GITHUB_PAGES.md](GITHUB_PAGES.md).
 
-## Security and privacy
+## Privacidade e segurança
 
-The deployed portal is static and has no login, server database, analytics, or
-personal-data form. Favorites, language, accessibility preferences, and the
-six-step checklist stay in browser storage on the user's device.
+A consulta dispensa cadastro e envio de documentos. Preferências, favoritos e progresso dos seis passos ficam no navegador do dispositivo. O site não possui banco de usuários, formulário de dados pessoais ou sistema próprio de análise de visitantes. Sites externos têm políticas próprias.
 
-Browser-delivered HTML, CSS, JavaScript, and public JSON are visible by design.
-No token, password, private key, personal document, or private research note may
-be added to them. Research drafts, discovered-source files, and validation
-reports are local-only and excluded by `.gitignore`.
+HTML, CSS, JavaScript e JSON distribuídos são públicos. Nunca inclua credenciais, planilhas privadas ou notas de pesquisa. O projeto aplica uma política de segurança de conteúdo, valida URLs externas, isola o cache e executa a auditoria no GitHub Actions. O desenvolvimento e a organização da pesquisa tiveram apoio do Codex, com GPT-5.6 e revisão humana.
 
-The project applies a restrictive Content Security Policy, validates external
-URLs before rendering them, isolates its service-worker cache, and runs the
-same security and data audit on GitHub Actions. See `SECURITY.md` for reporting
-and publication rules.
+## Licença e autoria
 
-## Built with
+Copyright (c) 2026 Filipe dos Santos Alves. O **código original** é distribuído sob a [licença MIT](LICENSE).
 
-HTML, CSS, JavaScript, JSON, Node.js, OpenAI GPT-5.6 through Codex, public government sources, and official city/state/federal service pages.
-
-GPT-5.6 and Codex were used as development and research assistants for restructuring data, reviewing translations, strengthening validation, and testing the interface. The deployed static portal does not claim to run an AI model or OpenAI API at runtime.
-
-## License and attribution
-
-Copyright (c) 2026 Filipe dos Santos Alves. All rights reserved.
-
-The source code, interface, visual identity, original writing, research
-workflow, validation methodology, and data organization may not be copied,
-modified, redistributed, or used in derivative products without prior written
-permission. Public-service facts and third-party materials remain attributed
-to and governed by their original sources. See `LICENSE` and `NOTICE.md`.
-
-Versions previously distributed under the MIT License remain governed by the
-license attached to those versions. The reserved license applies to this
-version and future releases.
-
-## Devpost positioning
-
-Recommended project name:
-
-`Portal do Imigrante Research Desk`
-
-Recommended elevator pitch:
-
-`AI-assisted public-service research and validation for migrants and refugees in Brazil.`
-
-Recommended story angle:
-
-- Inspiration: migrants and refugees need reliable local services, but public information is fragmented and often risky to trust without source checks.
-- What it does: maps services by state/city, validates official-source evidence, separates drafts from published records, and exports a safer public portal.
-- How it was built: static portal, modular JSON workspace, validation scripts, Research Desk dashboard, and Codex-assisted data/review workflow.
-- Challenges: avoiding hallucinated contact details, keeping large datasets manageable, and designing a workflow that supports human review before publication.
-- What we learned: for humanitarian information, safety comes from traceability, missing-data honesty, and conservative publishing.
+A MIT não abrange a base pública, as demais compilações de dados, planilhas, materiais privados, identidade visual, marca, logotipos, textos editoriais ou obras de terceiros. Os direitos aplicáveis ficam reservados aos respectivos titulares. Os fatos públicos permanecem disponíveis segundo as regras das fontes originais. Leia o [escopo e as atribuições](NOTICE.md).

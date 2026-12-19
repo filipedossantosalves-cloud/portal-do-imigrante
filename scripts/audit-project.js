@@ -246,16 +246,28 @@ for (const privatePattern of ["**/fontes-encontradas.json", "**/servicos.rascunh
 if (!fs.existsSync(path.join(root, "SECURITY.md"))) errors.push("SECURITY.md is missing");
 
 const license = read(path.join(root, "LICENSE"));
-if (!/Filipe dos Santos Alves/.test(license) || !/All rights reserved/i.test(license)) {
-  errors.push("LICENSE: reserved copyright and author attribution are missing");
+if (!/^MIT License\s+Copyright \(c\) 2026 Filipe dos Santos Alves\s/.test(license)) {
+  errors.push("LICENSE: MIT title or author attribution is missing");
 }
-if (/Permission is hereby granted, free of charge/i.test(license)) {
-  errors.push("LICENSE: permissive MIT grant is still present");
+const mitText = license.replace(/\s+/g, " ");
+for (const clause of [
+  "Permission is hereby granted, free of charge, to any person obtaining a copy",
+  "use, copy, modify, merge, publish, distribute, sublicense, and/or sell",
+  "The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.",
+  'THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND',
+  "IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE",
+]) {
+  if (!mitText.includes(clause)) errors.push("LICENSE: missing MIT clause: " + clause);
 }
 
 const notice = read(path.join(root, "NOTICE.md"));
 if (!/Filipe dos Santos Alves/.test(notice) || !/original\s+sources/i.test(notice)) {
   errors.push("NOTICE.md: authorship or third-party source boundary is missing");
+}
+const exclusions = notice.split("## Materiais fora da licença MIT")[1]?.split("## ")[0] || "";
+if (!notice.includes("Código sob MIT") ||
+    !["Marca", "logotipos", "identidade visual", "base pública", "planilhas", "dados privados", "Textos editoriais"].every(term => exclusions.includes(term))) {
+  errors.push("NOTICE.md: code license or reserved materials boundary is missing");
 }
 
 const serviceWorker = read(path.join(root, "sw.js"));

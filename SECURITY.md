@@ -40,9 +40,4 @@ GitHub Pages deployment.
 
 ## Copyright boundary
 
-Security controls reduce accidental exposure and unsafe browser behavior, but
-browser-delivered code remains technically visible. Reuse of the project's
-code, interface, visual identity, original writing, research workflow,
-validation methodology, and data organization is governed by `LICENSE` and
-`NOTICE.md`. Public facts and third-party materials remain governed by their
-original sources.
+The original software code is licensed under the MIT License. Public datasets, private material, branding, logos, editorial content and third-party materials are outside that grant. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md). Never submit private records or documents in public reports.
