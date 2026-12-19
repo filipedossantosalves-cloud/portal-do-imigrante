@@ -4,8 +4,8 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 5,
-  "serviceCount": 14,
-  "officialServiceCount": 0,
+  "serviceCount": 15,
+  "officialServiceCount": 2,
   "cities": [
     {
       "name": "Araguaína",
@@ -34,8 +34,9 @@
     {
       "name": "Palmas",
       "folder": "Palmas",
-      "serviceCount": 7,
-      "officialServiceCount": 0
+      "serviceCount": 8,
+      "officialServiceCount": 2
     }
-  ]
+  ],
+  "updated": "2026-12-18"
 }

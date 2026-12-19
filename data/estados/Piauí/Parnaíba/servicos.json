@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Parnaíba",
-  "serviceCount": 1,
-  "officialServiceCount": 0,
+  "serviceCount": 2,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00197-pi-parnaiba-hospital-regional-de-parnaiba",
@@ -29,6 +29,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-0f616781ab745a253c87",
+      "name": "Polícia Federal — Migração Parnaíba (UMIG)",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Parnaíba",
+      "address": "Av. São Sebastião, 2055, Bairro de Fátima",
+      "map": "",
+      "phone": "(86) 3421-0040",
+      "phoneLabel": "(86) 3421-0040",
+      "hours": "Segunda a sexta, dias úteis, 8h às 11h e 14h às 17h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Agendamento obrigatório na página do serviço da PF. Dúvidas em umig.phb.pi@pf.gov.br. Documentos conforme o procedimento."
     }
   ]
 }

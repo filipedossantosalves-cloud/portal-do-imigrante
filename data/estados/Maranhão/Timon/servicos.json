@@ -68,22 +68,20 @@
       "state": "Maranhão",
       "city": "Timon",
       "address": "Rua São Sebastião, s/n, Santo Antônio",
-      "map": "https://www.google.com/maps/search/?api=1&query=Rua%20S%C3%A3o%20Sebasti%C3%A3o%2C%20s%2Fn%2C%20Santo%20Ant%C3%B4nio%2C%20Timon%20-%20MA",
+      "map": "",
       "phone": "(99) 3212-4077",
       "phoneLabel": "(99) 3212-4077",
-      "hours": "Atendimento porta aberta, sem agendamento; confirmar horário",
-      "source": "Governo do Estado do Maranhão",
-      "sourceUrl": "https://www.ma.gov.br/servicos/unidades-de-saude",
-      "verified": "30/06/2026",
+      "hours": "24 horas, todos os dias",
+      "source": "Secretaria de Estado da Saúde do Maranhão",
+      "sourceUrl": "https://www.saude.ma.gov.br/paginas/unidades-de-saude",
+      "verified": "18/12/2026",
       "contactConfirmed": true,
       "addressSpecific": true,
       "hoursInformed": true,
       "sourceRegistered": true,
-      "priority": "Alta",
-      "reasons": [
-        "A fonte oficial confirma atendimento porta aberta, mas não publica o horário integral da unidade"
-      ],
-      "notice": "Fonte oficial consultada em 30/06/2026. Confirme antes de se deslocar."
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Urgência clínica e pediátrica. Atendimento por classificação de risco."
     },
     {
       "id": "ma-curated-timon-viva-procon",

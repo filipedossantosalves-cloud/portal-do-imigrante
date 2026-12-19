@@ -2,8 +2,8 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "city": "Natal",
-  "serviceCount": 5,
-  "officialServiceCount": 0,
+  "serviceCount": 6,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00206-rn-natal-cras-alecrim",
@@ -129,6 +129,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-56cfd38a4ac4c330e76c",
+      "name": "Polícia Federal — Migração Natal (URE)",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Natal",
+      "address": "Rua Dr. Lauro Pinto, 155, Lagoa Nova",
+      "map": "",
+      "phone": "(84) 3204-5766",
+      "phoneLabel": "(84) 3204-5766",
+      "hours": "8h às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme dia e agendamento em rne.delemig.drex.srrn@pf.gov.br. Documentos conforme o procedimento."
     }
   ]
 }

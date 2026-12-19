@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Recife",
-  "serviceCount": 10,
-  "officialServiceCount": 4,
+  "serviceCount": 12,
+  "officialServiceCount": 6,
   "services": [
     {
       "id": "pe-recife-casa-trabalhador",
@@ -254,6 +254,54 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-4d3afb14e30a86863798",
+      "name": "Polícia Federal — Migração Recife (URE)",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Recife",
+      "address": "Aeroporto Internacional do Recife, Praça Ministro Salgado Filho, s/n, Imbiribeira",
+      "map": "",
+      "phone": "(81) 2137-3918",
+      "phoneLabel": "(81) 2137-3918",
+      "hours": "9h às 15h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme o dia e agende pelo sistema da PF. Em caso de urgência ou falta de vagas, consulte a URE em nre.drex.srpe@pf.gov.br. Documentos conforme o procedimento."
+    },
+    {
+      "id": "wb-f0c329293ee6ad46df31",
+      "name": "UPA Ibura — Pediatra Zilda Arns",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Recife",
+      "address": "Rua Vale do Itajaí, s/n, Ibura/Cohab",
+      "map": "",
+      "phone": "(81) 3184-4616",
+      "phoneLabel": "(81) 3184-4616",
+      "hours": "24 horas, todos os dias",
+      "source": "Secretaria Estadual de Saúde de Pernambuco",
+      "sourceUrl": "https://portal.saude.pe.gov.br/upas-oss/upa-ibura/",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Urgência clínica e pediátrica por demanda espontânea. Prioridade por classificação de risco."
     }
   ]
 }

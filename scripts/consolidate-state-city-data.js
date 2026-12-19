@@ -161,16 +161,21 @@ function collectOfficialCoverage(baseCoverage, services, stateInfoByName, verifi
     const stateMeta = stateInfo.stateMeta || {};
     const key = stateMeta.coverageKey || toCoverageKey(stateName);
     const existing = coverage[key] || {};
-    const metaCities = Array.isArray(stateMeta.cities)
-      ? stateMeta.cities.map((city) => city && city.name)
-      : [];
+    // An isolated verified facility does not complete a state review.
+    if (!coverage[key] || existing.partial) {
+      coverage[key] = {
+        partial: true,
+        cities: uniqueOrdered(item.cities),
+        selection: "Unidades verificadas individualmente. Revisão estadual parcial.",
+        records: item.records,
+        verified: verifiedDate,
+      };
+      continue;
+    }
 
     coverage[key] = {
       ...existing,
-      cities:
-        Array.isArray(existing.cities) && existing.cities.length === 5
-          ? existing.cities
-          : uniqueOrdered(metaCities.length ? metaCities : item.cities).slice(0, 5),
+      cities: existing.cities,
       selection:
         existing.selection ||
         "Cinco municipios usados na etapa revisada do Portal do Imigrante.",
@@ -282,7 +287,8 @@ for (const service of portal.services) {
   }
 }
 
-const reviewedUnits = Object.keys(coverage).length;
+const reviewedCoverage = Object.values(coverage).filter((item) => !item.partial);
+const reviewedUnits = reviewedCoverage.length;
 const officialRecords = portal.services.filter((service) => service.sourceRegistered).length;
 const declaredOfficialRecords = Object.values(coverage).reduce(
   (total, item) => total + Number(item.records || 0),
@@ -290,8 +296,8 @@ const declaredOfficialRecords = Object.values(coverage).reduce(
 );
 
 for (const [key, item] of Object.entries(coverage)) {
-  if (!Array.isArray(item.cities) || item.cities.length !== 5) {
-    errors.push(`${key}: cobertura deve conter cinco cidades`);
+  if (!Array.isArray(item.cities) || (item.partial ? !item.cities.length : item.cities.length !== 5)) {
+    errors.push(`${key}: quantidade de cidades incompatível com a cobertura`);
   }
 }
 
@@ -313,7 +319,7 @@ portal.meta.coverageSummary = {
   pendingUnits: totalUnits - reviewedUnits,
   totalUnits,
   reviewedCities: unique(
-    Object.values(coverage).flatMap((item) =>
+    reviewedCoverage.flatMap((item) =>
       item.cities.map((city) => city.toLocaleLowerCase("pt-BR")),
     ),
   ),

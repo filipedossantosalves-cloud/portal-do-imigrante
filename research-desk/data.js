@@ -1,75 +1,54 @@
 window.RESEARCH_DESK_DATA={
-  "generatedAt": "2026-07-18T21:24:12.158Z",
+  "generatedAt": "2026-12-19T02:45:13.264Z",
   "totals": {
     "states": 27,
     "cities": 163,
-    "services": 779,
-    "rawWorkspaceServices": 790,
+    "services": 794,
+    "rawWorkspaceServices": 805,
     "supersededLegacyRecords": 11,
-    "officialServices": 322,
+    "officialServices": 338,
     "pendingStates": 11,
-    "publicServices": 807,
+    "publicServices": 822,
     "unassignedPublicServices": 28
   },
   "recommendedNext": {
-    "uf": "PA",
-    "state": "Pará",
-    "folder": "Pará",
-    "serviceCount": 15,
-    "officialServiceCount": 0,
+    "uf": "PB",
+    "state": "Paraíba",
+    "folder": "Paraíba",
+    "serviceCount": 8,
+    "officialServiceCount": 1,
     "targetOfficialServiceCount": 20,
-    "status": "pending",
-    "cityCount": 6,
-    "coverage": null,
+    "status": "in-progress",
+    "cityCount": 2,
+    "coverage": {
+      "partial": true,
+      "cities": [
+        "João Pessoa"
+      ],
+      "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+      "records": 1,
+      "verified": "2026-12-18"
+    },
     "cities": [
       {
-        "name": "Ananindeua",
-        "folder": "Ananindeua",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
+        "name": "João Pessoa",
+        "folder": "João Pessoa",
+        "serviceCount": 7,
+        "rawServiceCount": 7,
         "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
-        "missingSourceCount": 1,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00072-pa-ananindeua-cras-aura",
-            "name": "CRAS Aurá",
-            "category": "assistencia",
-            "city": "Ananindeua",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Alta",
-            "verified": ""
-          }
-        ]
-      },
-      {
-        "name": "Belém",
-        "folder": "Belém",
-        "serviceCount": 6,
-        "rawServiceCount": 6,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
+        "officialServiceCount": 1,
         "missingSourceCount": 6,
         "hasResearchPacket": false,
         "draftServiceCount": 0,
         "draftOfficialServiceCount": 0,
         "services": [
           {
-            "id": "svc-00073-pa-belem-cras-barreiro",
-            "name": "CRAS Barreiro",
+            "id": "svc-00182-pb-joao-pessoa-cras-joao-pessoa",
+            "name": "CRAS João Pessoa",
             "category": "assistencia",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
             "sourceRegistered": false,
             "sourceUrl": "",
             "phone": "",
@@ -79,12 +58,12 @@ window.RESEARCH_DESK_DATA={
             "verified": ""
           },
           {
-            "id": "svc-00074-pa-belem-creas-belem",
-            "name": "CREAS Belém",
+            "id": "svc-00183-pb-joao-pessoa-cras-mandacaru",
+            "name": "CRAS Mandacaru",
             "category": "assistencia",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
             "sourceRegistered": false,
             "sourceUrl": "",
             "phone": "",
@@ -94,12 +73,42 @@ window.RESEARCH_DESK_DATA={
             "verified": ""
           },
           {
-            "id": "svc-00075-pa-belem-terminal-rodoviario-de-belem",
-            "name": "Terminal Rodoviário de Belém",
+            "id": "svc-00185-pb-joao-pessoa-hospital-de-trauma-de-joao-pessoa",
+            "name": "Hospital de Trauma de João Pessoa",
+            "category": "saude",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": false,
+            "sourceUrl": "",
+            "phone": "",
+            "address": "",
+            "hours": "Confirmar no canal oficial",
+            "priority": "Urgente",
+            "verified": ""
+          },
+          {
+            "id": "svc-00184-pb-joao-pessoa-hospital-municipal-valentina",
+            "name": "Hospital Municipal Valentina",
+            "category": "saude",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": false,
+            "sourceUrl": "",
+            "phone": "",
+            "address": "",
+            "hours": "Confirmar no canal oficial",
+            "priority": "Urgente",
+            "verified": ""
+          },
+          {
+            "id": "svc-00186-pb-joao-pessoa-rodoviaria-de-joao-pessoa",
+            "name": "Rodoviária de João Pessoa",
             "category": "acolhimento",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
             "sourceRegistered": false,
             "sourceUrl": "",
             "phone": "",
@@ -109,12 +118,12 @@ window.RESEARCH_DESK_DATA={
             "verified": ""
           },
           {
-            "id": "svc-00076-pa-belem-upa-icoaraci",
-            "name": "UPA Icoaraci",
+            "id": "svc-00187-pb-joao-pessoa-upa-oceania",
+            "name": "UPA Oceania",
             "category": "saude",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
             "sourceRegistered": false,
             "sourceUrl": "",
             "phone": "",
@@ -124,40 +133,25 @@ window.RESEARCH_DESK_DATA={
             "verified": ""
           },
           {
-            "id": "svc-00077-pa-belem-upa-marambaia",
-            "name": "UPA Marambaia",
-            "category": "saude",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00078-pa-belem-upa-sacramenta",
-            "name": "UPA Sacramenta",
-            "category": "saude",
-            "city": "Belém",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
+            "id": "wb-144cafa29e1bcc124297",
+            "name": "Sine-JP municipal",
+            "category": "trabalho",
+            "city": "João Pessoa",
+            "state": "Paraíba",
+            "uf": "PB",
+            "sourceRegistered": true,
+            "sourceUrl": "https://sites.joaopessoa.pb.gov.br/sine/",
+            "phone": "(83) 98654-8978",
+            "address": "João Suassuna, 49, primeiro casarão da Villa Sanhauá, Praça Antenor Navarro, Varadouro",
+            "hours": "Segunda a sexta, 8h às 14h",
+            "priority": "Alta",
+            "verified": "18/12/2026"
           }
         ]
       },
       {
-        "name": "Marabá",
-        "folder": "Marabá",
+        "name": "Patos",
+        "folder": "Patos",
         "serviceCount": 1,
         "rawServiceCount": 1,
         "supersededLegacyCount": 0,
@@ -168,159 +162,12 @@ window.RESEARCH_DESK_DATA={
         "draftOfficialServiceCount": 0,
         "services": [
           {
-            "id": "svc-00079-pa-maraba-hospital-municipal-de-maraba",
-            "name": "Hospital Municipal de Marabá",
+            "id": "svc-00188-pb-patos-hospital-regional-de-patos",
+            "name": "Hospital Regional de Patos",
             "category": "saude",
-            "city": "Marabá",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          }
-        ]
-      },
-      {
-        "name": "Não informado",
-        "folder": "Não informado",
-        "serviceCount": 4,
-        "rawServiceCount": 4,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
-        "missingSourceCount": 4,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00080-pa-nao-informado-creas-belem",
-            "name": "CREAS Belém",
-            "category": "assistencia",
-            "city": "Não informado",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00081-pa-nao-informado-hospital-municipal-de-maraba",
-            "name": "Hospital Municipal de Marabá",
-            "category": "saude",
-            "city": "Não informado",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00082-pa-nao-informado-hospital-municipal-de-santarem",
-            "name": "Hospital Municipal de Santarém",
-            "category": "saude",
-            "city": "Não informado",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00083-pa-nao-informado-terminal-rodoviario-de-belem",
-            "name": "Terminal Rodoviário de Belém",
-            "category": "acolhimento",
-            "city": "Não informado",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          }
-        ]
-      },
-      {
-        "name": "Paragominas",
-        "folder": "Paragominas",
-        "serviceCount": 1,
-        "rawServiceCount": 1,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
-        "missingSourceCount": 1,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00084-pa-paragominas-hospital-regional-publico-do-leste",
-            "name": "Hospital Regional Público do Leste",
-            "category": "saude",
-            "city": "Paragominas",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          }
-        ]
-      },
-      {
-        "name": "Santarém",
-        "folder": "Santarém",
-        "serviceCount": 2,
-        "rawServiceCount": 2,
-        "supersededLegacyCount": 0,
-        "officialServiceCount": 0,
-        "missingSourceCount": 2,
-        "hasResearchPacket": false,
-        "draftServiceCount": 0,
-        "draftOfficialServiceCount": 0,
-        "services": [
-          {
-            "id": "svc-00085-pa-santarem-hospital-municipal-de-santarem",
-            "name": "Hospital Municipal de Santarém",
-            "category": "saude",
-            "city": "Santarém",
-            "state": "Pará",
-            "uf": "PA",
-            "sourceRegistered": false,
-            "sourceUrl": "",
-            "phone": "",
-            "address": "",
-            "hours": "Confirmar no canal oficial",
-            "priority": "Urgente",
-            "verified": ""
-          },
-          {
-            "id": "svc-00086-pa-santarem-hospital-regional-do-baixo-amazonas",
-            "name": "Hospital Regional do Baixo Amazonas",
-            "category": "saude",
-            "city": "Santarém",
-            "state": "Pará",
-            "uf": "PA",
+            "city": "Patos",
+            "state": "Paraíba",
+            "uf": "PB",
             "sourceRegistered": false,
             "sourceUrl": "",
             "phone": "",
@@ -6231,9 +6078,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "MA",
       "state": "Maranhão",
       "folder": "Maranhão",
-      "serviceCount": 26,
-      "officialServiceCount": 20,
-      "targetOfficialServiceCount": 20,
+      "serviceCount": 32,
+      "officialServiceCount": 26,
+      "targetOfficialServiceCount": 26,
       "status": "reviewed",
       "cityCount": 5,
       "coverage": {
@@ -6246,7 +6093,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
+        "records": 26,
         "verified": "2026-06-30"
       },
       "cities": [
@@ -6327,10 +6174,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Imperatriz",
           "folder": "Imperatriz",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6395,6 +6242,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24h por dia",
               "priority": "Alta",
               "verified": "30/06/2026"
+            },
+            {
+              "id": "wb-a0127b99d7ed34ae70cb",
+              "name": "UPA Imperatriz",
+              "category": "saude",
+              "city": "Imperatriz",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saude.ma.gov.br/paginas/unidades-de-saude",
+              "phone": "(99) 3525-3611",
+              "address": "Av. Bernardo Sayão, 968, Centro",
+              "hours": "24 horas, todos os dias",
+              "priority": "Urgente",
+              "verified": "18/12/2026"
             }
           ]
         },
@@ -6475,10 +6337,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "São Luís",
           "folder": "São Luís",
-          "serviceCount": 10,
-          "rawServiceCount": 10,
+          "serviceCount": 15,
+          "rawServiceCount": 15,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 9,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -6597,12 +6459,12 @@ window.RESEARCH_DESK_DATA={
               "state": "Maranhão",
               "uf": "MA",
               "sourceRegistered": true,
-              "sourceUrl": "https://www.ma.gov.br/servicos/unidades-de-saude",
+              "sourceUrl": "https://www.saude.ma.gov.br/paginas/unidades-de-saude",
               "phone": "(98) 3247-2393",
               "address": "Avenida Principal, s/n, Cidade Operária",
-              "hours": "Atendimento porta aberta, sem agendamento; confirmar horário",
-              "priority": "Alta",
-              "verified": "30/06/2026"
+              "hours": "24 horas, todos os dias",
+              "priority": "Urgente",
+              "verified": "18/12/2026"
             },
             {
               "id": "svc-00181-ma-sao-luis-upa-itaqui-bacanga",
@@ -6633,6 +6495,81 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Alta",
               "verified": "30/06/2026"
+            },
+            {
+              "id": "wb-1b52109013340fdea7ad",
+              "name": "CRAS Estiva",
+              "category": "assistencia",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saoluis.ma.gov.br/portal/carta-servicos/598/",
+              "phone": "(98) 99117-9179",
+              "address": "Rua de Cima, 10, Estiva",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-5e85181c787e00a92223",
+              "name": "CRAS Maracanã",
+              "category": "assistencia",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saoluis.ma.gov.br/portal/carta-servicos/598/",
+              "phone": "(98) 99132-4430",
+              "address": "Rua Tomás Soares, 06, Vila Esperança",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-f7dff4dff9152b4c96ff",
+              "name": "CRAS Vila Nova",
+              "category": "assistencia",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saoluis.ma.gov.br/portal/carta-servicos/598/",
+              "phone": "(98) 99134-3228",
+              "address": "Rua Enoc Vieira, 06, Vila Nova",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-caf2e20e753a4fc967f3",
+              "name": "CRAS Cidade Olímpica",
+              "category": "assistencia",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.saoluis.ma.gov.br/portal/carta-servicos/598/",
+              "phone": "(98) 99129-2463",
+              "address": "Av. Jailson Souza Viana, quadra 47, bloco B, 04, Cidade Olímpica",
+              "hours": "Segunda a sexta, 8h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-88feb1fc24ad7fb5c207",
+              "name": "Polícia Federal — Migração São Luís (NRE)",
+              "category": "outros",
+              "city": "São Luís",
+              "state": "Maranhão",
+              "uf": "MA",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao",
+              "phone": "",
+              "address": "Shopping da Ilha, Av. Daniel de La Touche, 987, piso L4, Cohama",
+              "hours": "9h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         },
@@ -6686,12 +6623,12 @@ window.RESEARCH_DESK_DATA={
               "state": "Maranhão",
               "uf": "MA",
               "sourceRegistered": true,
-              "sourceUrl": "https://www.ma.gov.br/servicos/unidades-de-saude",
+              "sourceUrl": "https://www.saude.ma.gov.br/paginas/unidades-de-saude",
               "phone": "(99) 3212-4077",
               "address": "Rua São Sebastião, s/n, Santo Antônio",
-              "hours": "Atendimento porta aberta, sem agendamento; confirmar horário",
-              "priority": "Alta",
-              "verified": "30/06/2026"
+              "hours": "24 horas, todos os dias",
+              "priority": "Urgente",
+              "verified": "18/12/2026"
             },
             {
               "id": "ma-curated-timon-viva-procon",
@@ -8012,9 +7949,9 @@ window.RESEARCH_DESK_DATA={
           "supersededLegacyCount": 0,
           "officialServiceCount": 11,
           "missingSourceCount": 2,
-          "hasResearchPacket": true,
-          "draftServiceCount": 1,
-          "draftOfficialServiceCount": 1,
+          "hasResearchPacket": false,
+          "draftServiceCount": 0,
+          "draftOfficialServiceCount": 0,
           "services": [
             {
               "id": "mg-bh-centro-pop-centro-sul",
@@ -8221,7 +8158,7 @@ window.RESEARCH_DESK_DATA={
           "supersededLegacyCount": 0,
           "officialServiceCount": 6,
           "missingSourceCount": 1,
-          "hasResearchPacket": true,
+          "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
           "services": [
@@ -8340,7 +8277,7 @@ window.RESEARCH_DESK_DATA={
           "supersededLegacyCount": 0,
           "officialServiceCount": 9,
           "missingSourceCount": 0,
-          "hasResearchPacket": true,
+          "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
           "services": [
@@ -8489,7 +8426,7 @@ window.RESEARCH_DESK_DATA={
           "supersededLegacyCount": 0,
           "officialServiceCount": 0,
           "missingSourceCount": 1,
-          "hasResearchPacket": true,
+          "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
           "services": [
@@ -8518,7 +8455,7 @@ window.RESEARCH_DESK_DATA={
           "supersededLegacyCount": 0,
           "officialServiceCount": 0,
           "missingSourceCount": 2,
-          "hasResearchPacket": true,
+          "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
           "services": [
@@ -8882,20 +8819,28 @@ window.RESEARCH_DESK_DATA={
       "uf": "PB",
       "state": "Paraíba",
       "folder": "Paraíba",
-      "serviceCount": 7,
-      "officialServiceCount": 0,
+      "serviceCount": 8,
+      "officialServiceCount": 1,
       "targetOfficialServiceCount": 20,
-      "status": "pending",
+      "status": "in-progress",
       "cityCount": 2,
-      "coverage": null,
+      "coverage": {
+        "partial": true,
+        "cities": [
+          "João Pessoa"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 1,
+        "verified": "2026-12-18"
+      },
       "cities": [
         {
           "name": "João Pessoa",
           "folder": "João Pessoa",
-          "serviceCount": 6,
-          "rawServiceCount": 6,
+          "serviceCount": 7,
+          "rawServiceCount": 7,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -8990,6 +8935,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-144cafa29e1bcc124297",
+              "name": "Sine-JP municipal",
+              "category": "trabalho",
+              "city": "João Pessoa",
+              "state": "Paraíba",
+              "uf": "PB",
+              "sourceRegistered": true,
+              "sourceUrl": "https://sites.joaopessoa.pb.gov.br/sine/",
+              "phone": "(83) 98654-8978",
+              "address": "João Suassuna, 49, primeiro casarão da Villa Sanhauá, Praça Antenor Navarro, Varadouro",
+              "hours": "Segunda a sexta, 8h às 14h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         },
@@ -9946,9 +9906,9 @@ window.RESEARCH_DESK_DATA={
       "uf": "PE",
       "state": "Pernambuco",
       "folder": "Pernambuco",
-      "serviceCount": 26,
-      "officialServiceCount": 19,
-      "targetOfficialServiceCount": 19,
+      "serviceCount": 29,
+      "officialServiceCount": 22,
+      "targetOfficialServiceCount": 22,
       "status": "reviewed",
       "cityCount": 6,
       "coverage": {
@@ -9961,7 +9921,7 @@ window.RESEARCH_DESK_DATA={
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 19,
+        "records": 22,
         "verified": "2026-06-28"
       },
       "cities": [
@@ -10145,10 +10105,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Olinda",
           "folder": "Olinda",
-          "serviceCount": 4,
-          "rawServiceCount": 4,
+          "serviceCount": 5,
+          "rawServiceCount": 5,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 5,
           "missingSourceCount": 0,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10213,6 +10173,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-842a30ecfb348aa7b393",
+              "name": "UPA Olinda — Gregório Lourenço Bezerra",
+              "category": "saude",
+              "city": "Olinda",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://portal.saude.pe.gov.br/upas-oss/upa-olinda/",
+              "phone": "(81) 3184-4303",
+              "address": "Av. Dr. Joaquim Nabuco (PE-15), s/n, Tabajara",
+              "hours": "24 horas, todos os dias",
+              "priority": "Urgente",
+              "verified": "18/12/2026"
             }
           ]
         },
@@ -10278,10 +10253,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Recife",
           "folder": "Recife",
-          "serviceCount": 10,
-          "rawServiceCount": 10,
+          "serviceCount": 12,
+          "rawServiceCount": 12,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 4,
+          "officialServiceCount": 6,
           "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10436,6 +10411,36 @@ window.RESEARCH_DESK_DATA={
               "hours": "24 horas; pequenas urgências para população da Estratégia Saúde da Família",
               "priority": "Alta",
               "verified": "28/06/2026"
+            },
+            {
+              "id": "wb-4d3afb14e30a86863798",
+              "name": "Polícia Federal — Migração Recife (URE)",
+              "category": "outros",
+              "city": "Recife",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco",
+              "phone": "(81) 2137-3918",
+              "address": "Aeroporto Internacional do Recife, Praça Ministro Salgado Filho, s/n, Imbiribeira",
+              "hours": "9h às 15h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
+            },
+            {
+              "id": "wb-f0c329293ee6ad46df31",
+              "name": "UPA Ibura — Pediatra Zilda Arns",
+              "category": "saude",
+              "city": "Recife",
+              "state": "Pernambuco",
+              "uf": "PE",
+              "sourceRegistered": true,
+              "sourceUrl": "https://portal.saude.pe.gov.br/upas-oss/upa-ibura/",
+              "phone": "(81) 3184-4616",
+              "address": "Rua Vale do Itajaí, s/n, Ibura/Cohab",
+              "hours": "24 horas, todos os dias",
+              "priority": "Urgente",
+              "verified": "18/12/2026"
             }
           ]
         }
@@ -10445,20 +10450,29 @@ window.RESEARCH_DESK_DATA={
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
-      "serviceCount": 7,
-      "officialServiceCount": 0,
+      "serviceCount": 9,
+      "officialServiceCount": 2,
       "targetOfficialServiceCount": 20,
-      "status": "pending",
+      "status": "in-progress",
       "cityCount": 3,
-      "coverage": null,
+      "coverage": {
+        "partial": true,
+        "cities": [
+          "Parnaíba",
+          "Teresina"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
+      },
       "cities": [
         {
           "name": "Parnaíba",
           "folder": "Parnaíba",
-          "serviceCount": 1,
-          "rawServiceCount": 1,
+          "serviceCount": 2,
+          "rawServiceCount": 2,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 1,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10478,6 +10492,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-0f616781ab745a253c87",
+              "name": "Polícia Federal — Migração Parnaíba (UMIG)",
+              "category": "outros",
+              "city": "Parnaíba",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+              "phone": "(86) 3421-0040",
+              "address": "Av. São Sebastião, 2055, Bairro de Fátima",
+              "hours": "Segunda a sexta, dias úteis, 8h às 11h e 14h às 17h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         },
@@ -10513,10 +10542,10 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Teresina",
           "folder": "Teresina",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10596,6 +10625,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-1883efdddb6a07905390",
+              "name": "Polícia Federal — Migração Teresina (URE)",
+              "category": "outros",
+              "city": "Teresina",
+              "state": "Piauí",
+              "uf": "PI",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+              "phone": "(86) 2106-4935",
+              "address": "Shopping Rio Poty, piso L1, Av. Marechal Castelo Branco, 911, Porenquanto",
+              "hours": "9h às 16h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         }
@@ -10884,20 +10928,29 @@ window.RESEARCH_DESK_DATA={
       "uf": "RN",
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
-      "serviceCount": 7,
-      "officialServiceCount": 0,
+      "serviceCount": 9,
+      "officialServiceCount": 2,
       "targetOfficialServiceCount": 20,
-      "status": "pending",
+      "status": "in-progress",
       "cityCount": 2,
-      "coverage": null,
+      "coverage": {
+        "partial": true,
+        "cities": [
+          "Mossoró",
+          "Natal"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
+      },
       "cities": [
         {
           "name": "Mossoró",
           "folder": "Mossoró",
-          "serviceCount": 2,
-          "rawServiceCount": 2,
+          "serviceCount": 3,
+          "rawServiceCount": 3,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 2,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -10932,16 +10985,31 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-135107b76d343f24fcab",
+              "name": "Polícia Federal — Migração Mossoró",
+              "category": "outros",
+              "city": "Mossoró",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte",
+              "phone": "(84) 3323-8313",
+              "address": "Rua Raimundo Leão de Moura, 151, Nova Betânia, atrás do Sesc",
+              "hours": "8h às 10h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         },
         {
           "name": "Natal",
           "folder": "Natal",
-          "serviceCount": 5,
-          "rawServiceCount": 5,
+          "serviceCount": 6,
+          "rawServiceCount": 6,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
+          "officialServiceCount": 1,
           "missingSourceCount": 5,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
@@ -11021,6 +11089,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-56cfd38a4ac4c330e76c",
+              "name": "Polícia Federal — Migração Natal (URE)",
+              "category": "outros",
+              "city": "Natal",
+              "state": "Rio Grande do Norte",
+              "uf": "RN",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte",
+              "phone": "(84) 3204-5766",
+              "address": "Rua Dr. Lauro Pinto, 155, Lagoa Nova",
+              "hours": "8h às 16h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         }
@@ -14556,12 +14639,20 @@ window.RESEARCH_DESK_DATA={
       "uf": "TO",
       "state": "Tocantins",
       "folder": "Tocantins",
-      "serviceCount": 14,
-      "officialServiceCount": 0,
+      "serviceCount": 15,
+      "officialServiceCount": 2,
       "targetOfficialServiceCount": 20,
-      "status": "pending",
+      "status": "in-progress",
       "cityCount": 5,
-      "coverage": null,
+      "coverage": {
+        "partial": true,
+        "cities": [
+          "Palmas"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
+      },
       "cities": [
         {
           "name": "Araguaína",
@@ -14727,11 +14818,11 @@ window.RESEARCH_DESK_DATA={
         {
           "name": "Palmas",
           "folder": "Palmas",
-          "serviceCount": 7,
-          "rawServiceCount": 7,
+          "serviceCount": 8,
+          "rawServiceCount": 8,
           "supersededLegacyCount": 0,
-          "officialServiceCount": 0,
-          "missingSourceCount": 7,
+          "officialServiceCount": 2,
+          "missingSourceCount": 6,
           "hasResearchPacket": false,
           "draftServiceCount": 0,
           "draftOfficialServiceCount": 0,
@@ -14813,18 +14904,18 @@ window.RESEARCH_DESK_DATA={
             },
             {
               "id": "svc-00153-to-palmas-upa-norte",
-              "name": "UPA Norte",
+              "name": "UPA Norte José de Souza Dourado",
               "category": "saude",
               "city": "Palmas",
               "state": "Tocantins",
               "uf": "TO",
-              "sourceRegistered": false,
-              "sourceUrl": "",
-              "phone": "",
-              "address": "",
-              "hours": "Confirmar no canal oficial",
+              "sourceRegistered": true,
+              "sourceUrl": "https://diariooficial.palmas.to.gov.br/media/diario/3972-17-6-2026-14-0-31.pdf#page=26",
+              "phone": "(63) 3218-5110",
+              "address": "ARNO 21 (203 Norte), Avenida LO-6, APM 2",
+              "hours": "24 horas, todos os dias",
               "priority": "Urgente",
-              "verified": ""
+              "verified": "18/12/2026"
             },
             {
               "id": "svc-00154-to-palmas-upa-sul",
@@ -14840,6 +14931,21 @@ window.RESEARCH_DESK_DATA={
               "hours": "Confirmar no canal oficial",
               "priority": "Urgente",
               "verified": ""
+            },
+            {
+              "id": "wb-b4e81efd53cb1f3047df",
+              "name": "Polícia Federal — Migração Palmas (NRE)",
+              "category": "outros",
+              "city": "Palmas",
+              "state": "Tocantins",
+              "uf": "TO",
+              "sourceRegistered": true,
+              "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins",
+              "phone": "(63) 3236-5584",
+              "address": "Capim Dourado Shopping, Av. NS-05, loja 10",
+              "hours": "10h às 18h",
+              "priority": "Alta",
+              "verified": "18/12/2026"
             }
           ]
         }

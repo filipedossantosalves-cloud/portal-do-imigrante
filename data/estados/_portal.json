@@ -1,18 +1,18 @@
 {
   "meta": {
     "title": "Portal do Imigrante",
-    "updated": "2026-07-18",
+    "updated": "2026-12-18",
     "disclaimer": "Base informativa em validação. Confirme todos os dados antes do deslocamento.",
     "stats": {
-      "total": 807,
-      "rawWorkspaceRecords": 818,
+      "total": 822,
+      "rawWorkspaceRecords": 833,
       "supersededLegacyRecords": 11,
-      "withPhone": 240,
-      "withSource": 322,
-      "urgent": 356,
+      "withPhone": 255,
+      "withSource": 338,
+      "urgent": 361,
       "states": 27,
       "cities": 164,
-      "updated": "2026-07-18"
+      "updated": "2026-12-18"
     },
     "coverage": {
       "rioGrandeDoSul": {
@@ -38,7 +38,7 @@
         ],
         "selection": "Cinco municípios mais populosos segundo as Estimativas da População 2025 do IBGE",
         "source": "https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2025/estimativa_dou_2025.pdf",
-        "records": 19,
+        "records": 22,
         "verified": "2026-06-28"
       },
       "acre": {
@@ -169,7 +169,7 @@
         ],
         "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
         "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-        "records": 20,
+        "records": 26,
         "verified": "2026-06-30"
       },
       "matoGrosso": {
@@ -223,15 +223,53 @@
         "source": "",
         "records": 26,
         "verified": "2026-07-18"
+      },
+      "piaui": {
+        "partial": true,
+        "cities": [
+          "Parnaíba",
+          "Teresina"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
+      },
+      "tocantins": {
+        "partial": true,
+        "cities": [
+          "Palmas"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
+      },
+      "paraiba": {
+        "partial": true,
+        "cities": [
+          "João Pessoa"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 1,
+        "verified": "2026-12-18"
+      },
+      "rioGrandeDoNorte": {
+        "partial": true,
+        "cities": [
+          "Mossoró",
+          "Natal"
+        ],
+        "selection": "Unidades verificadas individualmente. Revisão estadual parcial.",
+        "records": 2,
+        "verified": "2026-12-18"
       }
     },
-    "consolidated": "2026-07-18",
+    "consolidated": "2026-12-18",
     "coverageSummary": {
       "reviewedUnits": 16,
       "pendingUnits": 11,
       "totalUnits": 27,
       "reviewedCities": 80,
-      "officialRecords": 322
+      "officialRecords": 338
     }
   },
   "exportedFrom": "data/services.json",

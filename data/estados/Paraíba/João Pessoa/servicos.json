@@ -2,8 +2,8 @@
   "uf": "PB",
   "state": "Paraíba",
   "city": "João Pessoa",
-  "serviceCount": 6,
-  "officialServiceCount": 0,
+  "serviceCount": 7,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00182-pb-joao-pessoa-cras-joao-pessoa",
@@ -154,6 +154,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-144cafa29e1bcc124297",
+      "name": "Sine-JP municipal",
+      "category": "trabalho",
+      "region": "Nordeste",
+      "uf": "PB",
+      "state": "Paraíba",
+      "city": "João Pessoa",
+      "address": "João Suassuna, 49, primeiro casarão da Villa Sanhauá, Praça Antenor Navarro, Varadouro",
+      "map": "",
+      "phone": "(83) 98654-8978",
+      "phoneLabel": "(83) 98654-8978",
+      "hours": "Segunda a sexta, 8h às 14h",
+      "source": "Prefeitura de João Pessoa",
+      "sourceUrl": "https://sites.joaopessoa.pb.gov.br/sine/",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Intermediação gratuita presencial. Leve RG ou CNH, CPF, carteira de trabalho física ou digital, comprovante de residência recente, currículo e número do PIS, Pasep ou NIT. Confirme a aceitação de documentos migratórios."
     }
   ]
 }

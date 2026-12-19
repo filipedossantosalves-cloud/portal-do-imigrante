@@ -2,8 +2,8 @@
   "uf": "PE",
   "state": "Pernambuco",
   "city": "Olinda",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "pe-olinda-agencia-trabalho",
@@ -106,6 +106,30 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 28/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-842a30ecfb348aa7b393",
+      "name": "UPA Olinda — Gregório Lourenço Bezerra",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "PE",
+      "state": "Pernambuco",
+      "city": "Olinda",
+      "address": "Av. Dr. Joaquim Nabuco (PE-15), s/n, Tabajara",
+      "map": "",
+      "phone": "(81) 3184-4303",
+      "phoneLabel": "(81) 3184-4303",
+      "hours": "24 horas, todos os dias",
+      "source": "Secretaria Estadual de Saúde de Pernambuco",
+      "sourceUrl": "https://portal.saude.pe.gov.br/upas-oss/upa-olinda/",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Urgência clínica e pediátrica por demanda espontânea. Prioridade por classificação de risco."
     }
   ]
 }

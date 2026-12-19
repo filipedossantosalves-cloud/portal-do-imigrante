@@ -2,8 +2,8 @@
   "uf": "TO",
   "state": "Tocantins",
   "city": "Palmas",
-  "serviceCount": 7,
-  "officialServiceCount": 0,
+  "serviceCount": 8,
+  "officialServiceCount": 2,
   "services": [
     {
       "id": "svc-00148-to-palmas-cras-407-norte",
@@ -132,28 +132,27 @@
     },
     {
       "id": "svc-00153-to-palmas-upa-norte",
-      "name": "UPA Norte",
+      "name": "UPA Norte José de Souza Dourado",
       "category": "saude",
       "region": "Norte",
       "uf": "TO",
       "state": "Tocantins",
       "city": "Palmas",
-      "address": "UPA Norte, Palmas - TO",
-      "map": "https://www.google.com/maps/search/?api=1&query=UPA+Norte%2C+Palmas+-+TO",
-      "phone": "",
-      "phoneLabel": "Não confirmado",
-      "hours": "24h",
-      "source": "",
-      "contactConfirmed": false,
+      "address": "ARNO 21 (203 Norte), Avenida LO-6, APM 2",
+      "map": "",
+      "phone": "(63) 3218-5110",
+      "phoneLabel": "(63) 3218-5110",
+      "hours": "24 horas, todos os dias",
+      "source": "Prefeitura de Palmas, Diário Oficial 3972, p. 26",
+      "sourceUrl": "https://diariooficial.palmas.to.gov.br/media/diario/3972-17-6-2026-14-0-31.pdf#page=26",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
       "addressSpecific": true,
       "hoursInformed": true,
-      "sourceRegistered": false,
+      "sourceRegistered": true,
       "priority": "Urgente",
-      "reasons": [
-        "Fonte não registrada",
-        "Telefone não confirmado"
-      ],
-      "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+      "reasons": [],
+      "notice": "Urgência adulta e pediátrica por demanda espontânea ou encaminhamento. Prioridade por classificação de risco."
     },
     {
       "id": "svc-00154-to-palmas-upa-sul",
@@ -179,6 +178,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-b4e81efd53cb1f3047df",
+      "name": "Polícia Federal — Migração Palmas (NRE)",
+      "category": "outros",
+      "region": "Norte",
+      "uf": "TO",
+      "state": "Tocantins",
+      "city": "Palmas",
+      "address": "Capim Dourado Shopping, Av. NS-05, loja 10",
+      "map": "",
+      "phone": "(63) 3236-5584",
+      "phoneLabel": "(63) 3236-5584",
+      "hours": "10h às 18h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme dia e agendamento com o NRE ou com a central migracao.srto@pf.gov.br. Documentos conforme o procedimento."
     }
   ]
 }

@@ -3,8 +3,8 @@
   "totalStatesWithUf": 27,
   "totalWithoutUf": 1,
   "totalCities": 164,
-  "totalServices": 818,
-  "totalOfficialServices": 322,
+  "totalServices": 833,
+  "totalOfficialServices": 338,
   "states": [
     {
       "uf": "AC",
@@ -83,8 +83,8 @@
       "state": "Maranhão",
       "folder": "Maranhão",
       "cityCount": 5,
-      "serviceCount": 26,
-      "officialServiceCount": 20
+      "serviceCount": 32,
+      "officialServiceCount": 26
     },
     {
       "uf": "MT",
@@ -131,8 +131,8 @@
       "state": "Paraíba",
       "folder": "Paraíba",
       "cityCount": 2,
-      "serviceCount": 7,
-      "officialServiceCount": 0
+      "serviceCount": 8,
+      "officialServiceCount": 1
     },
     {
       "uf": "PR",
@@ -147,16 +147,16 @@
       "state": "Pernambuco",
       "folder": "Pernambuco",
       "cityCount": 6,
-      "serviceCount": 27,
-      "officialServiceCount": 19
+      "serviceCount": 30,
+      "officialServiceCount": 22
     },
     {
       "uf": "PI",
       "state": "Piauí",
       "folder": "Piauí",
       "cityCount": 3,
-      "serviceCount": 7,
-      "officialServiceCount": 0
+      "serviceCount": 9,
+      "officialServiceCount": 2
     },
     {
       "uf": "RJ",
@@ -171,8 +171,8 @@
       "state": "Rio Grande do Norte",
       "folder": "Rio Grande do Norte",
       "cityCount": 2,
-      "serviceCount": 7,
-      "officialServiceCount": 0
+      "serviceCount": 9,
+      "officialServiceCount": 2
     },
     {
       "uf": "RS",
@@ -227,8 +227,8 @@
       "state": "Tocantins",
       "folder": "Tocantins",
       "cityCount": 5,
-      "serviceCount": 14,
-      "officialServiceCount": 0
+      "serviceCount": 15,
+      "officialServiceCount": 2
     }
   ]
 }

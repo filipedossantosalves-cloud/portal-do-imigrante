@@ -46,6 +46,7 @@
     $("officialRate").textContent = fmt(official) + " (" + officialRate + "%)";
     $("reviewedStates").textContent = fmt(reviewed) + " revisadas, " + fmt(pending) + " pendentes";
     $("nextTarget").textContent = next ? next.state : "Sem pendências";
+    if ($("linkedCount")) $("linkedCount").textContent = fmt(desk.totals.services);
     $("totalServices").textContent = fmt(total);
     $("officialServices").textContent = fmt(official);
     $("statesCount").textContent = fmt(stats.states || desk.totals.states);

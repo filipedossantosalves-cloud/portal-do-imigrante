@@ -2,8 +2,8 @@
   "uf": "PI",
   "state": "Piauí",
   "city": "Teresina",
-  "serviceCount": 5,
-  "officialServiceCount": 0,
+  "serviceCount": 6,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00199-pi-teresina-cras-centro",
@@ -129,6 +129,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-1883efdddb6a07905390",
+      "name": "Polícia Federal — Migração Teresina (URE)",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "PI",
+      "state": "Piauí",
+      "city": "Teresina",
+      "address": "Shopping Rio Poty, piso L1, Av. Marechal Castelo Branco, 911, Porenquanto",
+      "map": "",
+      "phone": "(86) 2106-4935",
+      "phoneLabel": "(86) 2106-4935",
+      "hours": "9h às 16h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Confirme dia e agendamento em delemig.drex.srpi@pf.gov.br. Documentos conforme o procedimento."
     }
   ]
 }

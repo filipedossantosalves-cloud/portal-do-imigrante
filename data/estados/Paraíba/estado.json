@@ -4,14 +4,14 @@
   "coverageKey": null,
   "coverage": null,
   "cityCount": 2,
-  "serviceCount": 7,
-  "officialServiceCount": 0,
+  "serviceCount": 8,
+  "officialServiceCount": 1,
   "cities": [
     {
       "name": "João Pessoa",
       "folder": "João Pessoa",
-      "serviceCount": 6,
-      "officialServiceCount": 0
+      "serviceCount": 7,
+      "officialServiceCount": 1
     },
     {
       "name": "Patos",
@@ -19,5 +19,6 @@
       "serviceCount": 1,
       "officialServiceCount": 0
     }
-  ]
+  ],
+  "updated": "2026-12-18"
 }

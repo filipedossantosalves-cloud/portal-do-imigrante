@@ -2,8 +2,8 @@
   "uf": "RN",
   "state": "Rio Grande do Norte",
   "city": "Mossoró",
-  "serviceCount": 2,
-  "officialServiceCount": 0,
+  "serviceCount": 3,
+  "officialServiceCount": 1,
   "services": [
     {
       "id": "svc-00204-rn-mossoro-hospital-municipal-de-mossoro",
@@ -54,6 +54,30 @@
         "Telefone não confirmado"
       ],
       "notice": "Informação de referência. Confirme no canal oficial antes de se deslocar."
+    },
+    {
+      "id": "wb-135107b76d343f24fcab",
+      "name": "Polícia Federal — Migração Mossoró",
+      "category": "outros",
+      "region": "Nordeste",
+      "uf": "RN",
+      "state": "Rio Grande do Norte",
+      "city": "Mossoró",
+      "address": "Rua Raimundo Leão de Moura, 151, Nova Betânia, atrás do Sesc",
+      "map": "",
+      "phone": "(84) 3323-8313",
+      "phoneLabel": "(84) 3323-8313",
+      "hours": "8h às 10h",
+      "source": "Polícia Federal",
+      "sourceUrl": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Alta",
+      "reasons": [],
+      "notice": "Agende por telefone. Outra linha disponível para agendamento é (84) 3323-8314. Dúvidas em umig.mos.rn@pf.gov.br. Documentos conforme o procedimento."
     }
   ]
 }

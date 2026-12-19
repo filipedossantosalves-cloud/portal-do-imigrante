@@ -2,8 +2,8 @@
   "uf": "MA",
   "state": "Maranhão",
   "city": "Imperatriz",
-  "serviceCount": 4,
-  "officialServiceCount": 4,
+  "serviceCount": 5,
+  "officialServiceCount": 5,
   "services": [
     {
       "id": "ma-curated-imperatriz-cras-bacuri",
@@ -107,6 +107,30 @@
         "Telefone direto não informado na fonte"
       ],
       "notice": "Fonte oficial consultada em 30/06/2026. Confirme antes de se deslocar."
+    },
+    {
+      "id": "wb-a0127b99d7ed34ae70cb",
+      "name": "UPA Imperatriz",
+      "category": "saude",
+      "region": "Nordeste",
+      "uf": "MA",
+      "state": "Maranhão",
+      "city": "Imperatriz",
+      "address": "Av. Bernardo Sayão, 968, Centro",
+      "map": "",
+      "phone": "(99) 3525-3611",
+      "phoneLabel": "(99) 3525-3611",
+      "hours": "24 horas, todos os dias",
+      "source": "Secretaria de Estado da Saúde do Maranhão",
+      "sourceUrl": "https://www.saude.ma.gov.br/paginas/unidades-de-saude",
+      "verified": "18/12/2026",
+      "contactConfirmed": true,
+      "addressSpecific": true,
+      "hoursInformed": true,
+      "sourceRegistered": true,
+      "priority": "Urgente",
+      "reasons": [],
+      "notice": "Urgência clínica e pediátrica. Atendimento por classificação de risco."
     }
   ]
 }

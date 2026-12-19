@@ -14,19 +14,19 @@ Portal do Imigrante combines a public service portal with an internal Research D
 
 ## Current status
 
-Consolidated on 2026-07-18:
+Consolidated on 2026-12-18:
 
-- 807 records in the safer public export.
-- 818 raw records in the modular research workspace.
+- 822 records in the safer public export.
+- 833 raw records in the modular research workspace.
 - 11 superseded legacy records removed from the public export.
-- 322 records with official-source evidence.
+- 338 records with official-source evidence.
 - 16 of 27 Brazilian federative units reviewed.
 - 11 federative units still pending.
 - Minas Gerais pilot: 32 services, 26 official-source records, 5 cities organized.
 - Santa Catarina review: 56 services, 26 official-source records, Joinville rebuilt with official municipal evidence.
-- Recommended next state: Para.
+- Recommended next state: Paraíba.
 
-The public portal keeps 28 historical records without UF in `data/estados/Nao informado/`. The Research Desk contains 779 deduplicated UF-linked records and focuses on the 27 states with UF.
+The public portal keeps 28 historical records without UF in `data/estados/Nao informado/`. The Research Desk contains 794 deduplicated UF-linked records and focuses on the 27 states with UF.
 
 Google Maps may be kept as a candidate-discovery aid in the research workspace, but it is not treated as official evidence. Records without an official source are exported without operational phone, address, route, or opening-hour details.
 

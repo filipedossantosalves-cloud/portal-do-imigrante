@@ -126,9 +126,9 @@ for (const state of index.states.filter((item) => item.uf)) {
 
   const serviceCount = cities.reduce((total, city) => total + city.serviceCount, 0);
   const officialServiceCount = cities.reduce((total, city) => total + city.officialServiceCount, 0);
-  const targetOfficialServiceCount = Number((coverage && coverage.records) || 20);
+  const targetOfficialServiceCount = Number((!coverage?.partial && coverage?.records) || 20);
   const status =
-    officialServiceCount >= targetOfficialServiceCount
+    !coverage?.partial && officialServiceCount >= targetOfficialServiceCount
       ? "reviewed"
       : officialServiceCount > 0
         ? "in-progress"

@@ -12,12 +12,12 @@
     ],
     "selection": "Cinco municípios mais populosos do Maranhão segundo as Estimativas da População 2025 do IBGE/SIDRA",
     "source": "https://apisidra.ibge.gov.br/values/t/6579/n6/all/v/9324/p/2025",
-    "records": 20,
+    "records": 26,
     "verified": "2026-06-30"
   },
   "cityCount": 5,
-  "serviceCount": 26,
-  "officialServiceCount": 20,
+  "serviceCount": 32,
+  "officialServiceCount": 26,
   "cities": [
     {
       "name": "Caxias",
@@ -28,8 +28,8 @@
     {
       "name": "Imperatriz",
       "folder": "Imperatriz",
-      "serviceCount": 4,
-      "officialServiceCount": 4
+      "serviceCount": 5,
+      "officialServiceCount": 5
     },
     {
       "name": "São José de Ribamar",
@@ -40,8 +40,8 @@
     {
       "name": "São Luís",
       "folder": "São Luís",
-      "serviceCount": 10,
-      "officialServiceCount": 4
+      "serviceCount": 15,
+      "officialServiceCount": 9
     },
     {
       "name": "Timon",
@@ -49,5 +49,6 @@
       "serviceCount": 4,
       "officialServiceCount": 4
     }
-  ]
+  ],
+  "updated": "2026-12-18"
 }
